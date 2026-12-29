@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ArticleCard from "@/components/v2/ArticleCard";
 import ReadyCta from "@/components/v2/ReadyCta";
-import { RELATED, articleImg, type ArticleSlug } from "@/lib/articles";
+import { ASIDES, ASIDE_OF, RELATED, articleImg, type ArticleSlug } from "@/lib/articles";
 
 /**
  * Gabarit commun des articles /ressources/<slug>.
@@ -18,6 +18,8 @@ const ArticleLayout = ({ slug }: { slug: ArticleSlug }) => {
   const k = (key: string) => t(`v2.articles.items.${slug}.${key}`);
   const a = (key: string) => t(`v2.articles.aside.${key}`);
   const related = RELATED[slug] ?? [];
+  const asideKey = ASIDE_OF[slug] ?? "ipep";
+  const aside = ASIDES[asideKey];
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -59,12 +61,12 @@ const ArticleLayout = ({ slug }: { slug: ArticleSlug }) => {
         <article className="art" onClick={onBodyClick} dangerouslySetInnerHTML={{ __html: body }} />
         <aside className="side">
           <div className="wcard" style={{ borderRadius: 24, overflow: "hidden" }}>
-            <img src="/v2/339a29757f7e92694d81287667163e56.jpg" alt="" loading="lazy" style={{ width: "100%", aspectRatio: "16 / 10", objectFit: "cover", display: "block" }} />
+            <img src={`/v2/${aside.img}`} alt="" loading="lazy" style={{ width: "100%", aspectRatio: "16 / 10", objectFit: "cover", display: "block" }} />
             <div style={{ padding: 22, display: "flex", flexDirection: "column", gap: 10, alignItems: "flex-start" }}>
-              <span className="tag">{a("tag")}</span>
-              <b style={{ fontSize: 18, lineHeight: 1.3, color: "#27276D" }}>{a("title")}</b>
-              <span style={{ fontSize: 15, lineHeight: 1.45 }}>{a("p")}</span>
-              <Link className="btn b-violet" to="/ressources#ipep" style={{ minHeight: 42, fontSize: 15 }}>{a("btn")}</Link>
+              <span className="tag">{a(`${asideKey}.tag`)}</span>
+              <b style={{ fontSize: 18, lineHeight: 1.3, color: "#27276D" }}>{a(`${asideKey}.title`)}</b>
+              <span style={{ fontSize: 15, lineHeight: 1.45 }}>{a(`${asideKey}.p`)}</span>
+              <Link className="btn b-violet" to={aside.to} style={{ minHeight: 42, fontSize: 15 }}>{a(`${asideKey}.btn`)}</Link>
             </div>
           </div>
           <div style={{ background: "#F3F0FD", borderRadius: 24, padding: 22, display: "flex", flexDirection: "column", gap: 10, alignItems: "flex-start" }}>

@@ -20,6 +20,8 @@ const entries: SitemapEntry[] = [
   { path: "/ressources", changefreq: "weekly", priority: "0.8" },
   { path: "/ressources/directive-transparence-salariale", changefreq: "monthly", priority: "0.7" },
   { path: "/ressources/accord-egalite-professionnelle", changefreq: "monthly", priority: "0.7" },
+  { path: "/ressources/label-egalite-femmes-hommes", changefreq: "monthly", priority: "0.7" },
+  { path: "/ressources/sante-mentale-femmes-travail", changefreq: "monthly", priority: "0.7" },
   { path: "/ressources/diagnostic-tardif-femmes-travail", changefreq: "monthly", priority: "0.7" },
   { path: "/methodologie", changefreq: "monthly", priority: "0.8" },
   { path: "/entreprises-labellisees", changefreq: "monthly", priority: "0.8" },

@@ -20,11 +20,32 @@ export const RELATED: Partial<Record<ArticleSlug, ArticleSlug[]>> = {
     "label-egalite-femmes-hommes",
     "sante-mentale-femmes-travail",
   ],
+  "label-egalite-femmes-hommes": [
+    "directive-transparence-salariale",
+    "accord-egalite-professionnelle",
+    "sante-mentale-femmes-travail",
+  ],
+  "sante-mentale-femmes-travail": [
+    "directive-transparence-salariale",
+    "accord-egalite-professionnelle",
+    "label-egalite-femmes-hommes",
+  ],
   "diagnostic-tardif-femmes-travail": [
     "directive-transparence-salariale",
     "accord-egalite-professionnelle",
     "label-egalite-femmes-hommes",
   ],
+};
+
+/** Encart de la colonne latérale : IPEP® par défaut, Guide de la parentalité pour certains articles. */
+export const ASIDES = {
+  ipep: { img: "339a29757f7e92694d81287667163e56.jpg", to: "/ressources#ipep" },
+  guide: { img: "be7c9e9b02e1bd369ff893892f3f85f3.jpg", to: "/ressources#guide-parentalite" },
+} as const;
+
+export const ASIDE_OF: Partial<Record<ArticleSlug, keyof typeof ASIDES>> = {
+  "label-egalite-femmes-hommes": "guide",
+  "sante-mentale-femmes-travail": "guide",
 };
 
 export const articleImg = (slug: string) => ARTICLES.find((a) => a.slug === slug)?.img;

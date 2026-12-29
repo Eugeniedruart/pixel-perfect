@@ -334,6 +334,16 @@ export const routeDefinitions: RouteDefinition[] = [
     "Obligations, domaines d'action, durée, plan d'action, pénalité de 1 % : la méthode pour négocier un premier accord égalité ou réussir son renouvellement."
   ),
   frOnly(
+    "/ressources/label-egalite-femmes-hommes",
+    "Label égalité professionnelle : comment le choisir ? | WEL",
+    "WEL, label Égalité AFNOR, GEEIS, EDGE : périmètre, exigences, durée, livrables. Les critères pour choisir le label égalité femmes-hommes adapté."
+  ),
+  frOnly(
+    "/ressources/sante-mentale-femmes-travail",
+    "Santé mentale des femmes au travail : les leviers | WEL",
+    "73 % des femmes ont connu un trouble de santé mentale lié au travail. Causes, coûts et six leviers d'action : les enseignements du webinar WEL x Ça fait sens."
+  ),
+  frOnly(
     "/ressources/diagnostic-tardif-femmes-travail",
     "TDAH, autisme, endométriose : le diagnostic tardif | WEL",
     "Les femmes sont diagnostiquées des années plus tard pour le TDAH, l'autisme ou l'endométriose. Conséquences au travail et actions concrètes pour l'employeur."
