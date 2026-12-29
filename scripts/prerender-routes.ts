@@ -59,36 +59,6 @@ export const routeDefinitions: RouteDefinition[] = [
     },
   },
   {
-    path: "/offres",
-    meta: {
-      fr: {
-        title: "Label, formation et conseil en égalité femmes-hommes | WEL",
-        description:
-          "Labellisation, formations, enquêtes internes et missions de conseil : les offres WEL pour structurer l'égalité professionnelle femmes-hommes.",
-      },
-      en: {
-        title: "Our offers | WEL – Women Equity Label",
-        description:
-          "Certification, training, internal surveys and consulting: WEL offers to structure workplace gender equality in your organisation.",
-      },
-      es: {
-        title: "Nuestras ofertas | WEL – Women Equity Label",
-        description:
-          "Certificación, formaciones, encuestas internas y consultoría: las ofertas WEL para estructurar la igualdad profesional.",
-      },
-      de: {
-        title: "Unsere Angebote | WEL – Women Equity Label",
-        description:
-          "Zertifizierung, Schulungen, interne Befragungen und Beratung: die WEL-Angebote für berufliche Gleichstellung.",
-      },
-      sv: {
-        title: "Våra erbjudanden | WEL – Women Equity Label",
-        description:
-          "Certifiering, utbildningar, interna undersökningar och rådgivning: WEL:s erbjudanden för jämställdhet i arbetslivet.",
-      },
-    },
-  },
-  {
     path: "/methodologie",
     meta: {
       fr: {

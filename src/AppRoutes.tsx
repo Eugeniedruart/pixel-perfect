@@ -2,7 +2,6 @@ import { Navigate, Route, Routes } from "react-router-dom";
 import Index from "./pages/Index.tsx";
 import Contact from "./pages/Contact.tsx";
 import Methodologie from "./pages/Methodologie.tsx";
-import Offres from "./pages/Offres.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import Eligibilite from "./pages/Eligibilite.tsx";
 import EntreprisesLabellisees from "./pages/EntreprisesLabellisees.tsx";
@@ -21,7 +20,6 @@ const AppRoutes = () => (
   <Routes>
     <Route path="/" element={<Index />} />
     <Route path="/contact" element={<Contact />} />
-    <Route path="/offres" element={<Offres />} />
     <Route path="/methodologie" element={<Methodologie />} />
     <Route path="/eligibilite" element={<Eligibilite />} />
     <Route path="/entreprises-labellisees" element={<EntreprisesLabellisees />} />
@@ -40,6 +38,7 @@ const AppRoutes = () => (
     <Route path="/labellisation" element={<Navigate to="/methodologie" replace />} />
     <Route path="/a-propos" element={<Navigate to="/" replace />} />
     <Route path="/configuration" element={<Navigate to="/" replace />} />
+    <Route path="/offres" element={<Navigate to="/" replace />} />
     {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
     <Route path="*" element={<NotFound />} />
   </Routes>

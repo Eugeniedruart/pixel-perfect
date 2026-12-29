@@ -56,61 +56,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.womenequitylabel.fr/offres</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/offres" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/offres" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/offres" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/offres" />
-    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/offres" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/offres" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.womenequitylabel.fr/en/offres</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/offres" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/offres" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/offres" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/offres" />
-    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/offres" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/offres" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.womenequitylabel.fr/es/offres</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/offres" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/offres" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/offres" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/offres" />
-    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/offres" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/offres" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.womenequitylabel.fr/de/offres</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/offres" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/offres" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/offres" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/offres" />
-    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/offres" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/offres" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.womenequitylabel.fr/sv/offres</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/offres" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/offres" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/offres" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/offres" />
-    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/offres" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/offres" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.womenequitylabel.fr/benchmark</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/benchmark" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/benchmark" />

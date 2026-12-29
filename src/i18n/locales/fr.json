@@ -3135,6 +3135,12 @@
           "questionH2": "Une question sur cette intervention ?"
         }
       }
+    },
+    "notFound": {
+      "title": "Page <span class='it v'>introuvable</span>",
+      "text": "La page que vous cherchez n'existe pas ou a été déplacée.",
+      "home": "Retour à l'accueil",
+      "formations": "Voir nos formations"
     }
   }
 }
