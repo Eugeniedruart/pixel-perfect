@@ -1,4 +1,4 @@
-import Navbar from "@/components/Navbar";
+import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
@@ -71,7 +71,7 @@ const Offres = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      <Navbar />
+      <Header />
 
       <section className="relative overflow-hidden">
         <img src={patternHero} alt="" aria-hidden className="pointer-events-none absolute inset-0 w-full h-[70%] object-cover opacity-60" />

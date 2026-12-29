@@ -712,5 +712,232 @@
         "labelDate": "2026"
       }
     ]
+  },
+  "v2": {
+    "header": {
+      "navLabel": "Menu principal",
+      "openMenu": "Ouvrir le menu",
+      "closeMenu": "Fermer le menu",
+      "nav": {
+        "label": "Le label",
+        "benchmark": "Le benchmark",
+        "conseil": "Le conseil",
+        "formations": "Les formations",
+        "conferences": "Les conférences",
+        "ressources": "Ressources"
+      },
+      "cta": "Tester mon éligibilité"
+    },
+    "footer": {
+      "tagline": "WEL – Women Equity Label · La référence de l'égalité professionnelle femmes-hommes",
+      "linkedin": "LinkedIn",
+      "mentions": "Mentions légales",
+      "privacy": "Confidentialité",
+      "cookies": "Cookies"
+    },
+    "home": {
+      "eyebrow": "WEL (Women Equity Label)",
+      "h1": "WEL, le label de référence <br>pour l'égalité professionnelle <br><span class=\"it\">femmes-hommes</span>",
+      "ctaTest": "Tester mon éligibilité",
+      "ctaLabel": "Je veux être Welbellisé",
+      "tagline": "Premier label européen qui certifie et accompagne les entreprises",
+      "trust": {
+        "title": "Ils nous font confiance",
+        "sub": "Entreprises labellisées, organisations accompagnées et partenaires de l'écosystème WEL",
+        "seenIn": "Vu dans"
+      },
+      "why": {
+        "st": "Pourquoi le label WEL",
+        "h2": "Ce que le label <span class=\"it v\">change pour vous</span>",
+        "intro": "WEL en chiffres, chez les entreprises que nous accompagnons :",
+        "stats": [
+          {
+            "n": "−2 points",
+            "l": "d'écart de rémunération entre les femmes et les hommes"
+          },
+          {
+            "n": "+20 %",
+            "l": "de mixité dans les recrutements"
+          },
+          {
+            "n": "+14 %",
+            "l": "de femmes promues à des postes de management"
+          }
+        ],
+        "note": "Moyennes constatées chez les entreprises accompagnées par WEL entre 2025 et 2026.",
+        "passedH2": "Ils sont passés <span class=\"it v\">par WEL</span>",
+        "seeLabeled": "Voir les entreprises labellisées →"
+      },
+      "testimonials": [
+        {
+          "alt": "Clémentine Chevrier",
+          "q": "« Le label WEL, c'était l'occasion pour nous de mettre en lumière notre engagement, que ce soit en interne ou à l'externe. »",
+          "name": "Clémentine Chevrier",
+          "role": "Responsable RH, Valeuriad"
+        },
+        {
+          "alt": "Xavier Maire",
+          "q": "« L'idée, ce n'est pas juste d'avoir un tampon pour dire qu'on a un label, c'est de pouvoir progresser ensemble avec un apport extérieur. »",
+          "name": "Xavier Maire",
+          "role": "Fondateur, Kanoma"
+        },
+        {
+          "alt": "Cassandre Guillet",
+          "q": "« Nous avons beaucoup apprécié l'accompagnement proposé dans la labellisation : il y a une véritable notion d'engagement chez WEL. »",
+          "name": "Cassandre Guillet",
+          "role": "Responsable RH, inclusion et diversité, Kanoma"
+        },
+        {
+          "alt": "Stéphane Maisonneuve",
+          "q": "« Conduire une initiative avec WEL nous permet d'éviter de nous reposer sur nos lauriers, et d'avoir un miroir de nos actions. »",
+          "name": "Stéphane Maisonneuve",
+          "role": "Dirigeant adjoint, Valeuriad"
+        },
+        {
+          "alt": "Nabila Hocquard",
+          "q": "« J'ai trouvé l'intervention particulièrement intéressante et dynamique, notamment grâce aux différents jeux et mises en situation proposés. »",
+          "name": "Nabila Hocquard",
+          "role": "Responsable communication & marketing, référente RSE, Mobiapps"
+        },
+        {
+          "alt": "L'équipe Prolaser",
+          "q": "« WEL allie expertise, pédagogie et écoute pour faire avancer efficacement notre projet. Une collaboration de grande qualité que nous recommandons. »",
+          "name": "Jean-Marc Aubineau",
+          "role": "Dirigeant fondateur, Prolaser"
+        },
+        {
+          "alt": "Annabelle Sadet",
+          "q": "« Cette labellisation, ce n'était pas qu'un plan d'action : c'était aussi tout un écosystème, un accompagnement de A à Z. »",
+          "name": "Annabelle Sadet",
+          "role": "Responsable des ressources humaines, Mobiapps"
+        },
+        {
+          "alt": "Arnaud Guibret",
+          "q": "« L'accompagnement mené par les équipes du label WEL nous a permis, en un temps record, d'obtenir un diagnostic et un plan d'actions parfaitement ciblés à notre organisation. »",
+          "name": "Arnaud Guibret",
+          "role": "Responsable des ressources humaines, La Cité des Congrès de Nantes"
+        }
+      ],
+      "label": {
+        "st": "Le label WEL",
+        "h2": "Bien plus qu'un score : un diagnostic, un plan d'action et une <span class=\"it v\">reconnaissance</span>",
+        "svgAria": "Le référentiel WEL et ses 4 piliers : 1 Gouvernance, 2 Égalité salariale, 3 Prévention du sexisme et du harcèlement, 4 Équilibre des temps de vie",
+        "pillarWord": "PILIER",
+        "center": "référentiel",
+        "pillars": [
+          {
+            "name": "Gouvernance",
+            "lines": [
+              "Gouvernance"
+            ]
+          },
+          {
+            "name": "Égalité salariale",
+            "lines": [
+              "Égalité salariale"
+            ]
+          },
+          {
+            "name": "Prévention du sexisme et du harcèlement",
+            "lines": [
+              "Prévention du",
+              "sexisme et du",
+              "harcèlement"
+            ]
+          },
+          {
+            "name": "Équilibre des temps de vie",
+            "lines": [
+              "Équilibre des",
+              "temps de vie"
+            ]
+          }
+        ],
+        "intro": "Le label s'appuie sur le <b>référentiel WEL</b> : 4 piliers qui couvrent l'ensemble des enjeux de l'égalité professionnelle, bien au-delà des indicateurs de l'Index.",
+        "checks": [
+          {
+            "t": "Des critères mesurables, pas déclaratifs",
+            "d": "Chaque réponse s'appuie sur des preuves documentaires."
+          },
+          {
+            "t": "Un comité éthique indépendant",
+            "d": "Il veille à la rigueur et à l'intégrité du référentiel."
+          },
+          {
+            "t": "Un référentiel aligné sur la réglementation",
+            "d": "Index de l'égalité, loi Rixain, CSRD, directive européenne."
+          }
+        ],
+        "cta": "Je veux être Welbellisé"
+      },
+      "offers": {
+        "st": "Nos offres",
+        "h2": "Mesurer, agir, <span class=\"it v\">faire reconnaître</span>",
+        "badge": "★ Offre phare",
+        "items": [
+          {
+            "title": "Labellisation",
+            "text": "Le premier label européen de l'égalité professionnelle. Faites reconnaître votre engagement et passez de la mesure à l'action, avec un plan priorisé et 3 ans d'accompagnement.",
+            "cta": "Découvrir le label",
+            "alt": "L'équipe Valeuriad, entreprise labellisée WEL"
+          },
+          {
+            "title": "Benchmark",
+            "text": "Situez-vous face à votre secteur, ou mesurez les pratiques de tout votre réseau, pour cibler les actions qui comptent.",
+            "cta": "En savoir +",
+            "alt": "Tableau de bord du benchmark WEL"
+          },
+          {
+            "title": "Conseil",
+            "text": "Transparence salariale, accès des femmes aux postes de direction, prévention du sexisme : une mission ciblée sur votre enjeu.",
+            "cta": "En savoir +",
+            "alt": "Deux collègues relisent un document"
+          },
+          {
+            "title": "Formations & conférences",
+            "text": "Des formats interactifs et ludiques pour sensibiliser vos équipes et faire évoluer les pratiques.",
+            "cta": "En savoir +",
+            "alt": "Une conférence WEL devant une salle comble"
+          }
+        ]
+      },
+      "video": {
+        "st": "Témoignage",
+        "h2": "Ils en parlent <span class=\"it v\">mieux que nous</span>",
+        "intro": "Annabelle Sadet, responsable des ressources humaines chez Mobiapps, raconte ce que la labellisation WEL a apporté à son entreprise. <b class=\"nw\">Vidéo · 45 s</b>",
+        "quote": "« C'était vraiment pour nous l'occasion de se lancer et d'avoir des actions concrètes. »",
+        "author": "<b>Annabelle Sadet</b>, responsable des ressources humaines, Mobiapps"
+      },
+      "faq": {
+        "st": "Questions fréquentes",
+        "items": [
+          {
+            "q": "Combien de temps faut-il pour obtenir le label ?",
+            "a": "[X semaines], du questionnaire à la remise du certificat."
+          },
+          {
+            "q": "Combien de temps cela demande-t-il aux équipes RH ?",
+            "a": "[X heures] : WEL est conçu pour solliciter vos équipes le moins possible."
+          },
+          {
+            "q": "Combien coûte la labellisation ?",
+            "a": "À partir de 4 900 € HT. Le tarif dépend ensuite de votre effectif et du périmètre : nous vous faisons une proposition sur mesure."
+          },
+          {
+            "q": "Combien de temps le label est-il valable ?",
+            "a": "3 ans, avec un accompagnement tout au long de la période."
+          },
+          {
+            "q": "Pouvons-nous commencer sans viser le label tout de suite ?",
+            "a": "Oui : formation, benchmark ou diagnostic seul. Chaque étape est ensuite valorisée dans la labellisation."
+          }
+        ]
+      },
+      "cta": {
+        "h2": "Et si votre entreprise était la prochaine <span class=\"it\">labellisée WEL</span> ?",
+        "btn1": "Tester mon éligibilité",
+        "btn2": "Réserver 30 min d'échange"
+      }
+    }
   }
 }

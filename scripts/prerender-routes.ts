@@ -23,9 +23,9 @@ export const routeDefinitions: RouteDefinition[] = [
     path: "/",
     meta: {
       fr: {
-        title: "WEL – Women Equity Label | Label égalité femmes-hommes",
+        title: "WEL – Label égalité professionnelle femmes-hommes",
         description:
-          "WEL (Women Equity Label) est le label dédié à l'égalité professionnelle femmes-hommes. Diagnostic, certification et accompagnement des entreprises.",
+          "Premier label européen de l'égalité professionnelle femmes-hommes : diagnostic sur 4 piliers, plan d'action et 3 ans d'accompagnement.",
       },
       en: {
         title: "WEL – Women Equity Label | Workplace gender equality label",
