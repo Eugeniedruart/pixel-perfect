@@ -913,7 +913,7 @@
         "items": [
           {
             "q": "Combien de temps faut-il pour obtenir le label ?",
-            "a": "[X semaines], du questionnaire à la remise du certificat."
+            "a": "À partir de 6 semaines, du questionnaire à la remise du certificat."
           },
           {
             "q": "Combien de temps cela demande-t-il aux équipes RH ?",
