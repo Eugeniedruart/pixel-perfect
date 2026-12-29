@@ -308,6 +308,16 @@ export const routeDefinitions: RouteDefinition[] = [
     "Conseil en égalité professionnelle femmes-hommes | WEL",
     "Accord égalité, transparence salariale, mixité des postes de direction, prévention du sexisme : des missions de conseil ciblées sur vos enjeux."
   ),
+  frOnly(
+    "/formations",
+    "Formations égalité femmes-hommes et sexisme | WEL",
+    "Formations, ateliers et jeux pour sensibiliser vos équipes : sexisme ordinaire, référent·e harcèlement, biais, santé des femmes, parentalité."
+  ),
+  frOnly(
+    "/conferences",
+    "Conférences égalité professionnelle en entreprise | WEL",
+    "Des conférences interactives sur mesure, de 1 h à 1 h 30, animées par Eugénie Druart et des expert·es de l'égalité femmes-hommes."
+  ),
 ];
 
 export interface PrerenderRoute {

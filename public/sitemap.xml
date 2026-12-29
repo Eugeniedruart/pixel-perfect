@@ -221,6 +221,116 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.womenequitylabel.fr/formations</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/en/formations</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/es/formations</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/de/formations</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/sv/formations</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/conferences</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/conferences" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/conferences" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/conferences" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/conferences" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/conferences" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/conferences" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/en/conferences</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/conferences" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/conferences" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/conferences" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/conferences" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/conferences" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/conferences" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/es/conferences</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/conferences" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/conferences" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/conferences" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/conferences" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/conferences" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/conferences" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/de/conferences</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/conferences" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/conferences" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/conferences" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/conferences" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/conferences" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/conferences" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/sv/conferences</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/conferences" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/conferences" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/conferences" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/conferences" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/conferences" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/conferences" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.womenequitylabel.fr/methodologie</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/methodologie" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/methodologie" />

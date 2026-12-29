@@ -1333,6 +1333,410 @@
         "btn1": "Réserver 30 min d'échange",
         "btn2": "Découvrir le label"
       }
+    },
+    "shared": {
+      "tested": "Ils ont testé",
+      "starsAria": "5 étoiles sur 5",
+      "testimonials": [
+        {
+          "q": "« Format particulièrement intéressant et dynamique, grâce aux jeux et mises en situation proposés. On ressort avec une vision claire du sujet. »",
+          "name": "Nabila Hocquard",
+          "role": "Responsable communication & marketing, Mobiapps"
+        },
+        {
+          "q": "« WEL allie expertise, pédagogie et écoute pour faire avancer efficacement notre projet. Une collaboration de grande qualité que nous recommandons. »",
+          "name": "Jean-Marc Aubineau",
+          "role": "Dirigeant, Prolaser"
+        },
+        {
+          "q": "« WEL nous a permis, en un temps record, d'obtenir un diagnostic et un plan d'actions parfaitement ciblés à notre organisation. »",
+          "name": "Arnaud Guibret",
+          "role": "Responsable RH, La Cité des Congrès de Nantes"
+        }
+      ],
+      "budget": "Le budget peut être porté par les directions RH, RSE, Communication ou Développement commercial.",
+      "program": "Découvrir le programme →",
+      "alsoConf": "Aussi disponible en conférence"
+    },
+    "formations": {
+      "st": "Formations et ateliers",
+      "h1": "Faire évoluer <span class='it v'>durablement</span> les pratiques",
+      "lead": "Notre ambition n'est pas de culpabiliser vos équipes, mais de les amener à questionner leurs habitudes. Jeux, ateliers et formations sur l'égalité femmes-hommes, préparés sur mesure pour vos équipes. Sur place ou à distance, toute l'année et pendant la semaine du 8 mars.",
+      "formats": [
+        {
+          "b": "30 min",
+          "s": "Jeu sur la pause déjeuner",
+          "badge": "Jeux"
+        },
+        {
+          "b": "½ journée",
+          "s": "Atelier participatif"
+        },
+        {
+          "b": "1 journée",
+          "s": "Formation approfondie"
+        },
+        {
+          "b": "Sur mesure",
+          "s": "Thème et format adaptés"
+        }
+      ],
+      "phares": {
+        "h2": "Nos formations <span class='it v'>phares</span>",
+        "pil": "Chacune prépare un pilier du label WEL",
+        "p": "Six formations construites à partir de nos missions en entreprise, avec un programme détaillé et des objectifs précis.",
+        "cards": [
+          {
+            "tag": "Formation · Managers",
+            "title": "Le sexisme ordinaire : ce que nous ne voyons plus",
+            "desc": "Repérer les comportements banalisés, comprendre leurs effets et savoir réagir.",
+            "dur": "1h à ½ journée",
+            "aud": "Managers, RH",
+            "place": "Sur place ou à distance"
+          },
+          {
+            "tag": "Formation · Référent·es",
+            "title": "Référent·e harcèlement : savoir repérer, savoir agir",
+            "desc": "La formation des référent·es harcèlement sexuel et agissements sexistes, côté CSE comme côté employeur.",
+            "dur": "1 journée",
+            "aud": "Référent·es CSE et RH",
+            "place": "Sur place ou à distance"
+          },
+          {
+            "tag": "Formation",
+            "title": "Handicaps invisibles & santé mentale : les femmes sous les radars",
+            "desc": "Comprendre pourquoi certaines difficultés restent moins repérées chez les femmes, et leurs conséquences au travail.",
+            "dur": "Dès 1h",
+            "aud": "Salariés, managers",
+            "place": "Sur place ou à distance"
+          },
+          {
+            "tag": "Formation",
+            "title": "Leadership au féminin : oser prendre sa place",
+            "desc": "Ce qui freine l'accès des femmes aux responsabilités, et comment lever ces freins.",
+            "dur": "Dès 1h",
+            "aud": "Tous les salariés",
+            "place": "Sur place ou à distance"
+          },
+          {
+            "tag": "Formation · Managers",
+            "title": "Biais inconscients : décidons-nous vraiment objectivement ?",
+            "desc": "Recrutement, entretiens annuels, promotions, répartition des missions : repérer les biais qui faussent les décisions, et les corriger.",
+            "dur": "1h à ½ journée",
+            "aud": "Managers",
+            "place": "Sur place ou à distance"
+          },
+          {
+            "tag": "Formation",
+            "title": "Égalité femmes-hommes : quelle place pour les hommes ?",
+            "desc": "Associer les hommes à la démarche, sans culpabiliser : ce qu'ils y gagnent et ce qu'ils peuvent changer dès demain.",
+            "dur": "Dès 1h",
+            "aud": "Salariés, managers",
+            "place": "Sur place ou à distance"
+          }
+        ]
+      },
+      "all": {
+        "title": "Et <span class='it lv'>12 autres</span> formations et ateliers",
+        "sub": "Jeux sur le sexisme ordinaire, santé des femmes, parentalité, carrières…",
+        "btn": "Voir toutes nos formations ▾"
+      },
+      "groups": [
+        {
+          "h2": "Sexisme ordinaire",
+          "pil": "Prépare le pilier 3 du label : prévention du sexisme et du harcèlement",
+          "p": "Repérer les remarques et comportements sexistes, même involontaires, et savoir y répondre.",
+          "cards": [
+            {
+              "tag": "Jeu · Le plus demandé",
+              "title": "Cartes sur table : parlons sexisme !",
+              "desc": "Notre jeu phare : qualifier des situations du quotidien et trouver les bons réflexes. Possible sur le temps du déjeuner.",
+              "dur": "30 min",
+              "aud": "Tous les salariés",
+              "place": "Sur place"
+            },
+            {
+              "tag": "Jeu · Thème au choix",
+              "title": "Le quiz buzzer",
+              "desc": "En équipes, buzzer en main : les idées reçues tombent dans la bonne humeur. Sexisme, santé des femmes, parentalité ou carrières.",
+              "dur": "30 min",
+              "aud": "Tous les salariés",
+              "place": "Sur place ou à distance"
+            },
+            {
+              "tag": "Jeu · Thème au choix",
+              "title": "Les cartes à gratter",
+              "desc": "Des cartes à gratter pour déconstruire les idées reçues, sur le sujet de votre choix. Animées par WEL ou simplement déposées en libre-service.",
+              "dur": "30 min",
+              "aud": "Tous les salariés",
+              "place": "Sur place"
+            },
+            {
+              "tag": "Jeu · Réponses anonymes",
+              "title": "Quiz « Oser ou ne pas oser ? »",
+              "desc": "5 situations, des réponses anonymes et un débriefing collectif pour échanger en toute franchise.",
+              "dur": "Dès 30 min",
+              "aud": "Tous les salariés",
+              "place": "Sur place ou à distance"
+            },
+            {
+              "tag": "Jeu · En équipe",
+              "title": "Escape game : sortir du sexisme ordinaire",
+              "desc": "En équipe, résoudre des énigmes autour des biais et des écarts femmes-hommes.",
+              "dur": "1h",
+              "aud": "Tous les salariés",
+              "place": "Sur place"
+            },
+            {
+              "tag": "Atelier · Théâtre · Avec Ça fait sens",
+              "title": "Le théâtre-forum",
+              "desc": "Une scène de sexisme ordinaire jouée, puis rejouée par le public pour changer la fin. Avec Ça fait sens.",
+              "dur": "1h30",
+              "aud": "Tous les salariés",
+              "place": "Sur place"
+            }
+          ]
+        },
+        {
+          "h2": "Santé des femmes, handicap & QVCT",
+          "pil": "Prépare le pilier 4 du label : équilibre des temps de vie",
+          "p": "Endométriose, transitions hormonales, ménopause, santé mentale : des sujets encore tabous au travail. En collaboration avec Ça fait sens, l'agence de Carole Sens spécialisée dans le handicap invisible, la santé mentale et la qualité de vie au travail.",
+          "cards": [
+            {
+              "tag": "Formation · Le plus demandé",
+              "title": "Lever les tabous sur la santé des femmes",
+              "desc": "Endométriose, ménopause, andropause, handicaps invisibles : des repères pour en parler et trouver des appuis, dans le respect de la vie privée.",
+              "dur": "Dès 1h",
+              "aud": "Salariés, managers",
+              "place": "Sur place ou à distance"
+            },
+            {
+              "tag": "Jeu · Avec Ça fait sens",
+              "title": "Le jeu des handicaps invisibles",
+              "desc": "Comprendre pourquoi ces difficultés passent davantage inaperçues chez les femmes.",
+              "dur": "Dès 30 min",
+              "aud": "Tous les salariés",
+              "place": "Sur place"
+            },
+            {
+              "tag": "Prévention · Sur mesure",
+              "title": "Votre DUERP genré",
+              "desc": "Intégrer les risques propres aux femmes et aux hommes dans votre document unique d'évaluation des risques.",
+              "dur": "Sur mesure",
+              "aud": "RH, préventeurs, CSE"
+            }
+          ]
+        },
+        {
+          "h2": "Parentalité & temps de vie",
+          "pil": "Prépare le pilier 4 du label : parentalité et aidants",
+          "cards": [
+            {
+              "tag": "Formation · Guide WEL",
+              "title": "La parentalité au pluriel",
+              "desc": "PMA, adoption, coparentalité, familles recomposées, deuil périnatal, place des pères : la diversité des parcours et les bons réflexes. Accompagnée du guide parentalité WEL.",
+              "dur": "Dès 1h",
+              "aud": "Salariés, managers, RH",
+              "place": "Sur place ou à distance"
+            },
+            {
+              "tag": "Formation",
+              "title": "Équilibre des temps de vie",
+              "desc": "Télétravail, retour de congé maternité, rôle d'aidant·e, charge mentale : poser ses limites et connaître ses droits.",
+              "dur": "Dès 1h",
+              "aud": "Tous les salariés",
+              "place": "Sur place ou à distance"
+            }
+          ]
+        },
+        {
+          "h2": "Carrières & leadership",
+          "pil": "Prépare les piliers 1 et 2 du label : gouvernance et égalité salariale",
+          "p": "Négociation, accès aux responsabilités, rôle des hommes et des managers, autonomie financière : là où les parcours se resserrent, et comment les rouvrir.",
+          "cards": [
+            {
+              "tag": "Formation",
+              "title": "Autonomie financière : ce qui se joue dès aujourd'hui",
+              "desc": "Temps partiel, congés, séparation : ce qui pèse sur sa trajectoire et sa future pension, et vers qui se tourner.",
+              "dur": "Dès 1h",
+              "aud": "Tous les salariés",
+              "place": "Sur place ou à distance"
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "h2": "Une formation, c'est <span class='it'>un premier pas</span> vers le label",
+        "p": "Chaque intervention prépare l'un des 4 piliers du label WEL. Composons ensemble votre programme, ponctuel ou sur l'année.",
+        "btn1": "Réserver 30 min d'échange",
+        "btn2": "Découvrir le label"
+      }
+    },
+    "conferences": {
+      "st": "Conférences",
+      "h1": "Des conférences pour faire avancer <span class='it v'>l'égalité</span> professionnelle",
+      "lead": "Des conférences interactives de 1h à 1h30, créées sur mesure pour votre organisation, sur un ou plusieurs sites. Animées par Eugénie Druart, dirigeante de WEL, et par notre réseau d'intervenant·es expert·es de l'égalité professionnelle, de la santé au travail et de la prévention des violences sexistes.",
+      "btn1": "Demander une conférence",
+      "btn2": "Réserver 30 min d'échange",
+      "seenIn": "Vu dans",
+      "heroAlt": "Une conférence WEL",
+      "feats": [
+        {
+          "b": "Sur mesure",
+          "s": "Chaque conférence est construite selon votre secteur, vos enjeux et votre public."
+        },
+        {
+          "b": "Interactive",
+          "s": "Quiz, sondages en direct et temps d'échange : le public devient acteur."
+        },
+        {
+          "b": "Multisite",
+          "s": "Sur place, à distance ou en hybride, suivie en direct depuis plusieurs sites."
+        },
+        {
+          "b": "Pour tous",
+          "s": "Un même message pour l'ensemble des collaborateur·rices, du COMEX aux équipes terrain."
+        }
+      ],
+      "ex": {
+        "st": "Ils nous ont fait confiance",
+        "h2": "Exemples de <span class='it v'>conférences</span>",
+        "imgAlt": "Une conférence WEL devant une salle comble",
+        "items": [
+          {
+            "alt": "Audencia",
+            "org": "Audencia",
+            "title": "Égalité femme-homme au travail : rendez-vous en 2167",
+            "meta": "Octobre 2026 · 150 personnes"
+          },
+          {
+            "alt": "CCI",
+            "org": "CCI Nantes",
+            "title": "La position des femmes dans le monde professionnel",
+            "meta": "Juin 2026 · 150 personnes"
+          },
+          {
+            "alt": "Glion Institute of Higher Education",
+            "org": "Glion Institute of Higher Education (GIHE), Suisse",
+            "title": "Femmes & entrepreneuriat",
+            "meta": "Juin 2026 · 400 personnes"
+          },
+          {
+            "alt": "La French Tech",
+            "org": "La French Tech",
+            "title": "La place des femmes dans la tech",
+            "meta": "Septembre 2026 · 400 personnes"
+          }
+        ]
+      },
+      "themes": {
+        "st": "Nos thèmes",
+        "h2": "Des thèmes de conférence, <span class='it v'>adaptables</span> à votre public",
+        "p": "Chaque thème peut aussi être prolongé par une formation ou un atelier pour vos managers et vos équipes.",
+        "ask": "Demander cette conférence →",
+        "more": "En savoir plus →",
+        "cards": [
+          {
+            "tag": "Sexisme ordinaire",
+            "title": "Le sexisme ordinaire : comprendre pour agir",
+            "desc": "Ce qu'est le sexisme ordinaire et pourquoi il passe inaperçu, ses trois formes (masqué, bienveillant, hostile), le cadre légal, et un temps d'échange avec la salle.",
+            "dur": "1h",
+            "aud": "Toute l'entreprise"
+          },
+          {
+            "tag": "Santé des femmes",
+            "title": "Lever les tabous sur la santé des femmes",
+            "desc": "Endométriose, transitions hormonales, ménopause, handicaps invisibles : des repères pour en parler et trouver des appuis, dans le respect de la vie privée.",
+            "dur": "1h, échanges inclus",
+            "aud": "Salariés, managers"
+          },
+          {
+            "tag": "Santé mentale · Handicap",
+            "title": "Handicaps invisibles & santé mentale : les femmes sous les radars",
+            "desc": "Pourquoi certaines difficultés restent moins repérées chez les femmes, et leurs conséquences au travail.",
+            "dur": "1h à 1h30",
+            "aud": "Salariés, managers, RH"
+          },
+          {
+            "tag": "Parentalité",
+            "title": "La parentalité au pluriel",
+            "desc": "PMA, adoption, coparentalité, familles recomposées, deuil périnatal, place des pères : la diversité des parcours et les bons réflexes au quotidien.",
+            "dur": "1h, échanges inclus",
+            "aud": "Salariés, managers, RH"
+          },
+          {
+            "tag": "Temps de vie",
+            "title": "Équilibre des temps de vie",
+            "desc": "Télétravail, retour de congé maternité, rôle d'aidant·e, charge mentale : poser ses limites et connaître ses droits.",
+            "dur": "1h",
+            "aud": "Tous les salariés"
+          },
+          {
+            "tag": "Carrières & leadership",
+            "title": "Leadership au féminin : oser prendre sa place",
+            "desc": "Ce qui freine l'accès des femmes aux responsabilités, et comment lever ces freins.",
+            "dur": "1h à 1h30",
+            "aud": "Tous les salariés"
+          },
+          {
+            "tag": "Carrières & leadership",
+            "title": "Égalité femmes-hommes : quelle place pour les hommes ?",
+            "desc": "Faire de l'égalité un projet collectif, porté par les femmes comme par les hommes, sans culpabiliser.",
+            "dur": "1h à 1h30",
+            "aud": "Salariés, managers, CODIR"
+          },
+          {
+            "tag": "Carrières & leadership",
+            "title": "Biais inconscients : décidons-nous vraiment objectivement ?",
+            "desc": "Les automatismes qui influencent le recrutement, l'évaluation, la promotion et l'attribution des opportunités.",
+            "dur": "1h à 1h30",
+            "aud": "Managers, RH, CODIR"
+          },
+          {
+            "tag": "Carrières & leadership",
+            "title": "Autonomie financière : ce qui se joue dès aujourd'hui",
+            "desc": "Temps partiel, congés, séparation : ce qui pèse sur sa trajectoire et sa future pension, et vers qui se tourner.",
+            "dur": "1h",
+            "aud": "Tous les salariés"
+          }
+        ],
+        "custom": {
+          "tag": "Sur mesure",
+          "title": "Votre sujet, votre événement",
+          "desc": "QVCT, handicap et inclusion, santé des femmes au travail, égalité dans votre secteur : nous construisons la conférence autour de vos enjeux.",
+          "cta": "Nous en parler →"
+        }
+      },
+      "part": {
+        "h2": "Une conférence qui fait participer",
+        "items": [
+          "Quiz interactifs pour tester ses perceptions et déconstruire certaines idées reçues",
+          "Sondages en direct et échanges avec les participant·es",
+          "Situations inspirées d'événements réellement vécus en entreprise",
+          "Un temps d'échange avec la salle",
+          "Des leviers d'action directement transposables au quotidien"
+        ]
+      },
+      "practical": {
+        "h2": "En pratique",
+        "rows": [
+          "<b>Durée :</b> 1h à 1h30, échanges inclus",
+          "<b>Format :</b> sur place, à distance, en hybride ou en webinaire",
+          "<b>Plusieurs sites :</b> suivie en direct depuis plusieurs sites ou en télétravail",
+          "<b>Occasions :</b> 8 mars, 25 janvier, SEEPH, séminaire de direction, convention, événement réseau ou client",
+          "<b>Tarif :</b> sur devis"
+        ],
+        "lastLabel": "Journée temps fort :",
+        "lastPre": " une conférence le matin, puis des jeux ou une ",
+        "lastLink": "formation",
+        "lastPost": " l'après-midi."
+      },
+      "cta": {
+        "h2": "Construisons ensemble <span class='it'>votre conférence</span>",
+        "p": "Thème, format, nombre de sites : chaque conférence s'adapte à votre organisation et à votre événement.",
+        "btn1": "Réserver 30 min d'échange",
+        "btn2": "Voir les formations"
+      }
     }
   }
 }

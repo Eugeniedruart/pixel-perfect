@@ -15,6 +15,8 @@ const entries: SitemapEntry[] = [
   { path: "/offres", changefreq: "monthly", priority: "0.8" },
   { path: "/benchmark", changefreq: "monthly", priority: "0.8" },
   { path: "/conseil", changefreq: "monthly", priority: "0.8" },
+  { path: "/formations", changefreq: "monthly", priority: "0.8" },
+  { path: "/conferences", changefreq: "monthly", priority: "0.8" },
   { path: "/methodologie", changefreq: "monthly", priority: "0.8" },
   { path: "/entreprises-labellisees", changefreq: "monthly", priority: "0.8" },
   { path: "/eligibilite", changefreq: "monthly", priority: "0.7" },

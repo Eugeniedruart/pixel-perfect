@@ -11,6 +11,8 @@ import PolitiqueConfidentialite from "./pages/PolitiqueConfidentialite.tsx";
 import GestionCookies from "./pages/GestionCookies.tsx";
 import Benchmark from "./pages/Benchmark.tsx";
 import Conseil from "./pages/Conseil.tsx";
+import Formations from "./pages/Formations.tsx";
+import Conferences from "./pages/Conferences.tsx";
 
 const AppRoutes = () => (
   <Routes>
@@ -25,6 +27,8 @@ const AppRoutes = () => (
     <Route path="/gestion-cookies" element={<GestionCookies />} />
     <Route path="/benchmark" element={<Benchmark />} />
     <Route path="/conseil" element={<Conseil />} />
+    <Route path="/formations" element={<Formations />} />
+    <Route path="/conferences" element={<Conferences />} />
     {/* Redirects for old URLs still indexed by search engines.
         Inside the language-prefixed basename, so they work as /en/labellisation, etc. */}
     <Route path="/labellisation" element={<Navigate to="/methodologie" replace />} />
