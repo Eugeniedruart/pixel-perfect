@@ -712,5 +712,2435 @@
         "labelDate": "2026"
       }
     ]
+  },
+  "v2": {
+    "header": {
+      "navLabel": "Main menu",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "nav": {
+        "label": "The label",
+        "benchmark": "The benchmark",
+        "conseil": "Consulting",
+        "formations": "Training",
+        "conferences": "Talks",
+        "ressources": "Resources"
+      },
+      "cta": "Test my eligibility"
+    },
+    "footer": {
+      "tagline": "WEL – Women Equity Label · The reference for workplace equality between women and men",
+      "linkedin": "LinkedIn",
+      "mentions": "Legal notice",
+      "privacy": "Privacy",
+      "cookies": "Cookies"
+    },
+    "home": {
+      "eyebrow": "WEL (Women Equity Label)",
+      "h1": "WEL, the reference label <br>for workplace equality <br><span class=\"it\">between women and men</span>",
+      "ctaTest": "Test my eligibility",
+      "ctaLabel": "I want to be Welbellised",
+      "tagline": "The first European label that certifies and supports companies",
+      "trust": {
+        "title": "They trust us",
+        "sub": "Certified companies, organisations we support and partners of the WEL ecosystem",
+        "seenIn": "As seen in"
+      },
+      "why": {
+        "st": "Why the WEL label",
+        "h2": "What the label <span class=\"it v\">changes for you</span>",
+        "intro": "WEL in figures, among the companies we support:",
+        "stats": [
+          {
+            "n": "−2 points",
+            "l": "in the pay gap between women and men"
+          },
+          {
+            "n": "+20 %",
+            "l": "in gender balance in recruitment"
+          },
+          {
+            "n": "+14 %",
+            "l": "in women promoted to management positions"
+          }
+        ],
+        "note": "Averages observed among companies supported by WEL between 2025 and 2026.",
+        "passedH2": "They went <span class=\"it v\">through WEL</span>",
+        "seeLabeled": "See the certified companies →"
+      },
+      "testimonials": [
+        {
+          "alt": "Clémentine Chevrier",
+          "q": "“For us, the WEL label was an opportunity to shine a light on our commitment, both internally and externally.”",
+          "name": "Clémentine Chevrier",
+          "role": "HR Manager, Valeuriad"
+        },
+        {
+          "alt": "Xavier Maire",
+          "q": "“The idea is not just to get a stamp saying we have a label; it is to be able to progress together with an outside perspective.”",
+          "name": "Xavier Maire",
+          "role": "Founder, Kanoma"
+        },
+        {
+          "alt": "Cassandre Guillet",
+          "q": "“We really appreciated the support offered throughout the certification process: there is a genuine sense of commitment at WEL.”",
+          "name": "Cassandre Guillet",
+          "role": "HR, Inclusion and Diversity Manager, Kanoma"
+        },
+        {
+          "alt": "Stéphane Maisonneuve",
+          "q": "“Running an initiative with WEL keeps us from resting on our laurels and holds up a mirror to our actions.”",
+          "name": "Stéphane Maisonneuve",
+          "role": "Deputy Managing Director, Valeuriad"
+        },
+        {
+          "alt": "Nabila Hocquard",
+          "q": "“I found the session particularly interesting and dynamic, notably thanks to the various games and role-plays on offer.”",
+          "name": "Nabila Hocquard",
+          "role": "Communications & Marketing Manager, CSR Lead, Mobiapps"
+        },
+        {
+          "alt": "The Prolaser team",
+          "q": "“WEL combines expertise, clear teaching and attentive listening to move our project forward effectively. A high-quality collaboration that we recommend.”",
+          "name": "Jean-Marc Aubineau",
+          "role": "Founder and Managing Director, Prolaser"
+        },
+        {
+          "alt": "Annabelle Sadet",
+          "q": "“This certification was not just an action plan: it was also a whole ecosystem, support from A to Z.”",
+          "name": "Annabelle Sadet",
+          "role": "Human Resources Manager, Mobiapps"
+        },
+        {
+          "alt": "Arnaud Guibret",
+          "q": "“The support provided by the WEL label teams enabled us, in record time, to obtain a diagnostic and an action plan perfectly tailored to our organisation.”",
+          "name": "Arnaud Guibret",
+          "role": "Human Resources Manager, La Cité des Congrès de Nantes"
+        }
+      ],
+      "label": {
+        "st": "The WEL label",
+        "h2": "Much more than a score: a diagnostic, an action plan and <span class=\"it v\">recognition</span>",
+        "svgAria": "The WEL framework and its 4 pillars: 1 Governance, 2 Equal pay, 3 Prevention of sexism and harassment, 4 Work-life balance",
+        "pillarWord": "PILLAR",
+        "center": "framework",
+        "pillars": [
+          {
+            "name": "Governance",
+            "lines": [
+              "Governance"
+            ]
+          },
+          {
+            "name": "Equal pay",
+            "lines": [
+              "Equal pay"
+            ]
+          },
+          {
+            "name": "Prevention of sexism and harassment",
+            "lines": [
+              "Prevention of",
+              "sexism and",
+              "harassment"
+            ]
+          },
+          {
+            "name": "Work-life balance",
+            "lines": [
+              "Work-life",
+              "balance"
+            ]
+          }
+        ],
+        "intro": "The label is built on the <b>WEL framework</b>: 4 pillars covering every aspect of workplace equality, well beyond the indicators of the Index de l'égalité (France's mandatory gender equality index).",
+        "checks": [
+          {
+            "t": "Measurable criteria, not self-declared ones",
+            "d": "Every answer is backed by documentary evidence."
+          },
+          {
+            "t": "An independent ethics committee",
+            "d": "It safeguards the rigour and integrity of the framework."
+          },
+          {
+            "t": "A framework aligned with regulations",
+            "d": "Index de l'égalité, loi Rixain (French law setting gender quotas in senior management), CSRD, European directive."
+          }
+        ],
+        "cta": "I want to be Welbellised"
+      },
+      "offers": {
+        "st": "Our offers",
+        "h2": "Measure, act, <span class=\"it v\">gain recognition</span>",
+        "badge": "★ Flagship offer",
+        "items": [
+          {
+            "title": "Certification",
+            "text": "The first European label for workplace equality. Gain recognition for your commitment and move from measurement to action, with a prioritised plan and 3 years of support.",
+            "cta": "Discover the label",
+            "alt": "The Valeuriad team, a WEL-certified company"
+          },
+          {
+            "title": "Benchmark",
+            "text": "See where you stand against your sector, or measure practices across your entire network, to target the actions that matter.",
+            "cta": "Learn more",
+            "alt": "WEL benchmark dashboard"
+          },
+          {
+            "title": "Consulting",
+            "text": "Pay transparency, women's access to senior leadership positions, prevention of sexism: an engagement focused on your issue.",
+            "cta": "Learn more",
+            "alt": "Two colleagues reviewing a document"
+          },
+          {
+            "title": "Training & talks",
+            "text": "Interactive, playful formats to raise awareness among your teams and change practices.",
+            "cta": "Learn more",
+            "alt": "A WEL talk in front of a packed room"
+          }
+        ]
+      },
+      "video": {
+        "st": "Testimonial",
+        "h2": "They say it <span class=\"it v\">better than we do</span>",
+        "intro": "Annabelle Sadet, Human Resources Manager at Mobiapps, explains what WEL certification has brought to her company. <b class=\"nw\">Video · 45 s</b>",
+        "quote": "“For us, it was really the opportunity to get started and to take concrete action.”",
+        "author": "<b>Annabelle Sadet</b>, Human Resources Manager, Mobiapps"
+      },
+      "faq": {
+        "st": "Frequently asked questions",
+        "items": [
+          {
+            "q": "How long does it take to obtain the label?",
+            "a": "From 6 weeks, from the questionnaire to the award of the certificate."
+          },
+          {
+            "q": "How much time does it require from HR teams?",
+            "a": "[X heures]: WEL is designed to call on your teams as little as possible."
+          },
+          {
+            "q": "How much does certification cost?",
+            "a": "From 4 900 € HT (excluding VAT). The price then depends on your headcount and scope: we will send you a tailored proposal."
+          },
+          {
+            "q": "How long is the label valid?",
+            "a": "3 years, with support throughout the period."
+          },
+          {
+            "q": "Can we start without aiming for the label straight away?",
+            "a": "Yes: training, benchmark or diagnostic alone. Each step then counts towards certification."
+          }
+        ]
+      },
+      "cta": {
+        "h2": "What if your company were the next to be <span class=\"it\">WEL-certified</span>?",
+        "btn1": "Test my eligibility",
+        "btn2": "Book a 30-minute call"
+      }
+    },
+    "benchmark": {
+      "st": "Equality benchmark",
+      "h1": "Know where you stand, <span class='it v'>to act more effectively</span>",
+      "lead": "Two benchmarks to steer your workplace equality policy: position your company within its sector, or measure practices across your entire network. With targeted actions as the outcome.",
+      "cards": [
+        {
+          "tag": "Your company",
+          "title": "Sector benchmark",
+          "quote": "“Where do we stand against our sector?”",
+          "items": [
+            "Your indicators compared with those of your sector and your competitors",
+            "Sourced and dated data",
+            "A foundation for setting your objectives"
+          ],
+          "cta": "See the sector benchmark ↓"
+        },
+        {
+          "tag": "Your network",
+          "title": "Network benchmark",
+          "quote": "“Where do our distributors, subsidiaries and franchisees stand?”",
+          "items": [
+            "Head office view: the entire network in one dashboard",
+            "Entity view: a score, a badge and an action plan for each one",
+            "The most advanced entities, ready for the label",
+            "An annual edition to measure progress"
+          ],
+          "cta": "See the network benchmark ↓"
+        }
+      ],
+      "sect": {
+        "kicker": "Sector benchmark · your company",
+        "h2": "Your position against <span class='it v'>your sector</span>",
+        "p": "A platform to position your company precisely against its sector and competitors, before committing to next steps. Sourced, dated and anonymised data.",
+        "videoAria": "Film: the sector benchmark in 21 seconds",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Your position",
+            "d": "Your indicators compared with the median and the best practices in your sector."
+          },
+          {
+            "n": "02",
+            "t": "Your gaps",
+            "d": "Your ranking, your strengths and your priority areas for improvement."
+          },
+          {
+            "n": "03",
+            "t": "Your action ideas",
+            "d": "Concrete action ideas, inspired by practices that have proven themselves in your sector."
+          }
+        ]
+      },
+      "net": {
+        "kicker": "Network benchmark · your network",
+        "h2": "A platform to help <span class='it lv'>your entire network</span> progress",
+        "p": "Two views on a single platform: head office steers its entire network, and each entity views its own results. An annual edition makes it possible to measure progress.",
+        "canInclude": "Your network may include:",
+        "chips": [
+          "Distributors",
+          "Subsidiaries",
+          "Franchisees",
+          "Suppliers",
+          "Branches and points of sale"
+        ],
+        "imgAlt": "WEL network benchmark dashboard",
+        "caption": "Illustrative example, fictitious data.",
+        "cols": [
+          {
+            "t": "Head office view",
+            "items": [
+              "Participation across the entire network, by region and by size",
+              "The network's average score and its breakdown by maturity level",
+              "The entities ready to apply for the WEL label",
+              "The network's strengths and priorities across the 4 pillars",
+              "Progress from one edition to the next, and an annual report"
+            ]
+          },
+          {
+            "t": "Entity view",
+            "items": [
+              "Its score out of 100 and its level: Foundations, Progress or Excellence",
+              "Its anonymous position among comparable entities",
+              "Its results on each of the 4 pillars",
+              "Its next steps: an action plan, then the application for the WEL label"
+            ]
+          },
+          {
+            "t": "Confidentiality",
+            "items": [
+              "WEL conducts the benchmark as an independent third party",
+              "Head office only has access to consolidated data; each entity chooses what it shares",
+              "Comparisons are only displayed for sufficiently representative groups"
+            ]
+          }
+        ],
+        "videoAria": "Film: the network benchmark in 23 seconds"
+      },
+      "table": {
+        "st": "In summary",
+        "h2": "Sector or network: <span class='it v'>the differences</span>",
+        "colA": "Sector benchmark",
+        "colB": "Network benchmark",
+        "rows": [
+          {
+            "h": "The question",
+            "a": "Where does my company stand against its sector and competitors?",
+            "b": "Where does my network stand, entity by entity?"
+          },
+          {
+            "h": "Who it is for",
+            "a": "A company, a subsidiary, a site",
+            "b": "A network head: distributors, subsidiaries, franchisees, suppliers"
+          },
+          {
+            "h": "Data",
+            "a": "Data from your sector and your competitors, sourced and anonymised",
+            "b": "Online questionnaire completed by each entity"
+          },
+          {
+            "h": "Deliverable",
+            "a": "Your position in figures against the sector",
+            "b": "Dashboard for head office; score, badge and action plan for each entity"
+          },
+          {
+            "h": "Frequency",
+            "a": "One edition per year to measure progress",
+            "b": "One edition per year to measure progress"
+          }
+        ]
+      },
+      "pillars": {
+        "st": "The common framework",
+        "h2": "The 4 pillars <span class='it v'>of the WEL label</span>",
+        "p": "Both benchmarks are based on the WEL label framework: their results fit fully into the certification process.",
+        "word": "PILLAR",
+        "names": [
+          "Governance",
+          "Equal pay",
+          "Prevention of sexism and harassment",
+          "Work-life balance"
+        ]
+      },
+      "practical": {
+        "title": "In practice",
+        "rows": [
+          "<b>Demo:</b> 45 min, by appointment",
+          "<b>Data:</b> sourced, dated, anonymised",
+          "<b>Price:</b> on quotation, depending on scope"
+        ],
+        "cta": "Request a demo"
+      },
+      "cta": {
+        "h2": "The benchmark, <span class='it'>a first step</span> towards the label",
+        "p": "The benchmark establishes where you stand on the 4 pillars. The most advanced companies and entities can then apply directly for the WEL label.",
+        "btn1": "Book a 30-minute call",
+        "btn2": "Discover the label"
+      }
+    },
+    "conseil": {
+      "st": "Consulting engagement",
+      "h1": "Engagements focused <span class='it v'>on your issues</span>",
+      "lead": "Pay transparency, women's access to senior leadership positions, prevention of sexism… We work on a specific issue, or provide ongoing support for your workplace equality approach.",
+      "btn1": "Book a 30-minute call",
+      "btn2": "Discover the label",
+      "situations": {
+        "st": "When to call on us",
+        "h2": "Are you in one of <span class='it v'>these situations?</span>",
+        "items": [
+          "Your equality agreement or action plan is about to expire",
+          "Your Index de l'égalité professionnelle (France's mandatory gender equality index) is falling or has plateaued",
+          "The European pay transparency directive is approaching",
+          "Your management committee and management positions still include few women",
+          "Certain occupations struggle to attract and retain women",
+          "A report of sexism or harassment has alerted you",
+          "Your harassment officers need to be trained and equipped",
+          "You wish to prepare for certification"
+        ],
+        "note": "Each one calls for a different response: we build the engagement from your situation, not from a standard offer."
+      },
+      "missions": {
+        "imgAlt": "Two colleagues reviewing a document together",
+        "starsAria": "5 stars out of 5",
+        "quote": "“WEL combines expertise, clear teaching and attentive listening to move our project forward effectively. A high-quality collaboration that we recommend.”",
+        "author": "<b>Jean-Marc Aubineau</b>, Founder and Managing Director, Prolaser",
+        "st": "Focused engagements",
+        "h2": "One engagement, <span class='it v'>your issue</span>",
+        "p": "Each engagement addresses a specific issue. A few examples of the issues we work on:",
+        "eg": "For example",
+        "items": [
+          "Pay transparency",
+          "Women's access to senior leadership positions",
+          "Prevention of sexism and harassment",
+          "Gender balance across occupations",
+          "Equality agreement and compliance"
+        ],
+        "more": "… and any other workplace equality issue specific to your organisation."
+      },
+      "method": {
+        "st": "Our method",
+        "h2": "Four steps, <span class='it dv'>a single point of contact</span>",
+        "p": "From the first conversation to the monitoring of results, the same point of contact supports you at every step.",
+        "steps": [
+          {
+            "t": "Define the scope",
+            "d": "Together we define the scope of the engagement. For large organisations, we start with an initial pilot scope."
+          },
+          {
+            "t": "Analyse",
+            "d": "A review focused on your issue: your data, your practices, your processes."
+          },
+          {
+            "t": "Prioritise",
+            "d": "A concrete action plan, prioritised and adapted to your sector."
+          },
+          {
+            "t": "Support over time",
+            "d": "Implementation, team training and progress monitoring, beyond the engagement."
+          }
+        ]
+      },
+      "deliver": {
+        "st": "What you get",
+        "h2": "Deliverables that are <span class='it v'>concrete and usable</span>",
+        "items": [
+          {
+            "t": "A focused review",
+            "d": "Your strengths, your gaps and your risks on the issue addressed, backed by your data."
+          },
+          {
+            "t": "Concrete recommendations",
+            "d": "Actions focused on the issue of the engagement, prioritised, each with an owner and a timeline."
+          },
+          {
+            "badge": "HR · CSRD",
+            "t": "Indicators ready for your HR and CSRD reporting",
+            "d": "A dashboard you can use directly in your social report, your sustainability report and your discussions with investors."
+          },
+          {
+            "t": "Presentation materials",
+            "d": "Presentations tailored to your senior management, your management committee and your CSE (the French works council)."
+          },
+          {
+            "t": "Ready-to-use tools",
+            "d": "Templates, a reporting procedure, practical guides for managers: everything you need to take action without delay."
+          },
+          {
+            "t": "Monitoring over time",
+            "d": "Regular reviews to measure progress, adjust the plan and prepare for your next deadlines."
+          }
+        ],
+        "deco": {
+          "c1": {
+            "k": "Review",
+            "title": "Pay transparency: your gaps by category",
+            "rows": [
+              "Executives",
+              "Supervisors",
+              "Clerical staff",
+              "Manual workers"
+            ]
+          },
+          "c2": {
+            "title": "2027 action plan",
+            "count": "12 actions",
+            "head": [
+              "Action",
+              "Owner",
+              "Level"
+            ],
+            "rows": [
+              [
+                "Pay scale",
+                "HRD · Q1",
+                "Priority 1"
+              ],
+              [
+                "Talent pool for the management committee",
+                "CEO · Q2",
+                "Priority 1"
+              ],
+              [
+                "Manager training",
+                "HR · Q2",
+                "Priority 2"
+              ],
+              [
+                "Work-life charter",
+                "CSE · Q3",
+                "Priority 2"
+              ]
+            ]
+          },
+          "c3": {
+            "title": "Monitoring dashboard",
+            "badge": "CSRD export",
+            "kpis": [
+              {
+                "v": "38 %",
+                "l": "women on the management committee"
+              },
+              {
+                "v": "-4 pts",
+                "l": "pay gap"
+              },
+              {
+                "v": "9/12",
+                "l": "actions launched"
+              }
+            ],
+            "note": "Illustrative data"
+          }
+        }
+      },
+      "done": {
+        "st": "They have trusted us",
+        "h2": "Examples of <span class='it v'>completed engagements</span>",
+        "items": [
+          {
+            "tag": "Governance",
+            "t": "Women's access to senior leadership positions",
+            "d": "Identify the obstacles in career paths and strengthen the presence of women on management and executive committees."
+          },
+          {
+            "tag": "Finance",
+            "t": "Investment funds and equality",
+            "d": "Integrate equality into investment practices and portfolio monitoring."
+          },
+          {
+            "tag": "Food industry · Transport",
+            "t": "Gender balance across occupations",
+            "d": "Remove the barriers to attracting and recruiting women where they are under-represented."
+          },
+          {
+            "tag": "Compliance",
+            "t": "Regulatory support",
+            "d": "Drafting and implementation of the equality agreement, compliance, training of harassment officers."
+          }
+        ]
+      },
+      "ext": {
+        "kicker": "Another option · Outsourced equality lead",
+        "h2": "Equality expertise <span class='it lv'>at your side</span>, without recruiting",
+        "p": "A WEL expert becomes your workplace equality lead: he or she steers the approach over time, in liaison with your HR Director, your senior management and your CSE.",
+        "forWho": "<b>Who it is for:</b> SMEs and mid-sized companies without a dedicated function, and large groups that need occasional reinforcement.",
+        "missionsTitle": "Responsibilities",
+        "missions": [
+          "Steering and monitoring the equality action plan",
+          "Preparing the Index and the equality agreement",
+          "Regulatory watch, including pay transparency",
+          "Coordinating harassment officers and liaising with the CSE",
+          "Supporting senior management when a report is made",
+          "Awareness-raising actions and internal communication"
+        ],
+        "formats": [
+          {
+            "tag": "Essential",
+            "t": "1 day per month",
+            "d": "Monitoring of the action plan, regulatory watch and a monthly review with the HR Director."
+          },
+          {
+            "tag": "Steering",
+            "t": "2 to 3 days per month",
+            "d": "Full steering of the approach, facilitation of governance bodies and internal communication."
+          },
+          {
+            "tag": "Reinforcement",
+            "t": "Over a defined period",
+            "d": "An agreement to negotiate, pay transparency to prepare, a reorganisation to support."
+          }
+        ],
+        "note": "Indicative formats, adjusted to your organisation.",
+        "cta": "Discuss your needs"
+      },
+      "quote": {
+        "starsAria": "5 stars out of 5",
+        "q": "“WEL enabled us, in record time, to obtain a diagnostic and an action plan perfectly tailored to our organisation.”",
+        "author": "<b>Arnaud Guibret</b>, Human Resources Manager, La Cité des Congrès de Nantes"
+      },
+      "practical": {
+        "title": "In practice",
+        "rows": [
+          "<b>Duration:</b> according to the scope defined together",
+          "<b>Location:</b> on site or remotely",
+          "<b>Contacts:</b> HR, CSR, senior management, CSE",
+          "<b>Price:</b> on quotation"
+        ],
+        "cta": "Book a 30-minute call"
+      },
+      "cta": {
+        "h2": "Consulting, <span class='it'>a springboard</span> to the label",
+        "p": "Each engagement can be carried out independently. If you later wish to gain recognition for your approach, the work done counts fully towards WEL certification.",
+        "btn1": "Book a 30-minute call",
+        "btn2": "Discover the label"
+      }
+    },
+    "shared": {
+      "tested": "They tried it",
+      "starsAria": "5 stars out of 5",
+      "testimonials": [
+        {
+          "q": "“A particularly interesting and dynamic format, thanks to the games and role-plays on offer. You come away with a clear view of the subject.”",
+          "name": "Nabila Hocquard",
+          "role": "Communications & Marketing Manager, Mobiapps"
+        },
+        {
+          "q": "“WEL combines expertise, clear teaching and attentive listening to move our project forward effectively. A high-quality collaboration that we recommend.”",
+          "name": "Jean-Marc Aubineau",
+          "role": "Managing Director, Prolaser"
+        },
+        {
+          "q": "“WEL enabled us, in record time, to obtain a diagnostic and an action plan perfectly tailored to our organisation.”",
+          "name": "Arnaud Guibret",
+          "role": "HR Manager, La Cité des Congrès de Nantes"
+        }
+      ],
+      "budget": "The budget can be carried by the HR, CSR, Communications or Business Development departments.",
+      "program": "Discover the programme →",
+      "alsoConf": "Also available as a talk"
+    },
+    "formations": {
+      "st": "Training and workshops",
+      "h1": "Changing practices <span class='it v'>for the long term</span>",
+      "lead": "Our ambition is not to make your teams feel guilty, but to lead them to question their habits. Games, workshops and training on gender equality, tailor-made for your teams. On site or remotely, all year round and during the week of 8 March.",
+      "formats": [
+        {
+          "b": "30 min",
+          "s": "Lunch-break game",
+          "badge": "Games"
+        },
+        {
+          "b": "½ day",
+          "s": "Participatory workshop"
+        },
+        {
+          "b": "1 day",
+          "s": "In-depth training"
+        },
+        {
+          "b": "Tailor-made",
+          "s": "Adapted theme and format"
+        }
+      ],
+      "phares": {
+        "h2": "Our <span class='it v'>flagship</span> training courses",
+        "pil": "Each one prepares a pillar of the WEL label",
+        "p": "Six training courses built from our engagements in companies, with a detailed programme and precise objectives.",
+        "cards": [
+          {
+            "tag": "Training · Managers",
+            "title": "Everyday sexism: what we no longer see",
+            "desc": "Spot normalised behaviours, understand their effects and know how to react.",
+            "dur": "1h to ½ day",
+            "aud": "Managers, HR",
+            "place": "On site or remotely"
+          },
+          {
+            "tag": "Training · Officers",
+            "title": "Harassment officer: knowing how to spot, knowing how to act",
+            "desc": "Training for officers in charge of sexual harassment and sexist behaviour, on both the CSE (the French works council) side and the employer side.",
+            "dur": "1 day",
+            "aud": "CSE and HR officers",
+            "place": "On site or remotely"
+          },
+          {
+            "tag": "Training",
+            "title": "Invisible disabilities & mental health: women under the radar",
+            "desc": "Understand why certain difficulties remain less often identified in women, and their consequences at work.",
+            "dur": "From 1h",
+            "aud": "Employees, managers",
+            "place": "On site or remotely"
+          },
+          {
+            "tag": "Training",
+            "title": "Women's leadership: daring to take your place",
+            "desc": "What holds back women's access to positions of responsibility, and how to remove these obstacles.",
+            "dur": "From 1h",
+            "aud": "All employees",
+            "place": "On site or remotely"
+          },
+          {
+            "tag": "Training · Managers",
+            "title": "Unconscious bias: do we really decide objectively?",
+            "desc": "Recruitment, annual reviews, promotions, allocation of assignments: spot the biases that distort decisions, and correct them.",
+            "dur": "1h to ½ day",
+            "aud": "Managers",
+            "place": "On site or remotely"
+          },
+          {
+            "tag": "Training",
+            "title": "Gender equality: what place for men?",
+            "desc": "Involve men in the approach, without guilt: what they gain from it and what they can change from tomorrow.",
+            "dur": "From 1h",
+            "aud": "Employees, managers",
+            "place": "On site or remotely"
+          }
+        ]
+      },
+      "all": {
+        "title": "And <span class='it lv'>12 other</span> training courses and workshops",
+        "sub": "Games on everyday sexism, women's health, parenthood, careers…",
+        "btn": "See all our training courses ▾"
+      },
+      "groups": [
+        {
+          "h2": "Everyday sexism",
+          "pil": "Prepares pillar 3 of the label: prevention of sexism and harassment",
+          "p": "Spot sexist remarks and behaviours, even unintentional ones, and know how to respond to them.",
+          "cards": [
+            {
+              "tag": "Game · Most requested",
+              "title": "Cards on the table: let's talk about sexism!",
+              "desc": "Our flagship game: characterise everyday situations and find the right reflexes. Possible over lunchtime.",
+              "dur": "30 min",
+              "aud": "All employees",
+              "place": "On site"
+            },
+            {
+              "tag": "Game · Theme of your choice",
+              "title": "The buzzer quiz",
+              "desc": "In teams, buzzer in hand: preconceived ideas fall away in good spirits. Sexism, women's health, parenthood or careers.",
+              "dur": "30 min",
+              "aud": "All employees",
+              "place": "On site or remotely"
+            },
+            {
+              "tag": "Game · Theme of your choice",
+              "title": "Scratch cards",
+              "desc": "Scratch cards to deconstruct preconceived ideas, on the subject of your choice. Facilitated by WEL or simply left out for self-service.",
+              "dur": "30 min",
+              "aud": "All employees",
+              "place": "On site"
+            },
+            {
+              "tag": "Game · Anonymous answers",
+              "title": "“To dare or not to dare?” quiz",
+              "desc": "5 situations, anonymous answers and a group debrief to talk with complete frankness.",
+              "dur": "From 30 min",
+              "aud": "All employees",
+              "place": "On site or remotely"
+            },
+            {
+              "tag": "Game · In teams",
+              "title": "Escape game: breaking out of everyday sexism",
+              "desc": "In teams, solve puzzles about bias and the gaps between women and men.",
+              "dur": "1h",
+              "aud": "All employees",
+              "place": "On site"
+            },
+            {
+              "tag": "Workshop · Theatre · With Ça fait sens",
+              "title": "Forum theatre",
+              "desc": "A scene of everyday sexism is performed, then replayed by the audience to change the ending. With Ça fait sens.",
+              "dur": "1h30",
+              "aud": "All employees",
+              "place": "On site"
+            }
+          ]
+        },
+        {
+          "h2": "Women's health, disability & quality of working life",
+          "pil": "Prepares pillar 4 of the label: work-life balance",
+          "p": "Endometriosis, hormonal transitions, menopause, mental health: subjects that are still taboo at work. In collaboration with Ça fait sens, Carole Sens's agency specialising in invisible disability, mental health and quality of life at work.",
+          "cards": [
+            {
+              "tag": "Training · Most requested",
+              "title": "Lifting the taboos on women's health",
+              "desc": "Endometriosis, menopause, andropause, invisible disabilities: reference points for talking about them and finding support, while respecting privacy.",
+              "dur": "From 1h",
+              "aud": "Employees, managers",
+              "place": "On site or remotely"
+            },
+            {
+              "tag": "Game · With Ça fait sens",
+              "title": "The invisible disabilities game",
+              "desc": "Understand why these difficulties go unnoticed more often in women.",
+              "dur": "From 30 min",
+              "aud": "All employees",
+              "place": "On site"
+            },
+            {
+              "tag": "Prevention · Tailor-made",
+              "title": "Your gender-sensitive DUERP",
+              "desc": "Integrate the risks specific to women and to men into your DUERP (the mandatory French occupational risk assessment document).",
+              "dur": "Tailor-made",
+              "aud": "HR, prevention officers, CSE"
+            }
+          ]
+        },
+        {
+          "h2": "Parenthood & work-life balance",
+          "pil": "Prepares pillar 4 of the label: parenthood and carers",
+          "cards": [
+            {
+              "tag": "Training · WEL guide",
+              "title": "Parenthood in all its forms",
+              "desc": "Assisted reproduction, adoption, co-parenting, blended families, perinatal bereavement, the place of fathers: the diversity of paths and the right reflexes. Comes with the WEL parenthood guide.",
+              "dur": "From 1h",
+              "aud": "Employees, managers, HR",
+              "place": "On site or remotely"
+            },
+            {
+              "tag": "Training",
+              "title": "Work-life balance",
+              "desc": "Remote working, return from maternity leave, the role of carer, mental load: setting your limits and knowing your rights.",
+              "dur": "From 1h",
+              "aud": "All employees",
+              "place": "On site or remotely"
+            }
+          ]
+        },
+        {
+          "h2": "Careers & leadership",
+          "pil": "Prepares pillars 1 and 2 of the label: governance and equal pay",
+          "p": "Negotiation, access to positions of responsibility, the role of men and managers, financial independence: where career paths narrow, and how to open them up again.",
+          "cards": [
+            {
+              "tag": "Training",
+              "title": "Financial independence: what is at stake right now",
+              "desc": "Part-time work, leave, separation: what weighs on your career path and your future pension, and who to turn to.",
+              "dur": "From 1h",
+              "aud": "All employees",
+              "place": "On site or remotely"
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "h2": "A training course is <span class='it'>a first step</span> towards the label",
+        "p": "Each session prepares one of the 4 pillars of the WEL label. Let's put together your programme, one-off or across the year.",
+        "btn1": "Book a 30-minute call",
+        "btn2": "Discover the label"
+      }
+    },
+    "conferences": {
+      "st": "Talks",
+      "h1": "Talks to advance workplace <span class='it v'>equality</span>",
+      "lead": "Interactive talks lasting 1h to 1h30, tailor-made for your organisation, on one or several sites. Led by Eugénie Druart, CEO of WEL, and by our network of expert speakers in workplace equality, occupational health and the prevention of gender-based violence.",
+      "btn1": "Request a talk",
+      "btn2": "Book a 30-minute call",
+      "seenIn": "As seen in",
+      "heroAlt": "A WEL talk",
+      "feats": [
+        {
+          "b": "Tailor-made",
+          "s": "Each talk is built around your sector, your issues and your audience."
+        },
+        {
+          "b": "Interactive",
+          "s": "Quizzes, live polls and time for discussion: the audience takes an active part."
+        },
+        {
+          "b": "Multi-site",
+          "s": "On site, remote or hybrid, followed live from several sites."
+        },
+        {
+          "b": "For everyone",
+          "s": "One message for all employees, from the executive committee to field teams."
+        }
+      ],
+      "ex": {
+        "st": "They have trusted us",
+        "h2": "Examples of <span class='it v'>talks</span>",
+        "imgAlt": "A WEL talk in front of a packed room",
+        "items": [
+          {
+            "alt": "Audencia",
+            "org": "Audencia",
+            "title": "Gender equality at work: see you in 2167",
+            "meta": "October 2026 · 150 people"
+          },
+          {
+            "alt": "CCI",
+            "org": "CCI Nantes",
+            "title": "The position of women in the professional world",
+            "meta": "June 2026 · 150 people"
+          },
+          {
+            "alt": "Glion Institute of Higher Education",
+            "org": "Glion Institute of Higher Education (GIHE), Switzerland",
+            "title": "Women & entrepreneurship",
+            "meta": "June 2026 · 400 people"
+          },
+          {
+            "alt": "La French Tech",
+            "org": "La French Tech",
+            "title": "The place of women in tech",
+            "meta": "September 2026 · 400 people"
+          }
+        ]
+      },
+      "themes": {
+        "st": "Our themes",
+        "h2": "Talk themes, <span class='it v'>adaptable</span> to your audience",
+        "p": "Each theme can also be extended with a training course or workshop for your managers and teams.",
+        "ask": "Request this talk →",
+        "more": "Learn more →",
+        "cards": [
+          {
+            "tag": "Everyday sexism",
+            "title": "Everyday sexism: understanding in order to act",
+            "desc": "What everyday sexism is and why it goes unnoticed, its three forms (disguised, benevolent, hostile), the legal framework, and time for discussion with the room.",
+            "dur": "1h",
+            "aud": "The whole company"
+          },
+          {
+            "tag": "Women's health",
+            "title": "Lifting the taboos on women's health",
+            "desc": "Endometriosis, hormonal transitions, menopause, invisible disabilities: reference points for talking about them and finding support, while respecting privacy.",
+            "dur": "1h, discussion included",
+            "aud": "Employees, managers"
+          },
+          {
+            "tag": "Mental health · Disability",
+            "title": "Invisible disabilities & mental health: women under the radar",
+            "desc": "Why certain difficulties remain less often identified in women, and their consequences at work.",
+            "dur": "1h to 1h30",
+            "aud": "Employees, managers, HR"
+          },
+          {
+            "tag": "Parenthood",
+            "title": "Parenthood in all its forms",
+            "desc": "Assisted reproduction, adoption, co-parenting, blended families, perinatal bereavement, the place of fathers: the diversity of paths and the right everyday reflexes.",
+            "dur": "1h, discussion included",
+            "aud": "Employees, managers, HR"
+          },
+          {
+            "tag": "Work-life balance",
+            "title": "Work-life balance",
+            "desc": "Remote working, return from maternity leave, the role of carer, mental load: setting your limits and knowing your rights.",
+            "dur": "1h",
+            "aud": "All employees"
+          },
+          {
+            "tag": "Careers & leadership",
+            "title": "Women's leadership: daring to take your place",
+            "desc": "What holds back women's access to positions of responsibility, and how to remove these obstacles.",
+            "dur": "1h to 1h30",
+            "aud": "All employees"
+          },
+          {
+            "tag": "Careers & leadership",
+            "title": "Gender equality: what place for men?",
+            "desc": "Make equality a collective project, driven by women and men alike, without guilt.",
+            "dur": "1h to 1h30",
+            "aud": "Employees, managers, management committee"
+          },
+          {
+            "tag": "Careers & leadership",
+            "title": "Unconscious bias: do we really decide objectively?",
+            "desc": "The automatic patterns that influence recruitment, appraisal, promotion and the allocation of opportunities.",
+            "dur": "1h to 1h30",
+            "aud": "Managers, HR, management committee"
+          },
+          {
+            "tag": "Careers & leadership",
+            "title": "Financial independence: what is at stake right now",
+            "desc": "Part-time work, leave, separation: what weighs on your career path and your future pension, and who to turn to.",
+            "dur": "1h",
+            "aud": "All employees"
+          }
+        ],
+        "custom": {
+          "tag": "Tailor-made",
+          "title": "Your topic, your event",
+          "desc": "Quality of working life, disability and inclusion, women's health at work, equality in your sector: we build the talk around your issues.",
+          "cta": "Tell us about it →"
+        }
+      },
+      "part": {
+        "h2": "A talk that gets people involved",
+        "items": [
+          "Interactive quizzes to test perceptions and deconstruct certain preconceived ideas",
+          "Live polls and discussion with participants",
+          "Situations inspired by events actually experienced in companies",
+          "Time for discussion with the room",
+          "Levers for action that can be applied directly day to day"
+        ]
+      },
+      "practical": {
+        "h2": "In practice",
+        "rows": [
+          "<b>Duration:</b> 1h to 1h30, discussion included",
+          "<b>Format:</b> on site, remote, hybrid or webinar",
+          "<b>Several sites:</b> followed live from several sites or from home",
+          "<b>Occasions:</b> 8 March, 25 January, SEEPH (European Disability Employment Week), management seminar, convention, network or client event",
+          "<b>Price:</b> on quotation"
+        ],
+        "lastLabel": "Highlight day:",
+        "lastPre": " a talk in the morning, then games or a ",
+        "lastLink": "training course",
+        "lastPost": " in the afternoon."
+      },
+      "cta": {
+        "h2": "Let's build <span class='it'>your talk</span> together",
+        "p": "Theme, format, number of sites: each talk adapts to your organisation and your event.",
+        "btn1": "Book a 30-minute call",
+        "btn2": "See the training courses"
+      }
+    },
+    "ressources": {
+      "st": "Resources",
+      "h1": "Understand, measure, <span class='it v'>act</span>",
+      "lead": "Analysis, methods and tools to advance workplace equality between women and men in your organisation.",
+      "navAria": "Page sections",
+      "chips": [
+        "Press",
+        "Articles",
+        "Parenthood guide",
+        "IPEP®"
+      ],
+      "press": {
+        "st": "Press and podcasts",
+        "h2": "They talk <span class='it v'>about WEL</span>",
+        "items": [
+          {
+            "alt": "Ouest-France",
+            "tag": "Article",
+            "title": "“From this Thursday, French women stop being paid”: a Nantes-based label for equal pay in companies",
+            "src": "Ouest-France · 19 November 2026",
+            "more": "Read the article ↗"
+          },
+          {
+            "alt": "Le Parisien Étudiant",
+            "tag": "Talk",
+            "title": "Talk by Eugénie Druart: gender equality in companies and the Women Equity Label",
+            "src": "Le Parisien Étudiant · Audencia, Nantes",
+            "more": "See the announcement ↗"
+          },
+          {
+            "alt": "Spotify",
+            "brand": "HeForShe Audencia",
+            "tag": "Podcast",
+            "title": "Gender equality at work: see you in 2167 with Eugénie Druart",
+            "src": "HeForShe Audencia podcast",
+            "more": "Listen on Spotify ↗",
+            "more2": "Other platforms ↗"
+          }
+        ]
+      },
+      "articles": {
+        "st": "Our articles",
+        "h2": "Analysis and <span class='it v'>methods</span>",
+        "featTag": "Featured · Regulation",
+        "banner": "Do you support future or new parents? Discover our <span class='it'>Parenthood guide</span> for companies.",
+        "bannerBtn": "Discover the guide"
+      },
+      "tools": {
+        "st": "Our tools",
+        "h2": "Tools to <span class='it v'>take action</span>",
+        "items": [
+          {
+            "tag": "WEL guide",
+            "title": "Guide to parenthood in the workplace",
+            "p": "Rights, procedures and good practices to support each stage of parenthood.",
+            "btn": "Discover the guide"
+          },
+          {
+            "tag": "WEL tool",
+            "title": "IPEP® – Measuring the perception of equality",
+            "p": "Discover how your teams experience workplace equality day to day.",
+            "btn": "Discover the IPEP®"
+          }
+        ]
+      },
+      "guide": {
+        "tag": "WEL guide",
+        "h2": "Guide to parenthood in the workplace",
+        "p": "Assisted reproduction, pregnancy, leave, return to work, second parent: rights, procedures and good practices brought together in a clear guide, for employees, managers and HR.",
+        "pts": [
+          "Rights and procedures, step by step",
+          "The right reflexes for managers",
+          "The practices of committed companies"
+        ],
+        "formTitle": "Request the guide",
+        "submit": "Request the guide"
+      },
+      "ipep": {
+        "tag": "WEL tool",
+        "h2": "IPEP® – Indice de Perception de l'Égalité Professionnelle (Workplace Equality Perception Index)",
+        "p": "HR indicators do not tell the whole story: through a short, anonymous questionnaire, the IPEP® measures how your teams experience equality day to day.",
+        "pts": [
+          "Short, anonymous questionnaire",
+          "Results reported by dimension",
+          "Year-on-year monitoring"
+        ],
+        "formTitle": "Roll out the IPEP® in my organisation",
+        "submit": "Request a presentation"
+      },
+      "form": {
+        "firstName": "First name",
+        "lastName": "Last name",
+        "company": "Company",
+        "role": "Job title",
+        "email": "Work email",
+        "headcount": "Headcount",
+        "optional": "(optional)",
+        "select": "Select",
+        "headcounts": [
+          "Fewer than 50",
+          "50 to 249",
+          "250 to 999",
+          "1,000 and more"
+        ],
+        "consentPre": "I agree that WEL may use my contact details to respond to my request, in accordance with the ",
+        "consentLink": "privacy policy",
+        "consentPost": "."
+      },
+      "cta": {
+        "h2": "Is your organisation ready for <span class='it'>the WEL label</span>?",
+        "p": "A few questions are enough to know where you stand on the 4 pillars of the label.",
+        "btn1": "Test my eligibility",
+        "btn2": "Contact us"
+      }
+    },
+    "articles": {
+      "crumb1": "Resources",
+      "crumb2": "Articles",
+      "readMore": "Read the article →",
+      "also": "Further reading",
+      "aside": {
+        "ipep": {
+          "tag": "WEL tool",
+          "title": "IPEP® – Measuring the perception of equality",
+          "p": "Discover how your teams experience workplace equality day to day.",
+          "btn": "Discover the IPEP®"
+        },
+        "guide": {
+          "tag": "WEL guide",
+          "title": "Guide to parenthood in the workplace",
+          "p": "Rights, procedures and good practices to support each stage of parenthood.",
+          "btn": "Discover the guide"
+        },
+        "qTitle": "A question on this topic?",
+        "qP": "Let's talk for 30 minutes about your situation.",
+        "qBtn": "Book a 30-minute call"
+      },
+      "items": {
+        "directive-transparence-salariale": {
+          "tag": "Regulation",
+          "title": "Pay transparency: what the European directive will change for your company",
+          "desc": "Bill no. 944, the end of the Index égalité (France's mandatory gender equality index), seven indicators, right to information: an update on pay transparency and the work to get under way.",
+          "alt": "HR manager analysing a pay table",
+          "read": "6 min · 16 November 2026",
+          "page": {
+            "lead": "Bill no. 944, the end of the Index égalité (France's mandatory gender equality index), seven indicators, right to information: an update on pay transparency and the work to get under way.",
+            "meta": "6 min read · 16 November 2026",
+            "body": "<p>The European pay transparency directive should have applied in France on 7 June 2026. That is not yet the case: the transposition bill is awaiting examination in Parliament. Its content is nevertheless known, and it profoundly changes the way companies will have to measure, justify and correct pay gaps between women and men.</p>\n<p>Here is what you need to remember, and the work to start now.</p>\n<h2>Where does transposition stand?</h2>\n<ul>\n<li><strong>10 May 2023</strong>: adoption of Directive (EU) 2023/970 on equal pay through transparency.</li>\n<li><strong>7 June 2026</strong>: transposition deadline, which France did not meet.</li>\n<li><strong>10 September 2026</strong>: bill no. 944 is presented to the Council of Ministers and tabled in the Senate, under the accelerated procedure.</li>\n<li><strong>Mid-November 2026</strong>: the text is referred to the Senate's social affairs committee, with no examination date set. The Government mentions a vote in the Senate in late 2026 or early 2027, before it goes to the National Assembly.</li>\n</ul>\n<p><strong>No provision is therefore applicable yet.</strong> The timetable nevertheless remains tight, as the 2027 presidential election narrows the parliamentary window: it is better to prepare without waiting.</p>\n<h2>What would apply as soon as the law is published</h2>\n<p>Several measures would come into force the day after publication in the Journal officiel (France's official gazette), whatever the size of the company:</p>\n<ul>\n<li><strong>Transparency in recruitment</strong>: the pay, or its range, will have to appear in the job advertisement or be communicated in writing before the interview.</li>\n<li><strong>An end to questions about pay history</strong>: it will no longer be possible to ask a candidate about their past pay.</li>\n<li><strong>Removal of pay confidentiality clauses</strong>: employees will be free to discuss their pay.</li>\n<li><strong>Reversal of the burden of proof</strong>: in the event of a dispute, it will be up to the employer to demonstrate the absence of pay discrimination.</li>\n</ul>\n<p>The other obligations (indicators, right to information, correction of gaps) would follow at a later stage, according to a timetable that will depend on the date of the vote and on the implementing decrees.</p>\n<h2>A right to information for every employee</h2>\n<p>This is one of the most concrete changes for HR teams. Every employee will be able to request, in writing, their pay level and the average pay levels, broken down by sex, of the people who perform the same work or work of equal value. The employer will have to reply within a regulated time limit and inform employees of this right every year.</p>\n<p>In other words, the question “am I paid the same as my colleagues?” will no longer go unanswered.</p>\n<h2>The end of the Index égalité as we know it</h2>\n<p>In place since 2019, the Index de l'égalité professionnelle (France's mandatory gender equality index) and its score out of 100 would be maintained for the 2027 declaration. <strong>They would then give way to seven indicators</strong> taken directly from the directive, announced from 2028:</p>\n<ol>\n<li>the mean pay gap between women and men;</li>\n<li>the median pay gap;</li>\n<li>the mean gap in variable or complementary components (bonuses, etc.);</li>\n<li>the median gap in these same components;</li>\n<li>the proportion of women and men who receive them;</li>\n<li>the distribution of women and men by pay quartile;</li>\n<li><strong>the pay gap by category of employees performing equal work or work of equal value.</strong></li>\n</ol>\n<p>The threshold for being subject to the obligation remains unchanged: the bill maintains the obligation from <strong>50 employees</strong>, whereas the directive only required it from 100. Above 100 employees, the CSE (the French works council) would be consulted at each stage.</p>\n<p>The seventh indicator is by far the most demanding. It requires <strong>classifying jobs by “equal value”</strong>, that is, comparing different positions against objective criteria: skills, responsibilities, effort and working conditions. An exercise that most companies have never yet carried out.</p>\n<h2>Justify, then correct</h2>\n<p>The real change lies not in the publication of the figures, but in the obligation to <strong>justify the gaps</strong> using objective, gender-neutral criteria, and then to <strong>correct</strong> them. When a gap of at least 5% within the same category is not justified (this is the threshold set by the directive), a joint assessment with employee representatives would be triggered.</p>\n<p>A good Index score will therefore no longer be enough: you will need to be able to explain, position by position, why two people doing work of the same value do not receive the same pay.</p>\n<h2>Six workstreams to launch now</h2>\n<ol>\n<li><strong>Map the jobs</strong> and group them into categories of equal value. This is the longest task: it is worth launching before the law is voted.</li>\n<li><strong>Make payroll data reliable</strong> (DSN, the French monthly payroll declaration, and HR information system): base pay, variable pay, benefits, part-time work.</li>\n<li><strong>Do a dry run of the seven indicators</strong> to identify the gaps before they become public.</li>\n<li><strong>Formalise the criteria</strong> for setting salaries, pay rises and promotions.</li>\n<li><strong>Prepare managers and recruiters</strong> to display a pay range and to respond to employees' requests for information.</li>\n<li><strong>Look beyond salaries.</strong> Pay gaps are often the symptom of other inequalities: access to promotions, part-time work, return from maternity leave, the glass ceiling. This is where an action plan makes the difference, for example in your <a href=\"/ressources/accord-egalite-professionnelle\">workplace equality agreement</a>.</li>\n</ol>\n<h2>How WEL can help you</h2>\n<p>Preparing for pay transparency above all requires method and clear explanation. WEL – Women Equity Label supports companies at every stage:</p>\n<ul>\n<li><strong>Consulting engagement</strong>: preparation for compliance, diagnostic of pay gaps and an action plan to correct them.</li>\n<li><strong>Training</strong>: preparing managers and recruiters to display a pay range and to respond to employees' requests for information, with for example the formats “Managing equality” or “Careers: equal skills, equal opportunities?”.</li>\n<li><strong>Label</strong>, for organisations that want to go beyond compliance and gain recognition for their approach: see our guide to <a href=\"/ressources/label-egalite-femmes-hommes\">choosing a workplace equality label</a>.</li>\n</ul>\n<p><strong><a href=\"/\">Discover our offers →</a></strong> · <strong><a href=\"/contact\">Contact us →</a></strong></p>\n<h2>Frequently asked questions</h2>\n<p><strong>Is the pay transparency law already applicable?</strong><br />\nNo. Bill no. 944 was tabled in the Senate on 10 September 2026. It still has to be examined by both chambers and may change.</p>\n<p><strong>When will the salary have to be stated in job advertisements?</strong><br />\nAccording to the bill, from the day after the law is published in the Journal officiel, for all employers. The pay or its range may also be communicated in writing before the interview.</p>\n<p><strong>When will the Index égalité disappear?</strong><br />\nAccording to the Government's plan, the Index would be maintained for the 2027 declaration, then replaced by seven new indicators from 2028, subject to the law being voted.</p>\n<p><strong>Is a company with 60 employees concerned?</strong><br />\nYes. The bill keeps the threshold of 50 employees for the indicators. The rules applicable to recruitment (pay range, pay history) would concern all employers.</p>\n<p><strong>What is meant by “work of equal value”?</strong><br />\nTwo different positions may be of equal value if they require a comparable level of skills, responsibilities and effort, under similar working conditions. This is the case, for example, of a predominantly female occupation and a predominantly male occupation at the same level.</p>\n<p><em>Article updated on 16 November 2026. Sources: Directive (EU) 2023/970; legislative file of bill no. 944 (Sénat); service-public.gouv.fr.</em></p>"
+          }
+        },
+        "accord-egalite-professionnelle": {
+          "tag": "Method",
+          "title": "Workplace equality agreement: how to negotiate it, renew it and bring it to life",
+          "desc": "Obligations, areas of action, duration, action plan, 1% penalty: the method for negotiating a first equality agreement or renewing one successfully.",
+          "alt": "Team meeting around a table",
+          "read": "6 min · 16 November 2026",
+          "page": {
+            "lead": "Obligations, areas of action, duration, action plan, 1% penalty: the method for negotiating a first equality agreement or renewing one successfully.",
+            "meta": "6 min read · 16 November 2026",
+            "body": "<p>For many companies, the workplace equality agreement comes down to a legal deadline: a text to renew every three or four years, often carried over from one version to the next. That misses its potential. When well constructed, the agreement is the most structuring tool of an equality policy: it commits senior management, involves the social partners and sets a measurable course.</p>\n<p>Whether you are negotiating your first agreement or the previous one is about to expire, here are the rules to know and the method for turning it into a lever for progress.</p>\n<h2>Who is concerned?</h2>\n<p>Every company with at least <strong>50 employees</strong> must be covered by an agreement on workplace equality between women and men or, failing that, by an action plan drawn up by the employer.</p>\n<ul>\n<li><strong>Where there is a délégué syndical (trade union representative)</strong>, the employer must open negotiations. The law requires negotiating, not reaching an agreement: if negotiations fail, the employer adopts a unilateral action plan. In companies with at least 300 employees, the failure must be recorded in a formal record of disagreement.</li>\n<li><strong>Where there is no délégué syndical</strong>, the employer draws up an action plan directly.</li>\n</ul>\n<p>Without either an agreement or an action plan, the company is exposed to a <strong>penalty of up to 1% of the payroll</strong> (article L2242-8 of the Code du travail, the French Labour Code).</p>\n<h2>What the agreement must contain</h2>\n<h3>A shared diagnostic</h3>\n<p>Negotiation is based on the indicators in the BDESE (base de données économiques, sociales et environnementales, the economic, social and environmental database that French employers must make available to employee representatives): headcount, pay, promotions, training, part-time work, working conditions, broken down by sex. The results of the Index égalité (France's mandatory gender equality index) naturally have their place there.</p>\n<h3>Areas of action</h3>\n<p>The agreement sets progress objectives and actions in several areas, including: hiring, training, career advancement, qualification, classification, working conditions, health and safety at work, actual pay and the balance between professional and personal life.</p>\n<ul>\n<li><strong>Fewer than 300 employees</strong>: at least <strong>three</strong> areas of action.</li>\n<li><strong>300 employees and more</strong>: at least <strong>four</strong> areas of action.</li>\n<li><strong>Actual pay must be included</strong> among the areas selected.</li>\n</ul>\n<h3>Quantified objectives and indicators</h3>\n<p>Each area is broken down into progress objectives, concrete actions and quantified monitoring indicators. If the Index égalité is below 85 points, the agreement must also set progress objectives for each of its indicators; below 75 points, it must provide for the appropriate corrective measures.</p>\n<h2>Duration and frequency</h2>\n<p>By default, negotiation on workplace equality is annual. A <strong>method agreement</strong> makes it possible to adapt its frequency, <strong>up to a limit of four years</strong>. In practice, most equality agreements are concluded for three or four years.</p>\n<p>The unilateral action plan, for its part, is annual (article L2242-3 of the Code du travail): one more argument in favour of the negotiated route, which offers greater stability.</p>\n<p>Once signed, the agreement, like the action plan, must be <strong>filed on the TéléAccords platform</strong>.</p>\n<h2>Negotiating a first agreement: the method in five stages</h2>\n<p><strong>1. Establish the diagnostic.</strong> Gather the BDESE data, analyse the gaps and supplement the figures with a reading of practices: how promotions are decided, how the return from maternity leave goes, who gains access to positions of responsibility. An outside perspective often helps to assess the situation objectively.</p>\n<p><strong>2. Agree on a method agreement.</strong> Schedule of meetings, information provided to trade unions, frequency of negotiation: clarifying the rules of the game in advance makes discussions smoother.</p>\n<p><strong>3. Choose areas that matter.</strong> The areas must follow from the diagnostic, not from a standard template. Four areas that are genuinely worked on are better than eight areas ticked for form's sake.</p>\n<p><strong>4. Set objectives that are achievable but ambitious.</strong> A useful objective is quantified, dated and accompanied by an indicator: raising the share of women on the management committee from 22% to 35% in three years, guaranteeing every female employee returning from maternity leave an interview and a pay rise at least equal to the average, training all managers in the prevention of sexism.</p>\n<p><strong>5. Plan the follow-up.</strong> A monitoring committee, an annual review presented to the CSE (the French works council), updated indicators: without steering, an agreement remains a dead letter.</p>\n<h2>Renewing an agreement: making it a fresh start</h2>\n<p>Renewal is the ideal moment to measure the ground covered and raise the level of ambition. A few reflexes:</p>\n<ul>\n<li><strong>Take stock of the previous agreement</strong>: which objectives were achieved, which were not, and why? This review is the starting point for the new negotiation.</li>\n<li><strong>Update the diagnostic</strong>: the gaps may have shifted, for example from recruitment to promotions or from base pay to variable pay.</li>\n<li><strong>Drop the actions that had no effect</strong> and keep those that have proven themselves, taking them further.</li>\n<li><strong>Include emerging topics</strong>: prevention of sexism and of sexist and sexual violence, parenthood and second-parent leave, <a href=\"/ressources/sante-mentale-femmes-travail\">women's health at work</a> (mental health, endometriosis, menopause), caring responsibilities.</li>\n<li><strong>Anticipate pay transparency</strong>: the bill transposing the European directive, currently before Parliament, provides for replacing the Index with seven new indicators and requiring pay gaps between jobs of equal value to be justified and then corrected. An agreement renewed in 2027 has every interest in preparing this work now. <a href=\"/ressources/directive-transparence-salariale\">Read our analysis →</a></li>\n</ul>\n<p><strong>Beware of counter-productive effects.</strong> A poorly explained measure, such as quantified objectives perceived as unfair or a programme presented as “reserved for women”, can provoke resistance. Involving men, spelling out the purpose of the approach and measuring how teams feel, for example with the <a href=\"/ressources#ipep\">WEL IPEP®</a>, helps to prevent this.</p>\n<h2>How WEL can help you</h2>\n<p>WEL – Women Equity Label supports companies that are preparing or renewing their agreement:</p>\n<ul>\n<li><strong>Consulting engagement</strong>: diagnostic of the situation, choice of areas of action, objectives and indicators, action plan to be included in the agreement.</li>\n<li><strong>Training and workshops</strong>: bringing senior management, managers and employee representatives on board to bring the agreement to life once signed, with for example the formats “Managing equality”, “Unconscious bias” or “Everyday sexism”.</li>\n<li><strong>Label</strong>, if you then wish to gain recognition for your commitments.</li>\n</ul>\n<p><strong><a href=\"/\">Discover our offers →</a></strong> · <strong><a href=\"/contact\">Contact us →</a></strong></p>\n<h2>Frequently asked questions</h2>\n<p><strong>What is the difference between an equality agreement and an equality action plan?</strong><br />\nThe agreement is negotiated and signed with the representative trade unions. The action plan is drawn up unilaterally by the employer, where there is no délégué syndical or after negotiations have failed. Both must include objectives, actions and quantified indicators.</p>\n<p><strong>How long does an equality agreement last?</strong><br />\nThe frequency of negotiation can be extended to up to four years by a method agreement. In practice, agreements are generally concluded for three or four years. The unilateral action plan, for its part, is annual.</p>\n<p><strong>Can the equality agreement be combined with the QVCT agreement?</strong><br />\nYes. The Code du travail attaches workplace equality and QVCT (qualité de vie et des conditions de travail, quality of life and working conditions) to the same block of mandatory negotiation (article L2242-1). A single agreement is possible, provided that it does include the areas of action, objectives and indicators required for equality.</p>\n<p><strong>What does a company without an agreement or action plan risk?</strong><br />\nA penalty of up to 1% of the payroll, imposed by the administration, as well as a reputational risk with employees, candidates and clients.</p>\n<p><strong>When should you start preparing the renewal?</strong><br />\nIdeally six months before the expiry date, in order to take stock of the current agreement, update the diagnostic and conduct the negotiation calmly.</p>\n<p><em>Article updated on 16 November 2026. Sources: Code du travail (articles L2242-1 et seq.); DREETS.</em></p>"
+          }
+        },
+        "label-egalite-femmes-hommes": {
+          "tag": "Labels & certifications",
+          "title": "Gender equality label: choosing the right framework for your organisation",
+          "desc": "WEL, AFNOR Égalité label, GEEIS, EDGE: scope, requirements, duration, deliverables. The criteria for choosing the right gender equality label.",
+          "alt": "Two colleagues in a bright open-plan office",
+          "read": "6 min · 16 November 2026",
+          "page": {
+            "lead": "WEL, AFNOR Égalité label, GEEIS, EDGE: scope, requirements, duration, deliverables. The criteria for choosing the right gender equality label.",
+            "meta": "6 min read · 16 November 2026",
+            "body": "<p>Getting certified means submitting your workplace equality policy to the scrutiny of an independent third party and obtaining its recognition. The process strengthens the employer brand, lends credibility to responses to calls for tender and reassures investors. Above all, it is a powerful lever for structuring your approach.</p>\n<p>You still have to choose the right framework. The existing labels differ significantly in their scope, their level of requirement and what they concretely bring to teams.</p>\n<h2>Why embark on a certification process?</h2>\n<ul>\n<li><strong>Assess the situation objectively</strong>: an outside perspective reveals what works and what holds things back, well beyond the regulatory indicators alone.</li>\n<li><strong>Structure the policy</strong>: the process requires formalising commitments, objectives and a monitoring system.</li>\n<li><strong>Make commitments visible</strong>: candidates, clients and partners now expect evidence rather than declarations of intent.</li>\n<li><strong>Anticipate regulation</strong>: with the <a href=\"/ressources/directive-transparence-salariale\">European pay transparency directive</a>, companies will have to justify their pay gaps. A certified approach usefully prepares the ground.</li>\n</ul>\n<h2>The main labels and certifications</h2>\n<h3>WEL – Women Equity Label</h3>\n<p>WEL is a label devoted exclusively to workplace equality between women and men. Its framework was designed from the outset on a European scale: it is based on the ISO 30415 standard, the GRI 405 standard, the ESRS standards of the CSRD and Directive (EU) 2023/970 on pay transparency, while incorporating French requirements (Index égalité, France's mandatory gender equality index; the Rixain and Copé-Zimmermann laws, which set gender quotas for senior management and boards). WEL supports organisations in Europe.</p>\n<p>The assessment is based on four pillars: equal pay, representation of women in decision-making bodies, prevention of sexism and harassment, work-life balance. The diagnostic is carried out by the WEL teams; an independent ethics committee, bringing together representatives from academia, business and institutions, oversees the framework and guarantees its rigour.</p>\n<p>Its distinctiveness lies in its purpose: <strong>WEL does not merely award a score; it delivers a detailed diagnostic and a prioritised three-year action plan</strong>, calibrated to be genuinely implemented by teams. The label is valid for three years, with support throughout this period, and requires little time from HR.</p>\n<h3>The Égalité professionnelle label (AFNOR)</h3>\n<p>Created in 2004 at the initiative of the public authorities, it is awarded by AFNOR Certification following the opinion of a committee bringing together representatives of the State, employee trade unions and employer organisations. It is awarded for four years, with a mid-term follow-up audit. It is aimed at both private and public employers and can be combined with the Diversité label. It is the historic label in France.</p>\n<h3>GEEIS (Arborus)</h3>\n<p>Launched in 2010 by the Arborus endowment fund, with Bureau Veritas Certification, the Gender Equality European &amp; International Standard is aimed mainly at European and international groups seeking a common framework across several countries. It is based on an on-site audit and a document review.</p>\n<h3>EDGE</h3>\n<p>An international certification of Swiss origin, launched in 2011 at the World Economic Forum, EDGE assesses gender equity on four pillars (representation, pay equity, career paths, inclusive culture) and according to three successive levels (Assess, Move, Lead). It includes an employee survey and an action plan drawn up by the organisation. Awarded by accredited certification bodies, it is valid for two years and is favoured by large international organisations.</p>\n<h2>The criteria that should guide your choice</h2>\n<p><strong>1. Your scope</strong><br />\nSingle entity, multi-country group, subsidiary? A framework aligned with the European framework makes it possible to steer several locations consistently, while remaining compliant with national requirements.</p>\n<p><strong>2. What you expect from the process: a finding or a roadmap</strong><br />\nSome schemes primarily measure a level of maturity. Others, such as WEL, are designed to shed light on what comes next: which actions to take, in what order and with what resources. The difference is measured in the months following certification.</p>\n<p><strong>3. The availability of your teams</strong><br />\nAsk yourself about the real workload: number of days required from HR, volume of documents to produce, interviews or internal survey. It is often this criterion that determines the success of the project.</p>\n<p><strong>4. Your level of maturity</strong><br />\nAn organisation that is starting out needs a demanding but accessible framework; an organisation that is already advanced will look for a scheme that gives credit for what exists without forcing it to start again from scratch.</p>\n<p><strong>5. Making the most of the label</strong><br />\nExamine the rules for using the logo, the period of validity and the support provided to bring the label to life, both internally and externally.</p>\n<h2>Comparison table</h2>\n<table>\n<thead>\n<tr>\n<th></th>\n<th><strong>WEL – Women Equity Label</strong></th>\n<th>Égalité label (AFNOR)</th>\n<th>GEEIS</th>\n<th>EDGE</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Framework</td>\n<td><strong>European: ISO 30415, GRI 405, ESRS/CSRD, Directive 2023/970 + French law</strong></td>\n<td>National specifications</td>\n<td>European and international standard</td>\n<td>Global standard</td>\n</tr>\n<tr>\n<td>Geographical scope</td>\n<td><strong>Europe</strong></td>\n<td>France</td>\n<td>European and international groups</td>\n<td>International</td>\n</tr>\n<tr>\n<td>Target organisations</td>\n<td><strong>Companies and organisations of all sizes</strong></td>\n<td>Public and private employers</td>\n<td>European and international groups</td>\n<td>Large international organisations</td>\n</tr>\n<tr>\n<td>Dimensions assessed</td>\n<td><strong>4 pillars: equal pay, decision-making bodies, prevention of sexism, work-life balance</strong></td>\n<td>According to the specifications</td>\n<td>According to the framework</td>\n<td>4 pillars</td>\n</tr>\n<tr>\n<td>Deliverables</td>\n<td><strong>Detailed diagnostic + prioritised 3-year action plan + label</strong></td>\n<td>Label after on-site audit</td>\n<td>Label after audit</td>\n<td>Certification by level + action plan drawn up by the organisation</td>\n</tr>\n<tr>\n<td>Validity</td>\n<td><strong>3 years, with support throughout</strong></td>\n<td>4 years, mid-term follow-up audit</td>\n<td>Regular follow-up audits</td>\n<td>2 years</td>\n</tr>\n<tr>\n<td>Governance</td>\n<td><strong>Diagnostic by the WEL teams, framework overseen by an independent ethics committee</strong></td>\n<td>Committee of State, trade unions and employers</td>\n<td>Arborus and Bureau Veritas</td>\n<td>EDGE foundation and accredited bodies</td>\n</tr>\n</tbody>\n</table>\n<p><em>Information taken from the organisations' websites as at 16 November 2026, to be checked with each of them before any decision.</em></p>\n<h2>What next?</h2>\n<p>The eligibility test lets you find out in a few minutes whether WEL suits your organisation. If you are also preparing the negotiation of your <a href=\"/ressources/accord-egalite-professionnelle\">workplace equality agreement</a>, the diagnostic can feed directly into it.</p>\n<p><strong><a href=\"/eligibilite\">Test my eligibility →</a></strong> · <strong><a href=\"/\">Discover the WEL methodology →</a></strong></p>\n<h2>Frequently asked questions</h2>\n<p><strong>Is an equality label mandatory?</strong><br />\nNo, certification is a voluntary approach. However, the Index égalité (from 50 employees) and, tomorrow, the pay transparency indicators are mandatory.</p>\n<p><strong>What is the difference between the Index égalité and a label?</strong><br />\nThe Index is a regulatory calculation focused on pay and promotions. A label assesses an equality policy in all its dimensions (culture, sexism, parenthood, governance, etc.) and has it recognised by a third party.</p>\n<p><strong>How long is an equality label valid?</strong><br />\nIt depends on the scheme: three years for WEL (with support throughout the period), four years for the Égalité professionnelle label (with a mid-term follow-up audit), two years for EDGE.</p>\n<p><strong>Can several labels be combined?</strong><br />\nYes. Some organisations combine a label and an international certification. The key is to pool data and evidence to avoid a double workload.</p>\n<p><em>Article updated on 16 November 2026.</em></p>"
+          }
+        },
+        "sante-mentale-femmes-travail": {
+          "tag": "Health & quality of working life",
+          "title": "Women's mental health at work: lessons from our webinar",
+          "desc": "73% of women have experienced a work-related mental health disorder. Causes, costs and six levers for action: lessons from the WEL x Ça fait sens webinar.",
+          "alt": "Smiling woman talking with a colleague during a coffee break",
+          "read": "9 min · 16 November 2026",
+          "page": {
+            "lead": "73% of women have experienced a work-related mental health disorder. Causes, costs and six levers for action: lessons from the WEL x Ça fait sens webinar.",
+            "meta": "9 min read · 16 November 2026",
+            "body": "<blockquote>\n<p><strong>The webinar in brief</strong><br />\n<strong>Date</strong>: Thursday 5 November 2026, from 11.30 am to 12.15 pm, online<br />\n<strong>Speakers</strong>: Eugénie Druart, CEO of WEL – Women Equity Label, and Carole Sens, founder of the agency <a href=\"https://cafaitsens.com/\" target=\"_blank\" rel=\"noopener\">Ça fait sens</a>, disability officer and trainer<br />\n<strong>Audience</strong>: HR, managers, employee representatives and prevention professionals<br />\n<strong>Format</strong>: a 45-minute presentation punctuated by questions to the audience, followed by time for discussion</p>\n</blockquote>\n<p>On 5 November 2026, WEL and the agency Ça fait sens brought together online HR managers, managers and prevention professionals around a question that is still rarely addressed: is mental health at work experienced in the same way depending on whether you are a woman or a man?</p>\n<p>The webinar combined two complementary areas of expertise. Eugénie Druart, CEO of WEL, works on workplace equality, the prevention of sexism and of sexist and sexual violence, and work-life balance. Carole Sens, former disability officer at an international consulting firm, now trains organisations in the prevention of psychosocial risks, mental health and invisible disability.</p>\n<p>The timing was anything but incidental. The event took place three days after the publication, on 2 November, of the report by the Haut Conseil à l'Égalité (HCE) devoted to gender and depression. It also preceded two highlights of the year: the SEEPH (Semaine européenne pour l'emploi des personnes handicapées, European Disability Employment Week), from 16 to 20 November, and the International Day for the Elimination of Violence against Women, on 25 November.</p>\n<p>Here are the main lessons.</p>\n<h2>Mental health is not just the absence of disorders</h2>\n<p>The World Health Organization defines mental health as a state of well-being that enables everyone to realise their potential, cope with the normal difficulties of life, work productively and contribute to the life of their community.</p>\n<p>Two ideas structure this definition:</p>\n<ul>\n<li><strong>mental health and mental disorders are two distinct notions.</strong> A person living with a mental disorder can be in good mental health if they are well supported; conversely, someone can be unwell without any disorder being diagnosed;</li>\n<li><strong>there is no health without mental health.</strong> Body and mind are closely linked: back or stomach pain can reflect deteriorated mental health, and fragile physical health weighs on morale.</li>\n</ul>\n<h2>Women are more exposed</h2>\n<p>The data presented are unambiguous:</p>\n<ul>\n<li><strong>73% of women</strong> have already experienced at least one work-related mental health disorder, compared with 62% of men;</li>\n<li><strong>38%</strong> have faced chronic stress, compared with 25% of men;</li>\n<li><strong>55%</strong> suffer from sleep disorders, compared with 42% of men;</li>\n<li><strong>25% of female employees</strong> report being in poor mental health, compared with 19% of male employees;</li>\n<li><strong>18.2% of women</strong> went through a major depressive episode in 2024, compared with 12.8% of men.</li>\n</ul>\n<p><em>Sources: Grande enquête santé mentale au travail, Ifop for moka.care, BCG and GHU Paris, January 2026; Santé mentale &amp; QVCT barometer, Qualisocial x Ipsos BVA, 2026; Baromètre Santé publique France 2024, cited by the HCE.</em></p>\n<p>A nuance was raised during the discussion: men are less willing to talk about their mental health, and some of them still perceive mental disorders as a weakness. These gaps therefore do not mean that men are doing well; they reveal that women are exposed to specific risk factors.</p>\n<h2>Causes that are far more social than biological</h2>\n<p>This is one of the major contributions of the HCE report: <strong>biological factors play only a marginal role</strong> compared with the social, cultural and economic environment. The “it's hormonal” still heard in some teams does not stand up to analysis.</p>\n<p>Six factors emerge:</p>\n<ol>\n<li><strong>Mental load</strong>: it is considered high by 46% of women, compared with 30% of men.</li>\n<li><strong>Sexual violence</strong>: 14% of women report having suffered a sexual assault during their lifetime, compared with 4% of men.</li>\n<li><strong>Financial insecurity</strong>: earned income that is 21.8% lower, and 26.6% of women working part-time compared with 9.2% of men.</li>\n<li><strong>Caring responsibilities</strong>: 60% of family carers are women, and 36% of employees who are carers show signs of depression.</li>\n<li><strong>Gender norms</strong>: pressure on appearance, the injunction to be a “perfect mother”, sexism.</li>\n<li><strong>Delayed diagnoses</strong>: ADHD, autism, endometriosis… all conditions diagnosed years later in women.</li>\n</ol>\n<h3>The weight of sexism at work</h3>\n<p>Nearly one French woman in three (30%) has already been sexually harassed or assaulted in her workplace, in the legal sense of the term (Ifop for the Fondation Jean-Jaurès and FEPS, 2019). Fear of reprisals, a feeling of violated privacy, not knowing who to turn to: speaking out remains difficult, and few victims approach someone who is in a position to act internally.</p>\n<p>Everyday sexism also takes its toll, through accumulation: “she's too emotional”, interruptions in meetings, inappropriate jokes… Over time, it feeds impostor syndrome and erodes mental health.</p>\n<h3>Diagnoses that come too late</h3>\n<p>With symptoms appearing at the same age, women receive an ADHD diagnosis <strong>five years later</strong> than men on average. At the time of diagnosis, they present more severe symptoms and more depression and anxiety (Mestres et al., <em>European Psychiatry</em>, 2025, work presented at the ECNP congress in October 2025). Their first diagnosis is often one of depression, accompanied by unsuitable treatment.</p>\n<p>There are several reasons for this. Research was long built on male subjects. In women, symptoms are more often internalised: rumination and anxiety rather than visible agitation. Girls learn early to compensate for and mask their difficulties. And the diagnosis frequently comes at a time of rupture (burn-out, maternity, menopause) or when their own child is diagnosed.</p>\n<p>The same is true of endometriosis: one woman in ten is affected, with an average of <strong>seven years of diagnostic delay</strong> in France.</p>\n<p>We explored this subject in greater depth in <a href=\"/ressources/diagnostic-tardif-femmes-travail\">our article on the late diagnosis of women</a>, published with #ManifesteInclusion.</p>\n<h2>Subjects that are still taboo in companies</h2>\n<ul>\n<li>83% of female employees say they are troubled by their periods at work;</li>\n<li>one in two considers that (peri)menopause affects her work;</li>\n<li><strong>only 22% feel comfortable talking about their health at work.</strong></li>\n</ul>\n<p><em>Source: AG2R La Mondiale, Santé des femmes au travail 2025 survey, conducted among 7,879 female employees.</em></p>\n<p>What is not named cannot be accommodated.</p>\n<h2>A considerable human and economic cost</h2>\n<p>For women, it means years of exhaustion, a feeling of guilt (“why can't I manage?”) and careers that stall: involuntary part-time work, promotions turned down, departures.</p>\n<p>For the company, it means absenteeism, presenteeism and the loss of mid-career talent:</p>\n<ul>\n<li><strong>37.8% of absences of more than 30 days</strong> are linked to psychological disorders, which have become the leading cause of long-term sick leave (Malakoff Humanis, Absentéisme 2026 study);</li>\n<li><strong>two thirds</strong> of long-term absences for psychological disorders concern women (AXA, Datascope 2026);</li>\n<li>absenteeism costs on average <strong>4 000 € per employee per year</strong> (Ayming, 18th Baromètre de l'absentéisme, 2026).</li>\n</ul>\n<h2>Knowing how to spot the warning signs</h2>\n<p>The most reliable sign is <strong>an unusual change that persists over time</strong>: a colleague who never missed the coffee break and has been isolating herself for a month, unexplained fatigue, sleep disorders, a drop in performance, repeated lateness, increased consumption…</p>\n<p>These signs do not make it possible to establish a diagnosis; they are an invitation to open a dialogue, leaving the person free to say what they wish. And when you spot them in yourself, it is time to ask for help, before exhaustion sets in.</p>\n<h2>Six levers for action for companies</h2>\n<p><strong>1. Measure.</strong> Monitor absenteeism and health data by sex; make the DUERP (document unique d'évaluation des risques professionnels, the mandatory French occupational risk assessment document) gender-sensitive, as required by article L4121-3 of the Code du travail (the French Labour Code), an obligation that is still rarely met. Also observe indirect signals: take-up rate of paternity leave, reasons for departure. A perception survey such as the <a href=\"/ressources#ipep\">WEL IPEP®</a> usefully supplements these data.</p>\n<p><strong>2. Train.</strong> Raise the awareness of managers, HR and employee representatives about spotting the signs, bias and everyday sexism. In sectors less familiar with the subject, playful formats (card games, workshops) engage people more than a top-down talk.</p>\n<p><strong>3. Adjust.</strong> Flexible hours, remote working, breaks: all responses to endometriosis, menopause, ADHD or caring responsibilities. Our <a href=\"/ressources#guide-parentalite\">Guide to parenthood in the workplace</a> details the arrangements available around life's major moments.</p>\n<p><strong>4. Prevent sexist and sexual violence.</strong> A trained officer, a clear reporting channel, rigorous follow-up of situations, and information accessible to all teams, including those who do not have a computer.</p>\n<p><strong>5. Connect policies.</strong> Workplace equality, disability, quality of life and working conditions, prevention of psychosocial risks: these policies are still too often siloed. Linking them multiplies their effectiveness, for example by including women's health in your <a href=\"/ressources/accord-egalite-professionnelle\">workplace equality agreement</a>. The highlights of the year (SEEPH, 25 November, 8 March) offer excellent opportunities to make the connection.</p>\n<p><strong>6. Free up speech.</strong> Internal campaigns, ambassadors or contact points on each site, mental health first aiders, networks of allies, men included. Simple tools have also proven themselves: an informal conversation after every prolonged absence, a mood-of-the-day app, a badge indicating a person who is open to dialogue.</p>\n<h2>A strong expectation from employees</h2>\n<p>Nearly nine employees in ten expect their employer to take measures to protect their mental health. Yet <strong>44% work in an organisation with no prevention measures at all</strong>, and only 21% benefit from a comprehensive plan (Ifop for moka.care and GHU Paris; Qualisocial x Ipsos BVA, 2026).</p>\n<p>Our conviction: the point is neither to set women and men against each other, nor to multiply separate policies, but to take account of very real differences in order to build disability, QVCT (quality of life and working conditions) and equality policies that benefit everyone.</p>\n<h2>Further information</h2>\n<ul>\n<li>The report by the <a href=\"https://www.haut-conseil-egalite.gouv.fr/rapport-sante-mentale-genre-et-troubles-depressifs-pourquoi-les-femmes-sont-elles-plus-risque\" target=\"_blank\" rel=\"noopener\">Haut Conseil à l'Égalité</a>: “Mental health, gender and depressive disorders: why are women more at risk?” (2026)</li>\n<li>The <a href=\"https://www.ifop.com/wp-content/uploads/2026/03/rapport-danalyse-grande-enquete-sur-la-sante-mentale-au-travail-2026.pdf\" target=\"_blank\" rel=\"noopener\">Grande enquête santé mentale au travail 2026</a> (Ifop, moka.care, BCG, GHU Paris)</li>\n<li>The <a href=\"https://www.pssmfrance.fr/\" target=\"_blank\" rel=\"noopener\">Premiers Secours en Santé Mentale</a> training (PSSM France)</li>\n</ul>\n<p><strong>Do you want to take action within your organisation?</strong> WEL and Ça fait sens support companies on mental health, workplace equality and disability: gender-sensitive DUERP, training of harassment and disability officers, workshops and talks. The webinar replay is available on request.</p>\n<p><strong><a href=\"/formations\">Discover our training and talks →</a></strong> · <strong><a href=\"/contact\">Contact us →</a></strong></p>\n<h2>Frequently asked questions</h2>\n<p><strong>Why are women more affected by mental health disorders?</strong><br />\nAccording to the Haut Conseil à l'Égalité, mainly because of social and economic factors: mental load, sexual violence, financial insecurity, caring responsibilities, gender norms and delayed diagnoses. Biological factors play only a marginal role.</p>\n<p><strong>Is mental health part of the employer's obligations?</strong><br />\nYes. The employer must take the necessary measures to ensure the safety and protect the physical and mental health of workers (article L4121-1 of the Code du travail). The risk assessment must also take account of the different exposure of women and men (article L4121-3).</p>\n<p><strong>What is a gender-sensitive DUERP?</strong><br />\nIt is an occupational risk assessment document that takes account of the different exposure of women and men to risks, in accordance with article L4121-3 of the Code du travail.</p>\n<p><strong>Which signs should alert a manager?</strong><br />\nAn unusual and lasting change in behaviour: isolation, fatigue, sleep disorders, a drop in performance, repeated lateness. The right reflex is to open a dialogue with kindness and to refer the person to the appropriate contacts (occupational health, HR, designated officer).</p>\n<p><em>Article published on 16 November 2026.</em></p>"
+          }
+        },
+        "diagnostic-tardif-femmes-travail": {
+          "tag": "Health & quality of working life",
+          "title": "Autism, ADHD, endometriosis: the late diagnosis of women, a blind spot in the world of work",
+          "desc": "Women are diagnosed years later for ADHD, autism or endometriosis. Consequences at work and concrete actions for the employer.",
+          "alt": "Woman concentrating at her desk wearing noise-cancelling headphones",
+          "read": "5 min · 6 July 2026",
+          "page": {
+            "lead": "Women are diagnosed years later for ADHD, autism or endometriosis. Consequences at work and concrete actions for the employer.",
+            "meta": "5 min read · 6 July 2026 · updated on 16 November 2026",
+            "body": "<blockquote>\n<p>Expanded version of an article published on 6 July 2026 on the <a href=\"https://www.manifesteinclusion.org\" target=\"_blank\" rel=\"noopener\">#ManifesteInclusion</a> website, with the participation of Eugénie Druart, CEO of WEL – Women Equity Label.</p>\n</blockquote>\n<p>Policies relating to disability and to workplace equality are still often addressed separately. Yet some women find themselves precisely at the crossroads of these two issues.</p>\n<p>Autism, ADHD, endometriosis, autoimmune diseases… Numerous studies show that women are diagnosed later than men, with direct consequences for their health, their career path and their access to workplace adjustments.</p>\n<h2>Years of delay, with the same symptoms</h2>\n<p>In the case of ADHD, a study published in 2025 in <em>European Psychiatry</em> and presented in October 2025 at the congress of the European College of Neuropsychopharmacology (ECNP) measured this in 900 adults: women had been diagnosed at 29 on average, compared with 24 for men, even though their symptoms had appeared at the same age. At the time of diagnosis, they presented more severe symptoms and more depression and anxiety.</p>\n<p>Beyond differences in symptoms, several researchers highlight the role of gender bias in identification and diagnosis. Certain warning signs are more easily identified in boys than in girls. Difficulties with attention or organisation may thus be attributed to a lack of rigour or self-confidence rather than to a disorder requiring support.</p>\n<p>The phenomenon is also observed in autism. Autistic women frequently develop compensation strategies that mask their difficulties.</p>\n<blockquote>\n<p>“I was often told: ‘We can't adjust your workstation because your colleagues will be jealous of you’.” says Justine Langlois, author of <em>Jungle : Une traversée de l'autisme au féminin</em>, diagnosed at 23.</p>\n</blockquote>\n<p>Chronic illnesses that predominantly affect women also see significant diagnostic delays. This is notably the case for endometriosis, which affects around one woman in ten: in France, the average time to diagnosis is estimated at seven years. During this period, many women continue their professional activity while coping with chronic pain and considerable fatigue whose origin often remains misunderstood.</p>\n<h2>What this changes at work</h2>\n<p>A late diagnosis means, first of all, late access to rights and adjustments. Without a diagnosis, there is no RQTH (reconnaissance de la qualité de travailleur handicapé, the official French recognition of disabled worker status) and often no request for adjustments. The difficulties are then read as a lack of organisation, commitment or resilience, with very real effects on appraisals, promotions and sometimes job retention.</p>\n<blockquote>\n<p>“For companies, the challenge is not to make diagnoses but to create an environment in which everyone can express their needs without fear of judgement.” stresses Eugénie Druart, founder of Women Equity Label (WEL).</p>\n</blockquote>\n<p>Three reference points for the employer:</p>\n<ul>\n<li><strong>The diagnosis is covered by medical confidentiality.</strong> The employer does not need to know it; its role is to make the request for adjustments possible.</li>\n<li><strong>An adjustment does not necessarily require RQTH status.</strong> The occupational physician may propose adjustments to the workstation or working time justified by the employee's physical or mental state of health (article L4624-3 of the Code du travail, the French Labour Code).</li>\n<li><strong>Funding exists.</strong> Certain expenses incurred to support the employment and job retention of disabled people can be deducted from the contribution due under the OETH (obligation d'emploi des travailleurs handicapés, the French disabled workers employment obligation), under the conditions laid down by the Code du travail.</li>\n</ul>\n<h2>A few actions that can make a difference</h2>\n<ul>\n<li><strong>Include a differentiated analysis of women and men</strong> in the DUERP (the mandatory French occupational risk assessment document) and the assessment of psychosocial risks, as provided for by article L4121-3 of the Code du travail;</li>\n<li><strong>analyse disability indicators by sex</strong>: RQTH, absenteeism, turnover, promotions;</li>\n<li><strong>raise managers' awareness</strong> of how disabilities and chronic illnesses affecting women, which are often invisible, manifest themselves;</li>\n<li><strong>facilitate adjustments</strong> when necessary: working hours, remote working, a quieter working environment, breaks;</li>\n<li><strong>measure how teams feel</strong>, for example with the <a href=\"/ressources#ipep\">WEL IPEP®</a>, to spot what the indicators do not show.</li>\n</ul>\n<blockquote>\n<p>“Better understanding the realities experienced by women affected by disability is today a concrete lever for strengthening inclusion and health at work.” adds Eugénie Druart.</p>\n</blockquote>\n<p><strong>Further information:</strong> read our <a href=\"/ressources/sante-mentale-femmes-travail\">review of the webinar “Women's mental health at work”</a>, co-hosted with the agency Ça fait sens, and our method for including these topics in your <a href=\"/ressources/accord-egalite-professionnelle\">workplace equality agreement</a>.</p>\n<p><strong>Raise awareness among your teams?</strong> WEL delivers the talk “Invisible disabilities &amp; mental health: women under the radar”, an interactive format that fits naturally into the SEEPH (European Disability Employment Week) or around 8 March.</p>\n<p><strong><a href=\"/formations\">Discover our training and talks →</a></strong> · <strong><a href=\"/contact\">Contact us →</a></strong></p>\n<h2>Frequently asked questions</h2>\n<p><strong>Why are women diagnosed later?</strong><br />\nSymptoms often manifest themselves differently in women (inattention rather than agitation, for example), research has long relied on male subjects, and many women develop compensation strategies that mask their difficulties.</p>\n<p><strong>Can an employer ask an employee for a diagnosis?</strong><br />\nNo. Medical information is covered by medical confidentiality. It is the occupational physician who assesses the situation and may recommend adjustments.</p>\n<p><strong>Is RQTH status necessary to obtain a workstation adjustment?</strong><br />\nNo. The occupational physician may propose adjustments justified by the employee's state of health. RQTH status does, however, open up additional rights and assistance.</p>\n<p><em>Article updated on 16 November 2026. Sources: Mestres et al., European Psychiatry, 2025; Inserm; Code du travail (articles L4121-3 and L4624-3).</em></p>"
+          }
+        }
+      }
+    },
+    "formationPages": {
+      "common": {
+        "crumb": "Training",
+        "presentation": "Overview",
+        "objectives": "Objectives",
+        "objIntro": "By the end of the training, participants will know how to:",
+        "program": "Programme",
+        "participate": "Training that gets people involved",
+        "participateItems": [
+          "Interactive quizzes to test perceptions and deconstruct certain preconceived ideas",
+          "Games and role-plays inspired by events actually experienced in companies",
+          "Discussion cards to open the debate without guilt",
+          "Live polls and discussion with participants",
+          "Challenges and levers for action that can be applied directly day to day",
+          "Case studies and collective decisions"
+        ],
+        "label": "Discover the label",
+        "brief": "In brief",
+        "publics": "Audiences:",
+        "alsoConf": "Also available as a talk:",
+        "place": "<b>Location:</b> on site or remotely",
+        "price": "<b>Price:</b> on quotation",
+        "custom": "Format and content can be customised according to your issues and audiences.",
+        "ask": "Request this training",
+        "book": "Book a 30-minute call",
+        "related": "You may also like",
+        "questionH2": "A question about this training?",
+        "questionP": "We will come back to you with a proposal suited to your teams."
+      },
+      "cards": {
+        "sexisme-ordinaire": {
+          "tag": "Training · Everyday sexism",
+          "title": "Everyday sexism: what we no longer see",
+          "meta": "All employees · From ½ day"
+        },
+        "referent-harcelement": {
+          "tag": "Training · Officers",
+          "title": "Harassment officer: knowing how to spot, knowing how to act",
+          "meta": "Harassment officers · From ½ day"
+        },
+        "handicaps-invisibles-sante-mentale": {
+          "tag": "Training",
+          "title": "Invisible disabilities & mental health: women under the radar",
+          "meta": "All employees · From ½ day"
+        },
+        "place-des-hommes": {
+          "tag": "Training",
+          "title": "Gender equality: what place for men?",
+          "meta": "All employees · From ½ day"
+        },
+        "biais-inconscients": {
+          "tag": "Training · Managers",
+          "title": "Unconscious bias: do we really decide objectively?",
+          "meta": "Managers · From ½ day"
+        },
+        "leadership-au-feminin": {
+          "tag": "Training",
+          "title": "Women's leadership: daring to take your place",
+          "meta": "Women executives and talents · From ½ day"
+        },
+        "escape-game": {
+          "tag": "Game · In teams",
+          "title": "Escape game: breaking out of everyday sexism",
+          "meta": "All employees · 1h"
+        },
+        "oser-ou-ne-pas-oser": {
+          "tag": "Game",
+          "title": "“To dare or not to dare?” quiz",
+          "meta": "All employees · From 30 min"
+        },
+        "cartes-sur-table": {
+          "tag": "Game",
+          "title": "Cards on the table: let's talk about sexism!",
+          "meta": "All employees · 30 min"
+        },
+        "cartes-a-gratter": {
+          "tag": "Game",
+          "title": "Scratch cards",
+          "meta": "All employees · 30 min"
+        },
+        "quiz-buzzer": {
+          "tag": "Game",
+          "title": "The buzzer quiz",
+          "meta": "All employees · 30 min"
+        },
+        "sante-des-femmes": {
+          "tag": "Training",
+          "title": "Lifting the taboos on women's health",
+          "meta": "Employees, managers · From 1h"
+        },
+        "jeu-handicaps-invisibles": {
+          "tag": "Game · With Ça fait sens",
+          "title": "The invisible disabilities game",
+          "meta": "All employees · From 30 min"
+        },
+        "duerp-genre": {
+          "tag": "Prevention · Tailor-made",
+          "title": "Your gender-sensitive DUERP",
+          "meta": "HR, prevention officers, CSE · Tailor-made"
+        },
+        "equilibre-des-temps-de-vie": {
+          "tag": "Training",
+          "title": "Work-life balance",
+          "meta": "All employees · From 1h"
+        },
+        "parentalite": {
+          "tag": "Training · WEL guide",
+          "title": "Parenthood in all its forms",
+          "meta": "Employees, managers, HR · From 1h"
+        },
+        "autonomie-financiere": {
+          "tag": "Training",
+          "title": "Financial independence: what is at stake right now",
+          "meta": "All employees · From 1h"
+        }
+      },
+      "items": {
+        "sexisme-ordinaire": {
+          "crumb": "Everyday sexism",
+          "tag": "Training · Everyday sexism",
+          "h1": "Everyday sexism: <span class='it v'>what we no longer see</span>",
+          "lead": "Spot normalised behaviours, understand their effects and know how to react.",
+          "formats": [
+            {
+              "b": "Managers / HR workshop",
+              "d": "½ day"
+            },
+            {
+              "b": "Training",
+              "d": "½ day"
+            }
+          ],
+          "presentation": "Everyday sexism makes no noise: a joke in a meeting, an interruption, an “it was just for fun”. Taken one by one, these remarks seem harmless; put end to end, they weigh on confidence, engagement and career paths. Since 2015, the Code du travail (the French Labour Code) has prohibited all sexist behaviour. And yet, most of the time, we do not notice it.",
+          "objectives": [
+            "Distinguish between hostile, benevolent and disguised sexism.",
+            "Develop the ability to spot remarks and behaviours that have become ordinary.",
+            "Practise intervening as a witness, manager or person concerned."
+          ],
+          "program": [
+            {
+              "t": "Where does sexism begin?",
+              "d": "Quiz and everyday situations."
+            },
+            {
+              "t": "The normalised forms",
+              "d": "Humour, interruptions, appearance, maternity, skills."
+            },
+            {
+              "t": "“Cards on the table” game",
+              "d": "Identify and characterise situations."
+            },
+            {
+              "t": "Reacting in practice",
+              "d": "Question, reframe, support, document and refer."
+            }
+          ],
+          "pillar": "This training prepares <b>pillar 3 of the WEL label: prevention of sexism and harassment</b>.",
+          "publics": "All employees · Managers · HR",
+          "conf": "1h to 1h30",
+          "note": "Anti-sexism card game: 30-minute session over the lunch hour."
+        },
+        "referent-harcelement": {
+          "crumb": "Everyday sexism",
+          "tag": "Training · Officers",
+          "h1": "Harassment officer: <span class='it v'>knowing how to spot</span>, knowing how to act",
+          "lead": "Master your role and adopt the right reflexes when a report is made.",
+          "formats": [
+            {
+              "b": "Training",
+              "d": "½ day"
+            },
+            {
+              "b": "In-depth training",
+              "d": "1 day"
+            }
+          ],
+          "objectives": [
+            "Understand the role, scope and responsibilities of the officer.",
+            "Know how to distinguish between conflict, sexist behaviour, sexual harassment and sexual assault.",
+            "Know how to receive a report, refer, keep a record and contribute to handling the situation."
+          ],
+          "program": [
+            {
+              "t": "The framework",
+              "d": "Legal framework, employer obligations and coordination between the CSE (the French works council), HR and management."
+            },
+            {
+              "t": "Weak signals and characterisation",
+              "d": "Based on practical cases."
+            },
+            {
+              "t": "Conducting a listening interview",
+              "d": "Stance, questions, confidentiality and record-keeping."
+            },
+            {
+              "t": "From alert to action",
+              "d": "Referral, internal investigation, prevention and communication."
+            }
+          ],
+          "pillar": "This training prepares <b>pillar 3 of the WEL label: prevention of sexism and harassment</b>.",
+          "publics": "Harassment officers · CSE · HR · Prevention",
+          "note": "Can be adapted to the company's internal procedures."
+        },
+        "handicaps-invisibles-sante-mentale": {
+          "crumb": "Women's health, disability & quality of working life",
+          "tag": "Training",
+          "h1": "Invisible disabilities &amp; mental health: <span class='it v'>women under the radar</span>",
+          "lead": "Understand why certain difficulties remain less often identified in women, and their consequences at work.",
+          "formats": [
+            {
+              "b": "Participatory workshop",
+              "d": "½ day"
+            },
+            {
+              "b": "In-depth training",
+              "d": "½ day"
+            }
+          ],
+          "objectives": [
+            "Better understand invisible disabilities and mental health issues at work.",
+            "Identify the gender biases that can influence identification, diagnosis and care.",
+            "Give teams and managers reference points to open a dialogue and foster inclusion."
+          ],
+          "program": [
+            {
+              "t": "Invisible disabilities and mental health",
+              "d": "What are we talking about?"
+            },
+            {
+              "t": "Women under the radar",
+              "d": "Less recognised manifestations, compensation strategies and biases."
+            },
+            {
+              "t": "Professional impacts",
+              "d": "Cognitive load, exhaustion, feeling of illegitimacy and career paths."
+            },
+            {
+              "t": "Stance and solutions",
+              "d": "Listening, adjustments, internal resources, RQTH (the official French recognition of disabled worker status) and prevention."
+            }
+          ],
+          "pillar": "This training prepares <b>pillar 4 of the WEL label: work-life balance</b>.",
+          "publics": "All employees · Managers · HR · Quality of working life · Disability team",
+          "conf": "1h to 1h30",
+          "note": "In collaboration with Ça fait sens, Carole Sens's agency specialising in invisible disability, mental health and quality of life at work."
+        },
+        "leadership-au-feminin": {
+          "crumb": "Careers & leadership",
+          "tag": "Training",
+          "h1": "Women's leadership: <span class='it v'>daring</span> to take your place",
+          "lead": "Assert your leadership and overcome the obstacles that limit your visibility and career development.",
+          "formats": [
+            {
+              "b": "Participatory workshop",
+              "d": "½ day"
+            },
+            {
+              "b": "In-depth training",
+              "d": "1 day"
+            }
+          ],
+          "objectives": [
+            "Identify and understand the obstacles to self-assertion: self-censorship, impostor syndrome, stereotypes.",
+            "Develop an assertive and authentic leadership stance.",
+            "Dare to speak up, promote your successes and seize opportunities.",
+            "Strengthen your visibility and professional network."
+          ],
+          "program": [
+            {
+              "t": "Deconstructing the obstacles to self-assertion",
+              "d": "Identify the mechanisms of self-censorship, limiting beliefs and the influence of stereotypes on your career path."
+            },
+            {
+              "t": "Asserting your leadership and legitimacy",
+              "d": "Identify your strengths, promote your successes and develop an assertive professional stance."
+            },
+            {
+              "t": "Daring to take your place in discussions",
+              "d": "Speak up with confidence, express your ambitions, set your limits and manage disagreements."
+            },
+            {
+              "t": "Gaining visibility and seizing opportunities",
+              "d": "Develop your network, mobilise your allies and dare to put yourself forward for new responsibilities."
+            }
+          ],
+          "pillar": "This training prepares <b>pillar 1 of the WEL label: governance</b>.",
+          "publics": "Women executives and talents · Managers · Future leaders · Project managers",
+          "conf": "1h to 1h30",
+          "note": "“To dare or not to dare?” game: an interactive, anonymous quiz on 5 professional situations, followed by a group debrief."
+        },
+        "biais-inconscients": {
+          "crumb": "Careers & leadership",
+          "tag": "Training · Managers",
+          "h1": "Unconscious bias: do we <span class='it v'>really</span> decide objectively?",
+          "lead": "Shed light on the automatic patterns that influence our professional decisions.",
+          "formats": [
+            {
+              "b": "Participatory workshop",
+              "d": "½ day"
+            },
+            {
+              "b": "Manager training",
+              "d": "½ day"
+            }
+          ],
+          "objectives": [
+            "Understand how biases are formed and why no one is entirely free of them.",
+            "Identify their influence on recruitment, appraisal, promotion and the allocation of opportunities.",
+            "Acquire reflexes for making fairer decisions."
+          ],
+          "program": [
+            {
+              "t": "Skills or potential",
+              "d": "Do we assess women and men in the same way?"
+            },
+            {
+              "t": "Visibility, networks, sponsorship",
+              "d": "Access to strategic assignments."
+            },
+            {
+              "t": "Parenthood, perceived availability, mobility",
+              "d": "What we assume, and what that changes in career paths."
+            },
+            {
+              "t": "Fairer criteria",
+              "d": "Build fairer career criteria and processes."
+            }
+          ],
+          "pillar": "This training prepares <b>pillar 2 of the WEL label: equal pay</b>.",
+          "publics": "Managers · HR · Recruiters · Management/executive committee · All employees",
+          "conf": "1h to 1h30"
+        },
+        "place-des-hommes": {
+          "crumb": "Careers & leadership",
+          "tag": "Training",
+          "h1": "Gender equality: <span class='it v'>what place</span> for men?",
+          "lead": "Make equality a collective project, driven by women and men alike.",
+          "formats": [
+            {
+              "b": "Participatory workshop",
+              "d": "½ day"
+            },
+            {
+              "b": "Manager training",
+              "d": "½ day"
+            }
+          ],
+          "objectives": [
+            "Understand why workplace equality concerns all teams.",
+            "Identify the mechanisms that can hold back men's engagement: feeling of exclusion, fear of positive discrimination, lack of reference points.",
+            "Provide concrete levers for becoming an ally and a driver of change."
+          ],
+          "program": [
+            {
+              "t": "Where things stand",
+              "d": "Where do workplace inequalities persist?"
+            },
+            {
+              "t": "Stereotypes, biases and defensive reactions",
+              "d": "How can we recognise them without guilt?"
+            },
+            {
+              "t": "Concrete situations",
+              "d": "Meetings, recruitment, parenthood, careers, sexism."
+            },
+            {
+              "t": "Taking action",
+              "d": "Sponsor, share opportunities, intervene and make fair practices visible."
+            }
+          ],
+          "pillar": "This training prepares <b>pillar 1 of the WEL label: governance</b>.",
+          "publics": "All employees · Managers · Management/executive committee · HR",
+          "conf": "1h to 1h30"
+        },
+        "cartes-sur-table": {
+          "crumb": "Everyday sexism",
+          "tag": "Game · Everyday sexism",
+          "h1": "Cards on the table: <span class='it v'>let's talk about sexism!</span>",
+          "lead": "Our flagship game: characterise everyday situations and find the right reflexes, in 30 minutes.",
+          "formats": [
+            {
+              "b": "Game",
+              "d": "30 min"
+            },
+            {
+              "b": "Lunch break",
+              "d": "back-to-back sessions"
+            }
+          ],
+          "ask": "Request this game",
+          "presentation": "At tables of six, participants draw a phrase or situation actually heard at work. Is it sexism? If so, which form: disguised, benevolent or hostile? A short, friendly format that frees up speech without judgement and also reaches those who would not come to a training course.",
+          "objIntro": "By the end of the game, participants will know how to:",
+          "objectives": [
+            "Spot everyday sexist remarks, even unintentional ones.",
+            "Distinguish between the three forms of sexism: disguised, benevolent and hostile.",
+            "Know a few simple reflexes for reacting."
+          ],
+          "programTitle": "Running order",
+          "program": [
+            {
+              "t": "Set-up",
+              "d": "Tables of six, one deck of cards per table."
+            },
+            {
+              "t": "The draw",
+              "d": "A real situation to read and characterise together."
+            },
+            {
+              "t": "The debate",
+              "d": "Sexism or not? Which form? Each table makes its case."
+            },
+            {
+              "t": "The debrief",
+              "d": "The three forms of sexism and the right reflexes, in 10 minutes."
+            }
+          ],
+          "extraTitle": "Why it works",
+          "extraItems": [
+            "Situations drawn from everyday working life, designed by WEL",
+            "A format that also brings men and the most sceptical on board",
+            "No schedule to disrupt: over lunchtime",
+            "Several sites run in parallel on the same day",
+            "Internal officers can be trained to run the game all year round"
+          ],
+          "pillar": "This game prepares <b>pillar 3 of the WEL label: prevention of sexism and harassment</b>.",
+          "publics": "All employees",
+          "brief": [
+            {
+              "b": "Duration:",
+              "d": "30 min (20 min of play, 10 min of debrief)"
+            },
+            {
+              "b": "Group:",
+              "d": "tables of six, back-to-back sessions"
+            },
+            {
+              "b": "Location:",
+              "d": "on site"
+            }
+          ],
+          "note": "Free from 3 sessions during the week of 8 March: your teams keep the game.",
+          "questionH2": "A question about this game?",
+          "relatedTags": {
+            "sexisme-ordinaire": "Training · Managers"
+          }
+        },
+        "quiz-buzzer": {
+          "ask": "Request this game",
+          "objIntro": "By the end of the game, participants will know how to:",
+          "programTitle": "Running order",
+          "questionH2": "A question about this game?",
+          "publics": "All employees",
+          "crumb": "Everyday sexism",
+          "tag": "Game · Theme of your choice",
+          "h1": "The <span class='it v'>buzzer</span> quiz",
+          "lead": "In teams, buzzer in hand: preconceived ideas fall away in good spirits.",
+          "formats": [
+            {
+              "b": "Game",
+              "d": "30 min"
+            },
+            {
+              "b": "Theme",
+              "d": "of your choice"
+            }
+          ],
+          "presentation": "Teams compete on statements and phrases heard at work. Each answer is followed by a short explanation, backed by figures. The theme adapts to your priorities: everyday sexism (“Sexist or not?”), women's health, parenthood or careers and pay gaps.",
+          "objectives": [
+            "Test your knowledge and deconstruct preconceived ideas on the chosen theme.",
+            "Discover the key figures and the legal framework, without a lecture.",
+            "Open the discussion in a relaxed atmosphere."
+          ],
+          "program": [
+            {
+              "t": "The teams",
+              "d": "Forming the teams and rules of the game."
+            },
+            {
+              "t": "The rounds",
+              "d": "Questions, buzzer and explained answers."
+            },
+            {
+              "t": "The final round",
+              "d": "The questions that spark the most debate."
+            },
+            {
+              "t": "The debrief",
+              "d": "Key takeaways and useful resources."
+            }
+          ],
+          "extraTitle": "Themes to choose from",
+          "extraItems": [
+            "Everyday sexism: “Sexist or not?”",
+            "Women's health: little-known symptoms, rights, possible adjustments",
+            "Parenthood: leave, schemes and preconceived ideas",
+            "Careers: pay gaps, access to senior leadership positions",
+            "Possible remotely, with an online buzzer"
+          ],
+          "pillar": "The chosen theme prepares one of the <b>4 pillars of the WEL label</b>.",
+          "brief": [
+            {
+              "b": "Duration:",
+              "d": "30 min"
+            },
+            {
+              "b": "Group:",
+              "d": "2 to 6 teams"
+            },
+            {
+              "b": "Location:",
+              "d": "on site or remotely"
+            }
+          ],
+          "note": "The theme is chosen with you, and the questions are adapted to your sector."
+        },
+        "cartes-a-gratter": {
+          "ask": "Request this game",
+          "objIntro": "By the end of the game, participants will know how to:",
+          "programTitle": "Running order",
+          "questionH2": "A question about this game?",
+          "publics": "All employees",
+          "crumb": "Everyday sexism",
+          "tag": "Game · Theme of your choice",
+          "h1": "Scratch <span class='it v'>cards</span>",
+          "lead": "Scratch cards to deconstruct preconceived ideas, on the subject of your choice.",
+          "formats": [
+            {
+              "b": "Game",
+              "d": "30 min"
+            },
+            {
+              "b": "Theme",
+              "d": "of your choice"
+            },
+            {
+              "b": "Format",
+              "d": "facilitated or self-service"
+            }
+          ],
+          "presentation": "Each participant receives cards with a statement: true or false? You scratch to reveal the answer and the explanation. A simple and surprising format, ideal for a stand, a welcome coffee or a lunch break, which gets a reaction and starts the conversation. Two options: a WEL-facilitated session, or cards simply left out for self-service (reception, cafeteria, break room) with a display stand, without a facilitator.",
+          "objectives": [
+            "Shake up a few preconceived ideas in a few minutes.",
+            "Provide reliable, sourced reference points on the chosen theme.",
+            "Create an opportunity for colleagues to talk."
+          ],
+          "program": [
+            {
+              "t": "Handing out",
+              "d": "Cards on the chosen theme, to scratch alone or in pairs."
+            },
+            {
+              "t": "Scratching",
+              "d": "True or false? The answer and its explanation appear."
+            },
+            {
+              "t": "Discussion",
+              "d": "The surprises of the day, discussed with the facilitator."
+            },
+            {
+              "t": "The closing word",
+              "d": "Internal and external resources to go further."
+            }
+          ],
+          "extraTitle": "Themes to choose from",
+          "extraItems": [
+            "Everyday sexism",
+            "Women's health: endometriosis, menopause, andropause, without getting into intimate matters",
+            "Parenthood: paternity leave, carers, adoption, perinatal bereavement",
+            "Careers and financial independence",
+            "A stand format, easy to set up in a lobby or cafeteria",
+            "Or self-service: the cards are left out, and everyone helps themselves whenever they like"
+          ],
+          "pillar": "The chosen theme prepares one of the <b>4 pillars of the WEL label</b>.",
+          "brief": [
+            {
+              "b": "Duration:",
+              "d": "30 min, or continuously at a stand"
+            },
+            {
+              "b": "Format:",
+              "d": "facilitated by WEL, or cards left out for self-service"
+            },
+            {
+              "b": "Location:",
+              "d": "on site"
+            }
+          ],
+          "note": "The cards can carry your logo and stay in the company after the session."
+        },
+        "oser-ou-ne-pas-oser": {
+          "ask": "Request this game",
+          "objIntro": "By the end of the game, participants will know how to:",
+          "programTitle": "Running order",
+          "questionH2": "A question about this game?",
+          "publics": "All employees",
+          "crumb": "Everyday sexism",
+          "tag": "Game · Anonymous answers",
+          "h1": "<span class='it v'>“To dare or not to dare?”</span> quiz",
+          "lead": "5 professional situations, anonymous answers and a group debrief to talk with complete frankness.",
+          "formats": [
+            {
+              "b": "Game",
+              "d": "from 30 min"
+            },
+            {
+              "b": "Format",
+              "d": "on site or remotely"
+            }
+          ],
+          "presentation": "Speaking up in a meeting, asking for a pay rise, putting yourself forward for a position… Faced with five everyday situations, everyone answers anonymously from their phone. The results are displayed live and serve as the starting point for a group debrief, without anyone having to justify themselves.",
+          "objectives": [
+            "Become aware of the obstacles that weigh on self-assertion.",
+            "Compare your reactions with those of the group, without being exposed.",
+            "Leave with concrete levers for daring, and for encouraging others."
+          ],
+          "program": [
+            {
+              "t": "The rules",
+              "d": "Connecting to the quiz from your phone, anonymous answers."
+            },
+            {
+              "t": "The 5 situations",
+              "d": "Speaking up, negotiation, visibility, applying, refusing."
+            },
+            {
+              "t": "Live results",
+              "d": "What the group answered, and the gaps between women and men."
+            },
+            {
+              "t": "The debrief",
+              "d": "Self-censorship, stereotypes and levers for daring."
+            }
+          ],
+          "extraTitle": "Why it works",
+          "extraItems": [
+            "Anonymous answers, for franker speech",
+            "Results visible live to the whole room",
+            "A short format, which can be extended with a workshop or training course",
+            "Possible remotely, by video conference"
+          ],
+          "pillar": "This game prepares <b>pillar 1 of the WEL label: governance</b>.",
+          "brief": [
+            {
+              "b": "Duration:",
+              "d": "from 30 min"
+            },
+            {
+              "b": "Location:",
+              "d": "on site or remotely"
+            }
+          ],
+          "note": "This quiz is also included in the “Women's leadership” training."
+        },
+        "escape-game": {
+          "ask": "Request this game",
+          "objIntro": "By the end of the game, participants will know how to:",
+          "programTitle": "Running order",
+          "questionH2": "A question about this game?",
+          "publics": "All employees",
+          "crumb": "Everyday sexism",
+          "tag": "Game · In teams",
+          "h1": "Escape game: <span class='it v'>breaking out of everyday sexism</span>",
+          "lead": "A team experience to decode everyday sexist situations.",
+          "formats": [
+            {
+              "b": "Game",
+              "d": "1h"
+            },
+            {
+              "b": "Teams",
+              "d": "of 5 to 6"
+            }
+          ],
+          "presentation": "In teams of five to six, participants have 45 minutes to escape from an ordinary working day. Each puzzle hides a situation of sexism: to get the code, you have to spot the problematic remark and name the form of sexism it illustrates.",
+          "objectives": [
+            "Spot everyday sexism in everyday documents and exchanges.",
+            "Name its three forms: disguised, benevolent and hostile.",
+            "Cooperate to find out how to react."
+          ],
+          "program": [
+            {
+              "t": "The briefing",
+              "d": "The rules, the teams and the stopwatch."
+            },
+            {
+              "t": "The puzzles",
+              "d": "Emails, meeting minutes and job descriptions to decode."
+            },
+            {
+              "t": "The escape",
+              "d": "The last code, to be found against the clock."
+            },
+            {
+              "t": "The debrief",
+              "d": "15 minutes to go back over the situations and the right reflexes."
+            }
+          ],
+          "extraTitle": "Why it works",
+          "extraItems": [
+            "Cooperating against the clock creates a real team moment",
+            "We remember better what we discover for ourselves",
+            "Several teams in parallel, with a shared ranking",
+            "Several sites can play at the same time"
+          ],
+          "pillar": "This game prepares <b>pillar 3 of the WEL label: prevention of sexism and harassment</b>.",
+          "brief": [
+            {
+              "b": "Duration:",
+              "d": "1h (45 min of play, 15 min of debrief)"
+            },
+            {
+              "b": "Group:",
+              "d": "teams of 5 to 6, several in parallel"
+            },
+            {
+              "b": "Location:",
+              "d": "on site"
+            }
+          ],
+          "note": "Can be combined with the morning talk for a highlight day.",
+          "relatedTags": {
+            "sexisme-ordinaire": "Training · Managers"
+          }
+        },
+        "theatre-forum": {
+          "crumb": "Everyday sexism",
+          "tag": "Workshop · Theatre · With Ça fait sens",
+          "h1": "<span class='it v'>Forum theatre</span>",
+          "lead": "A scene of everyday sexism is performed, then replayed by the audience to change the ending.",
+          "formats": [
+            {
+              "b": "Workshop",
+              "d": "1h30"
+            },
+            {
+              "b": "Professional",
+              "d": "actors"
+            }
+          ],
+          "ask": "Request this workshop",
+          "presentation": "Designed and led with Ça fait sens, Carole Sens's agency specialising in invisible disability, mental health and quality of life at work, forum theatre stages a situation from working life, inspired by real events and built with you. Then the scene is replayed: the audience can stop it at any time, take the place of a character and try out another reaction. Everyone sees, live, what changes the rest of the story.",
+          "objectives": [
+            "Recognise the mechanisms of everyday sexism in a live situation.",
+            "Try out ways of reacting, as a witness and as a person concerned.",
+            "Open a group discussion, without pointing the finger at anyone."
+          ],
+          "programTitle": "Running order",
+          "program": [
+            {
+              "t": "The scene",
+              "d": "A situation performed a first time, without interruption."
+            },
+            {
+              "t": "The forum",
+              "d": "The scene replayed: the audience stops it and suggests other reactions."
+            },
+            {
+              "t": "The attempts",
+              "d": "Volunteers go on stage and change the ending."
+            },
+            {
+              "t": "The debrief",
+              "d": "Input, legal framework and levers for action."
+            }
+          ],
+          "extraTitle": "Why it works",
+          "extraItems": [
+            "A scenario co-constructed from situations in your sector",
+            "The audience takes an active part: we remember what we have tried",
+            "No one is obliged to go on stage",
+            "Two themes: everyday sexism, or mental health, mental load and invisible disability"
+          ],
+          "pillar": "This session prepares <b>pillar 3 of the WEL label: prevention of sexism and harassment</b>.",
+          "publics": "All employees",
+          "brief": [
+            {
+              "b": "Duration:",
+              "d": "1h30"
+            },
+            {
+              "b": "Group:",
+              "d": "up to around a hundred people"
+            },
+            {
+              "b": "Location:",
+              "d": "on site"
+            }
+          ],
+          "note": "Co-led with Ça fait sens, Carole Sens's agency specialising in invisible disability, mental health and quality of life at work.",
+          "questionH2": "A question about this session?"
+        },
+        "sante-des-femmes": {
+          "crumb": "Women's health, disability & quality of working life",
+          "tag": "Training · Women's health",
+          "h1": "Lifting the taboos on <span class='it v'>women's health</span>",
+          "lead": "Endometriosis, menopause, andropause, invisible disabilities: reference points for talking about them and finding support, while respecting privacy.",
+          "formats": [
+            {
+              "b": "Training",
+              "d": "from 1h"
+            },
+            {
+              "b": "Talk",
+              "d": "1h, discussion included"
+            }
+          ],
+          "presentation": "Endometriosis, hormonal transitions, menopause, andropause: realities that weigh on the energy and career paths of many employees, often in silence and not always diagnosed. This training provides reference points for talking about them without embarrassment, knowing the possible adjustments and knowing who to turn to, without ever getting into intimate matters.",
+          "objectives": [
+            "Understand the main women's health issues at work.",
+            "Know the rights, adjustments and resources available.",
+            "Know how to talk about it with respect, as a colleague or as a manager."
+          ],
+          "programTitle": "Running order",
+          "program": [
+            {
+              "t": "What are we talking about?",
+              "d": "Endometriosis, menopause, andropause, invisible disabilities."
+            },
+            {
+              "t": "The effects at work",
+              "d": "Fatigue, presenteeism, feeling of illegitimacy, career paths."
+            },
+            {
+              "t": "What exists",
+              "d": "Workstation adjustments, occupational health, RQTH (the official French recognition of disabled worker status), internal schemes."
+            },
+            {
+              "t": "Talking about it",
+              "d": "The right words and the manager's reflexes, while respecting privacy."
+            }
+          ],
+          "extraItems": [
+            "Quizzes to test your knowledge and deconstruct preconceived ideas",
+            "Testimonials and real situations",
+            "Time for open discussion, without judgement",
+            "Concrete reference points to keep after the session"
+          ],
+          "pillar": "This session prepares <b>pillar 4 of the WEL label: work-life balance, parenthood and carers</b>.",
+          "publics": "All employees · Managers",
+          "brief": [
+            {
+              "b": "Training:",
+              "d": "from 1h"
+            },
+            {
+              "b": "Also available as a talk:",
+              "d": "1h, discussion included"
+            },
+            {
+              "b": "Location:",
+              "d": "on site or remotely"
+            }
+          ],
+          "note": "In collaboration with Ça fait sens, Carole Sens's agency specialising in invisible disability, mental health and quality of life at work.",
+          "questionH2": "A question about this session?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Employees, managers · From 1h"
+          }
+        },
+        "jeu-handicaps-invisibles": {
+          "crumb": "Women's health, disability & quality of working life",
+          "tag": "Game · With Ça fait sens",
+          "h1": "The <span class='it v'>invisible disabilities</span> game",
+          "lead": "A cooperative game to understand why these difficulties go unnoticed more often in women.",
+          "formats": [
+            {
+              "b": "Game",
+              "d": "from 30 min"
+            },
+            {
+              "b": "Board game",
+              "d": "6 players"
+            }
+          ],
+          "ask": "Request this game",
+          "presentation": "Around a board, six players take on the roles of colleagues, some of whom live with an invisible disability. Only half reveal their character's disability at the start of the game. Each player manages their mental health gauge in the face of everyday challenges, and victory is collective: everyone must finish the game “in the green”.",
+          "objIntro": "By the end of the game, participants will know how to:",
+          "objectives": [
+            "Understand what invisible disabilities at work cover.",
+            "Measure the impact of disability on mental health, both individual and collective.",
+            "Spot the diagnostic gaps between women and men.",
+            "Identify the adjustments and gestures that help."
+          ],
+          "programTitle": "Running order",
+          "program": [
+            {
+              "t": "The characters",
+              "d": "Everyone draws a character; some disabilities remain hidden."
+            },
+            {
+              "t": "The challenges",
+              "d": "Challenge and Event cards: every gauge is put to the test."
+            },
+            {
+              "t": "The resources",
+              "d": "Workstation adjustments, listening and mutual support to win back points."
+            },
+            {
+              "t": "The debrief",
+              "d": "What the game reveals, key figures and existing schemes."
+            }
+          ],
+          "extraTitle": "Why it works",
+          "extraItems": [
+            "A collective victory, which rewards mutual support",
+            "Hidden characters, as close as possible to reality",
+            "Resource cards drawn from real good practices",
+            "Two groups possible in parallel"
+          ],
+          "pillar": "This game prepares <b>pillar 4 of the WEL label: work-life balance, parenthood and carers</b>.",
+          "publics": "All employees",
+          "brief": [
+            {
+              "b": "Duration:",
+              "d": "20 min of play, followed by a debrief"
+            },
+            {
+              "b": "Group:",
+              "d": "6 players per board, 2 boards in parallel"
+            },
+            {
+              "b": "Location:",
+              "d": "on site"
+            }
+          ],
+          "note": "Designed with Ça fait sens, Carole Sens's agency specialising in invisible disability, mental health and quality of life at work. Carole Sens's services may be deductible from your disability contribution, subject to conditions.",
+          "questionH2": "A question about this game?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Employees, managers · From 1h"
+          }
+        },
+        "duerp-genre": {
+          "crumb": "Women's health, disability & quality of working life",
+          "tag": "Prevention · Tailor-made",
+          "h1": "Your <span class='it v'>gender-sensitive DUERP</span>",
+          "lead": "Integrate the risks specific to women and to men into your DUERP (the mandatory French occupational risk assessment document).",
+          "formats": [
+            {
+              "b": "Support",
+              "d": "tailor-made"
+            },
+            {
+              "b": "With",
+              "d": "Ça fait sens"
+            }
+          ],
+          "ask": "Request support",
+          "presentation": "Women and men are not exposed to the same occupational risks, nor in the same way: postures, equipment designed for a male build, psychosocial risks, sexist and sexual violence, reproductive health. We help you make these differences visible in your DUERP and draw up a suitable prevention plan from them.",
+          "objIntro": "What you get:",
+          "objectives": [
+            "Identify the occupational risks that differ according to sex.",
+            "Include sexist and sexual violence in the risk assessment.",
+            "Build targeted, monitored prevention actions."
+          ],
+          "programTitle": "The steps",
+          "program": [
+            {
+              "t": "Scoping",
+              "d": "Scope, work units and available data."
+            },
+            {
+              "t": "Analysis",
+              "d": "Sex-disaggregated data, accidents, sick leave, work situations."
+            },
+            {
+              "t": "The update",
+              "d": "Gender-related risks integrated into your DUERP."
+            },
+            {
+              "t": "The prevention plan",
+              "d": "Prioritised actions, owners and monitoring indicators."
+            }
+          ],
+          "extraTitle": "Our approach",
+          "extraItems": [
+            "Work carried out with your HR team, prevention officers and the CSE (the French works council)",
+            "Sex-disaggregated data to assess the gaps objectively",
+            "An operational document, not yet another report",
+            "Combined expertise in workplace equality and occupational health"
+          ],
+          "pillar": "This session prepares <b>pillar 3 of the WEL label: prevention of sexism and harassment</b>.",
+          "publics": "HR · Prevention officers · CSE",
+          "brief": [
+            {
+              "b": "Duration:",
+              "d": "tailor-made, according to your scope"
+            },
+            {
+              "b": "Location:",
+              "d": "on site and remotely"
+            }
+          ],
+          "note": "In collaboration with Ça fait sens, Carole Sens's agency specialising in invisible disability, mental health and quality of life at work.",
+          "questionH2": "A question about this session?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Employees, managers · From 1h"
+          }
+        },
+        "parentalite": {
+          "crumb": "Parenthood & work-life balance",
+          "tag": "Training · WEL guide",
+          "h1": "Parenthood <span class='it v'>in all its forms</span>",
+          "lead": "Assisted reproduction, adoption, co-parenting, blended families, perinatal bereavement, the place of fathers: the diversity of paths and the right reflexes.",
+          "formats": [
+            {
+              "b": "Training",
+              "d": "from 1h"
+            },
+            {
+              "b": "Talk",
+              "d": "1h, discussion included"
+            }
+          ],
+          "presentation": "Behind the word “parent” lie very diverse realities: assisted reproduction journeys, adoption, co-parenting, blended families, perinatal bereavement, fathers who want to play their full part. This training helps to understand these paths and gives teams and managers the right everyday reflexes. It draws on the WEL parenthood guide, given to participants.",
+          "objectives": [
+            "Understand the diversity of paths to parenthood.",
+            "Know the rights, leave and existing schemes.",
+            "Adopt the right manager reflexes, before, during and after a period of leave."
+          ],
+          "programTitle": "Running order",
+          "program": [
+            {
+              "t": "The paths",
+              "d": "Assisted reproduction, adoption, co-parenting, blended families."
+            },
+            {
+              "t": "The sensitive moments",
+              "d": "Announcement, absences, perinatal bereavement, return from leave."
+            },
+            {
+              "t": "The place of fathers",
+              "d": "Paternity leave, sharing of tasks, stereotypes."
+            },
+            {
+              "t": "The right reflexes",
+              "d": "What the manager can do, and the WEL parenthood guide."
+            }
+          ],
+          "extraItems": [
+            "Quiz on leave and schemes",
+            "Real situations and discussion between participants",
+            "The WEL parenthood guide given to everyone",
+            "Content adapted to your internal agreements and schemes"
+          ],
+          "pillar": "This session prepares <b>pillar 4 of the WEL label: work-life balance, parenthood and carers</b>.",
+          "publics": "All employees · Managers · HR",
+          "brief": [
+            {
+              "b": "Training:",
+              "d": "from 1h"
+            },
+            {
+              "b": "Also available as a talk:",
+              "d": "1h, discussion included"
+            },
+            {
+              "b": "Location:",
+              "d": "on site or remotely"
+            }
+          ],
+          "note": "The WEL parenthood guide can be customised in your colours.",
+          "questionH2": "A question about this session?"
+        },
+        "equilibre-des-temps-de-vie": {
+          "crumb": "Parenthood & work-life balance",
+          "tag": "Training",
+          "h1": "Work-life <span class='it v'>balance</span>",
+          "lead": "Remote working, return from maternity leave, the role of carer, mental load: setting your limits and knowing your rights.",
+          "formats": [
+            {
+              "b": "Training",
+              "d": "from 1h"
+            },
+            {
+              "b": "Talk",
+              "d": "1h"
+            }
+          ],
+          "presentation": "Remote working, extended hours, return from maternity leave, a sick relative to care for: the boundary between professional and personal life is increasingly blurred, and mental load still weighs more heavily on women. This training helps everyone to set their limits, to know their rights and the schemes available, and to talk about it with their manager.",
+          "objectives": [
+            "Understand what mental load covers and its effects.",
+            "Know the rights and schemes: remote working, disconnection, leave, carers.",
+            "Know how to set your limits and open a dialogue with your manager."
+          ],
+          "programTitle": "Running order",
+          "program": [
+            {
+              "t": "Where do we stand?",
+              "d": "Quiz on work-life balance and mental load."
+            },
+            {
+              "t": "The key moments",
+              "d": "Return from leave, caring responsibilities, remote working, working hours."
+            },
+            {
+              "t": "Rights and schemes",
+              "d": "Disconnection, leave, adjustments, internal agreements."
+            },
+            {
+              "t": "Taking action",
+              "d": "Setting your limits, talking about it, and the manager's role."
+            }
+          ],
+          "extraItems": [
+            "Quiz to take stock of your own situation",
+            "Real situations and discussion in small groups",
+            "Concrete levers, individual and collective",
+            "Content adapted to your internal agreements"
+          ],
+          "pillar": "This session prepares <b>pillar 4 of the WEL label: work-life balance, parenthood and carers</b>.",
+          "publics": "All employees",
+          "brief": [
+            {
+              "b": "Training:",
+              "d": "from 1h"
+            },
+            {
+              "b": "Also available as a talk:",
+              "d": "1h"
+            },
+            {
+              "b": "Location:",
+              "d": "on site or remotely"
+            }
+          ],
+          "note": "A managers' version is possible, focused on organising work within the team.",
+          "questionH2": "A question about this session?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Employees, managers · From 1h"
+          }
+        },
+        "autonomie-financiere": {
+          "crumb": "Careers & leadership",
+          "tag": "Training",
+          "h1": "Financial independence: <span class='it v'>what is at stake right now</span>",
+          "lead": "Part-time work, leave, separation: what weighs on your career path and your future pension, and who to turn to.",
+          "formats": [
+            {
+              "b": "Training",
+              "d": "from 1h"
+            },
+            {
+              "b": "Talk",
+              "d": "1h"
+            }
+          ],
+          "presentation": "Part-time work, parental leave, separation, a career interrupted to care for a relative: decisions made over the course of life that weigh, years later, on salary and pension. Women are the first to be affected. This training provides simple reference points for understanding these effects and knowing who to turn to, without ever giving personalised financial advice.",
+          "objectives": [
+            "Understand what influences your income trajectory and your future pension.",
+            "Know the rights and schemes: retirement, part-time work, leave.",
+            "Know where to find reliable information and who to turn to."
+          ],
+          "programTitle": "Running order",
+          "program": [
+            {
+              "t": "Preconceived ideas",
+              "d": "Quiz on pay and pension gaps."
+            },
+            {
+              "t": "The moments that count",
+              "d": "Part-time work, leave, separation, caring responsibilities."
+            },
+            {
+              "t": "Rights and schemes",
+              "d": "Retirement, additional pension contributions, employee savings schemes, internal agreements."
+            },
+            {
+              "t": "The resources",
+              "d": "Where to find information and who to turn to."
+            }
+          ],
+          "extraItems": [
+            "Quizzes and concrete cases",
+            "Simple simulations, without personal data",
+            "Reliable reference points and official resources",
+            "Content adapted to your company's schemes"
+          ],
+          "pillar": "This session prepares <b>pillar 2 of the WEL label: equal pay</b>.",
+          "publics": "All employees",
+          "brief": [
+            {
+              "b": "Training:",
+              "d": "from 1h"
+            },
+            {
+              "b": "Also available as a talk:",
+              "d": "1h"
+            },
+            {
+              "b": "Location:",
+              "d": "on site or remotely"
+            }
+          ],
+          "note": "This training does not replace personalised financial advice.",
+          "questionH2": "A question about this session?"
+        }
+      }
+    },
+    "notFound": {
+      "title": "Page <span class='it v'>not found</span>",
+      "text": "The page you are looking for does not exist or has been moved.",
+      "home": "Back to home",
+      "formations": "See our training courses"
+    }
   }
 }

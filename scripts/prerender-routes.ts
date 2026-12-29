@@ -18,13 +18,17 @@ export interface RouteDefinition {
   meta: Record<Language, RouteMeta>;
 }
 
-/** Pages not translated yet: every language falls back to the French meta. */
-const frOnly = (path: string, title: string, description: string): RouteDefinition => ({
+/** Pages translated into English only so far: the other languages fall back to the French meta. */
+const frOnly = (
+  path: string,
+  title: string,
+  description: string,
+  en: RouteMeta
+): RouteDefinition => ({
   path,
-  meta: Object.fromEntries(LANGUAGES.map((lang) => [lang, { title, description }])) as Record<
-    Language,
-    RouteMeta
-  >,
+  meta: Object.fromEntries(
+    LANGUAGES.map((lang) => [lang, lang === "en" ? en : { title, description }])
+  ) as Record<Language, RouteMeta>,
 });
 
 export const routeDefinitions: RouteDefinition[] = [
@@ -271,142 +275,198 @@ export const routeDefinitions: RouteDefinition[] = [
   frOnly(
     "/benchmark",
     "Benchmark égalité femmes-hommes : se situer | WEL",
-    "Situez votre entreprise face à son secteur ou mesurez les pratiques de votre réseau : un benchmark égalité femmes-hommes pour cibler vos actions."
+    "Situez votre entreprise face à son secteur ou mesurez les pratiques de votre réseau : un benchmark égalité femmes-hommes pour cibler vos actions.",
+    { title: "Gender equality benchmark: see where you stand | WEL",
+      description: "Position your company against its sector or measure practices across your network: a gender equality benchmark to target your actions." }
   ),
   frOnly(
     "/conseil",
     "Conseil en égalité professionnelle femmes-hommes | WEL",
-    "Accord égalité, transparence salariale, mixité des postes de direction, prévention du sexisme : des missions de conseil ciblées sur vos enjeux."
+    "Accord égalité, transparence salariale, mixité des postes de direction, prévention du sexisme : des missions de conseil ciblées sur vos enjeux.",
+    { title: "Workplace gender equality consulting | WEL",
+      description: "Equality agreement, pay transparency, gender balance in senior leadership, prevention of sexism: consulting engagements focused on your issues." }
   ),
   frOnly(
     "/formations",
     "Formations égalité femmes-hommes et sexisme | WEL",
-    "Formations, ateliers et jeux pour sensibiliser vos équipes : sexisme ordinaire, référent·e harcèlement, biais, santé des femmes, parentalité."
+    "Formations, ateliers et jeux pour sensibiliser vos équipes : sexisme ordinaire, référent·e harcèlement, biais, santé des femmes, parentalité.",
+    { title: "Gender equality and sexism training | WEL",
+      description: "Training, workshops and games to raise awareness among your teams: everyday sexism, harassment officers, bias, women's health, parenthood." }
   ),
   frOnly(
     "/formations/sexisme-ordinaire",
     "Formation sexisme ordinaire en entreprise | WEL",
-    "Repérer les comportements sexistes banalisés, comprendre leurs effets et savoir réagir : une formation sur le sexisme ordinaire pour vos équipes."
+    "Repérer les comportements sexistes banalisés, comprendre leurs effets et savoir réagir : une formation sur le sexisme ordinaire pour vos équipes.",
+    { title: "Everyday sexism training for companies | WEL",
+      description: "Spot normalised sexist behaviours, understand their effects and know how to react: everyday sexism training for your teams." }
   ),
   frOnly(
     "/formations/referent-harcelement",
     "Formation référent·e harcèlement sexuel | WEL",
-    "Maîtriser son rôle de référent·e harcèlement sexuel et agissements sexistes, et adopter les bons réflexes face à un signalement."
+    "Maîtriser son rôle de référent·e harcèlement sexuel et agissements sexistes, et adopter les bons réflexes face à un signalement.",
+    { title: "Sexual harassment officer training | WEL",
+      description: "Master your role as officer for sexual harassment and sexist behaviour, and adopt the right reflexes when a report is made." }
   ),
   frOnly(
     "/formations/handicaps-invisibles-sante-mentale",
     "Formation handicaps invisibles et santé mentale | WEL",
-    "Comprendre pourquoi handicaps invisibles et troubles de santé mentale restent moins repérés chez les femmes, et leurs effets au travail."
+    "Comprendre pourquoi handicaps invisibles et troubles de santé mentale restent moins repérés chez les femmes, et leurs effets au travail.",
+    { title: "Invisible disabilities and mental health training | WEL",
+      description: "Understand why invisible disabilities and mental health disorders remain less often identified in women, and their effects at work." }
   ),
   frOnly(
     "/formations/leadership-au-feminin",
     "Formation leadership au féminin | WEL",
-    "Affirmer son leadership, gagner en visibilité et dépasser les freins à l'évolution professionnelle : une formation pour les femmes en poste."
+    "Affirmer son leadership, gagner en visibilité et dépasser les freins à l'évolution professionnelle : une formation pour les femmes en poste.",
+    { title: "Women's leadership training | WEL",
+      description: "Assert your leadership, gain visibility and overcome the obstacles to career development: training for women in work." }
   ),
   frOnly(
     "/formations/biais-inconscients",
     "Formation biais inconscients pour managers | WEL",
-    "Recrutement, évaluation, promotion : une formation pour repérer les biais inconscients qui influencent les décisions des managers."
+    "Recrutement, évaluation, promotion : une formation pour repérer les biais inconscients qui influencent les décisions des managers.",
+    { title: "Unconscious bias training for managers | WEL",
+      description: "Recruitment, appraisal, promotion: training to spot the unconscious biases that influence managers' decisions." }
   ),
   frOnly(
     "/formations/place-des-hommes",
     "Égalité femmes-hommes : quelle place pour les hommes ? | WEL",
-    "Une formation pour faire de l'égalité professionnelle un projet collectif, porté par les femmes comme par les hommes de l'entreprise."
+    "Une formation pour faire de l'égalité professionnelle un projet collectif, porté par les femmes comme par les hommes de l'entreprise.",
+    { title: "Gender equality: what place for men? | WEL",
+      description: "Training to make workplace equality a collective project, driven by the women and the men of the company alike." }
   ),
   frOnly(
     "/formations/cartes-sur-table",
     "Jeu Cartes sur table : parlons sexisme ! | WEL",
-    "Notre jeu phare en 30 minutes : qualifier des situations sexistes du quotidien et trouver les bons réflexes, en équipe."
+    "Notre jeu phare en 30 minutes : qualifier des situations sexistes du quotidien et trouver les bons réflexes, en équipe.",
+    { title: "Cards on the table game: let's talk about sexism! | WEL",
+      description: "Our flagship game in 30 minutes: characterise everyday sexist situations and find the right reflexes, as a team." }
   ),
   frOnly(
     "/formations/quiz-buzzer",
     "Quiz buzzer égalité femmes-hommes | WEL",
-    "En équipes, buzzer en main : un quiz pour faire tomber les idées reçues sur l'égalité femmes-hommes, dans la bonne humeur."
+    "En équipes, buzzer en main : un quiz pour faire tomber les idées reçues sur l'égalité femmes-hommes, dans la bonne humeur.",
+    { title: "Gender equality buzzer quiz | WEL",
+      description: "In teams, buzzer in hand: a quiz to dispel preconceived ideas about gender equality, in good spirits." }
   ),
   frOnly(
     "/formations/cartes-a-gratter",
     "Cartes à gratter égalité femmes-hommes | WEL",
-    "Des cartes à gratter pour déconstruire les idées reçues, sur le thème de votre choix : en animation WEL ou en libre-service."
+    "Des cartes à gratter pour déconstruire les idées reçues, sur le thème de votre choix : en animation WEL ou en libre-service.",
+    { title: "Gender equality scratch cards | WEL",
+      description: "Scratch cards to deconstruct preconceived ideas, on the theme of your choice: facilitated by WEL or self-service." }
   ),
   frOnly(
     "/formations/oser-ou-ne-pas-oser",
     "Quiz « Oser ou ne pas oser ? » | WEL",
-    "5 situations professionnelles, des réponses anonymes et un débriefing collectif pour parler d'égalité en toute franchise."
+    "5 situations professionnelles, des réponses anonymes et un débriefing collectif pour parler d'égalité en toute franchise.",
+    { title: "“To dare or not to dare?” quiz | WEL",
+      description: "5 professional situations, anonymous answers and a group debrief to talk about equality with complete frankness." }
   ),
   frOnly(
     "/formations/escape-game",
     "Escape game sexisme ordinaire en entreprise | WEL",
-    "Un escape game en équipe pour décoder les situations de sexisme ordinaire et trouver ensemble les bonnes réponses."
+    "Un escape game en équipe pour décoder les situations de sexisme ordinaire et trouver ensemble les bonnes réponses.",
+    { title: "Everyday sexism escape game for companies | WEL",
+      description: "A team escape game to decode situations of everyday sexism and find the right responses together." }
   ),
   frOnly(
     "/formations/theatre-forum",
     "Théâtre-forum sexisme ordinaire | WEL",
-    "Une scène de sexisme ordinaire jouée, puis rejouée par le public pour en changer la fin. Avec l'agence Ça fait sens."
+    "Une scène de sexisme ordinaire jouée, puis rejouée par le public pour en changer la fin. Avec l'agence Ça fait sens.",
+    { title: "Forum theatre on everyday sexism | WEL",
+      description: "A scene of everyday sexism is performed, then replayed by the audience to change its ending. With the agency Ça fait sens." }
   ),
   frOnly(
     "/formations/sante-des-femmes",
     "Atelier santé des femmes au travail | WEL",
-    "Endométriose, ménopause, andropause : des repères pour en parler au travail et trouver des appuis, dans le respect de la vie privée."
+    "Endométriose, ménopause, andropause : des repères pour en parler au travail et trouver des appuis, dans le respect de la vie privée.",
+    { title: "Women's health at work workshop | WEL",
+      description: "Endometriosis, menopause, andropause: reference points for talking about them at work and finding support, while respecting privacy." }
   ),
   frOnly(
     "/formations/jeu-handicaps-invisibles",
     "Jeu des handicaps invisibles | WEL",
-    "Un jeu coopératif, conçu avec Ça fait sens, pour comprendre pourquoi les handicaps invisibles passent plus inaperçus chez les femmes."
+    "Un jeu coopératif, conçu avec Ça fait sens, pour comprendre pourquoi les handicaps invisibles passent plus inaperçus chez les femmes.",
+    { title: "The invisible disabilities game | WEL",
+      description: "A cooperative game, designed with Ça fait sens, to understand why invisible disabilities go unnoticed more often in women." }
   ),
   frOnly(
     "/formations/duerp-genre",
     "DUERP genré : intégrer le genre aux risques | WEL",
-    "Intégrer les risques propres aux femmes et aux hommes dans votre document unique d'évaluation des risques professionnels (DUERP)."
+    "Intégrer les risques propres aux femmes et aux hommes dans votre document unique d'évaluation des risques professionnels (DUERP).",
+    { title: "Gender-sensitive DUERP: gender in risk assessment | WEL",
+      description: "Integrate the risks specific to women and to men into your DUERP, the mandatory French occupational risk assessment document." }
   ),
   frOnly(
     "/formations/parentalite",
     "Formation parentalité en entreprise | WEL",
-    "PMA, adoption, coparentalité, deuil périnatal, place des pères : la diversité des parcours de parentalité et les bons réflexes en entreprise."
+    "PMA, adoption, coparentalité, deuil périnatal, place des pères : la diversité des parcours de parentalité et les bons réflexes en entreprise.",
+    { title: "Parenthood in the workplace training | WEL",
+      description: "Assisted reproduction, adoption, co-parenting, perinatal bereavement, the place of fathers: the diversity of paths to parenthood and the right reflexes at work." }
   ),
   frOnly(
     "/formations/equilibre-des-temps-de-vie",
     "Formation équilibre des temps de vie | WEL",
-    "Télétravail, retour de congé, rôle d'aidant·e, charge mentale : poser ses limites et connaître ses droits pour concilier vie pro et perso."
+    "Télétravail, retour de congé, rôle d'aidant·e, charge mentale : poser ses limites et connaître ses droits pour concilier vie pro et perso.",
+    { title: "Work-life balance training | WEL",
+      description: "Remote working, return from leave, the role of carer, mental load: set your limits and know your rights to balance work and personal life." }
   ),
   frOnly(
     "/formations/autonomie-financiere",
     "Formation autonomie financière des femmes | WEL",
-    "Temps partiel, congés, séparation : ce qui pèse sur la trajectoire financière et la future pension des salariées, et vers qui se tourner."
+    "Temps partiel, congés, séparation : ce qui pèse sur la trajectoire financière et la future pension des salariées, et vers qui se tourner.",
+    { title: "Women's financial independence training | WEL",
+      description: "Part-time work, leave, separation: what weighs on female employees' financial trajectory and future pension, and who to turn to." }
   ),
   frOnly(
     "/conferences",
     "Conférences égalité professionnelle en entreprise | WEL",
-    "Des conférences interactives sur mesure, de 1 h à 1 h 30, animées par Eugénie Druart et des expert·es de l'égalité femmes-hommes."
+    "Des conférences interactives sur mesure, de 1 h à 1 h 30, animées par Eugénie Druart et des expert·es de l'égalité femmes-hommes.",
+    { title: "Workplace equality talks for companies | WEL",
+      description: "Tailor-made interactive talks, from 1h to 1h30, led by Eugénie Druart and experts in gender equality." }
   ),
   frOnly(
     "/ressources",
     "Ressources égalité professionnelle femmes-hommes | WEL",
-    "Articles, décryptages, Guide de la parentalité et IPEP® : des ressources pour faire progresser l'égalité femmes-hommes dans votre organisation."
+    "Articles, décryptages, Guide de la parentalité et IPEP® : des ressources pour faire progresser l'égalité femmes-hommes dans votre organisation.",
+    { title: "Workplace gender equality resources | WEL",
+      description: "Articles, analysis, Parenthood guide and IPEP®: resources to advance gender equality in your organisation." }
   ),
   frOnly(
     "/ressources/directive-transparence-salariale",
     "Directive transparence salariale : où en est la France ? | WEL",
-    "Projet de loi n° 944, fin de l'Index égalité, sept indicateurs, droit à l'information : le point sur la transparence salariale et les chantiers à lancer."
+    "Projet de loi n° 944, fin de l'Index égalité, sept indicateurs, droit à l'information : le point sur la transparence salariale et les chantiers à lancer.",
+    { title: "Pay transparency directive: where does France stand? | WEL",
+      description: "Bill no. 944, the end of the Index égalité, seven indicators, right to information: an update on pay transparency and the work to get under way." }
   ),
   frOnly(
     "/ressources/accord-egalite-professionnelle",
     "Accord égalité professionnelle : négocier et renouveler | WEL",
-    "Obligations, domaines d'action, durée, plan d'action, pénalité de 1 % : la méthode pour négocier un premier accord égalité ou réussir son renouvellement."
+    "Obligations, domaines d'action, durée, plan d'action, pénalité de 1 % : la méthode pour négocier un premier accord égalité ou réussir son renouvellement.",
+    { title: "Workplace equality agreement: negotiate and renew | WEL",
+      description: "Obligations, areas of action, duration, action plan, 1% penalty: the method for negotiating a first equality agreement or renewing one successfully." }
   ),
   frOnly(
     "/ressources/label-egalite-femmes-hommes",
     "Label égalité professionnelle : comment le choisir ? | WEL",
-    "WEL, label Égalité AFNOR, GEEIS, EDGE : périmètre, exigences, durée, livrables. Les critères pour choisir le label égalité femmes-hommes adapté."
+    "WEL, label Égalité AFNOR, GEEIS, EDGE : périmètre, exigences, durée, livrables. Les critères pour choisir le label égalité femmes-hommes adapté.",
+    { title: "Workplace equality label: how to choose? | WEL",
+      description: "WEL, AFNOR Égalité label, GEEIS, EDGE: scope, requirements, duration, deliverables. The criteria for choosing the right gender equality label." }
   ),
   frOnly(
     "/ressources/sante-mentale-femmes-travail",
     "Santé mentale des femmes au travail : les leviers | WEL",
-    "73 % des femmes ont connu un trouble de santé mentale lié au travail. Causes, coûts et six leviers d'action : les enseignements du webinar WEL x Ça fait sens."
+    "73 % des femmes ont connu un trouble de santé mentale lié au travail. Causes, coûts et six leviers d'action : les enseignements du webinar WEL x Ça fait sens.",
+    { title: "Women's mental health at work: levers for action | WEL",
+      description: "73% of women have experienced a work-related mental health disorder. Causes, costs and six levers for action: lessons from the WEL x Ça fait sens webinar." }
   ),
   frOnly(
     "/ressources/diagnostic-tardif-femmes-travail",
     "TDAH, autisme, endométriose : le diagnostic tardif | WEL",
-    "Les femmes sont diagnostiquées des années plus tard pour le TDAH, l'autisme ou l'endométriose. Conséquences au travail et actions concrètes pour l'employeur."
+    "Les femmes sont diagnostiquées des années plus tard pour le TDAH, l'autisme ou l'endométriose. Conséquences au travail et actions concrètes pour l'employeur.",
+    { title: "ADHD, autism, endometriosis: late diagnosis | WEL",
+      description: "Women are diagnosed years later for ADHD, autism or endometriosis. Consequences at work and concrete actions for the employer." }
   ),
 ];
 
