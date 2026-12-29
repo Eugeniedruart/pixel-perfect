@@ -389,6 +389,21 @@ export const routeDefinitions: RouteDefinition[] = [
     "Intégrer les risques propres aux femmes et aux hommes dans votre document unique d'évaluation des risques professionnels (DUERP)."
   ),
   frOnly(
+    "/formations/parentalite",
+    "Formation parentalité en entreprise | WEL",
+    "PMA, adoption, coparentalité, deuil périnatal, place des pères : la diversité des parcours de parentalité et les bons réflexes en entreprise."
+  ),
+  frOnly(
+    "/formations/equilibre-des-temps-de-vie",
+    "Formation équilibre des temps de vie | WEL",
+    "Télétravail, retour de congé, rôle d'aidant·e, charge mentale : poser ses limites et connaître ses droits pour concilier vie pro et perso."
+  ),
+  frOnly(
+    "/formations/autonomie-financiere",
+    "Formation autonomie financière des femmes | WEL",
+    "Temps partiel, congés, séparation : ce qui pèse sur la trajectoire financière et la future pension des salariées, et vers qui se tourner."
+  ),
+  frOnly(
     "/conferences",
     "Conférences égalité professionnelle en entreprise | WEL",
     "Des conférences interactives sur mesure, de 1 h à 1 h 30, animées par Eugénie Druart et des expert·es de l'égalité femmes-hommes."

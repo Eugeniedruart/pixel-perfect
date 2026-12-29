@@ -40,4 +40,7 @@ export const FORMATION_PAGES: Record<string, { group: string; related: string[] 
   "sante-des-femmes": { group: "sante", related: ["handicaps-invisibles-sante-mentale", "jeu-handicaps-invisibles", "duerp-genre"] },
   "jeu-handicaps-invisibles": { group: "sante", related: ["handicaps-invisibles-sante-mentale", "sante-des-femmes", "duerp-genre"] },
   "duerp-genre": { group: "sante", related: ["sante-des-femmes", "referent-harcelement", "handicaps-invisibles-sante-mentale"] },
+  "parentalite": { group: "parentalite", related: ["equilibre-des-temps-de-vie", "place-des-hommes", "cartes-a-gratter"] },
+  "equilibre-des-temps-de-vie": { group: "parentalite", related: ["parentalite", "handicaps-invisibles-sante-mentale", "autonomie-financiere"] },
+  "autonomie-financiere": { group: "carrieres", related: ["biais-inconscients", "equilibre-des-temps-de-vie", "leadership-au-feminin"] },
 };

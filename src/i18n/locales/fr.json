@@ -2037,6 +2037,21 @@
           "tag": "Prévention · Sur mesure",
           "title": "Votre DUERP genré",
           "meta": "RH, préventeurs, CSE · Sur mesure"
+        },
+        "equilibre-des-temps-de-vie": {
+          "tag": "Formation",
+          "title": "Équilibre des temps de vie",
+          "meta": "Tous les salariés · Dès 1h"
+        },
+        "parentalite": {
+          "tag": "Formation · Guide WEL",
+          "title": "La parentalité au pluriel",
+          "meta": "Salariés, managers, RH · Dès 1h"
+        },
+        "autonomie-financiere": {
+          "tag": "Formation",
+          "title": "Autonomie financière : ce qui se joue dès aujourd'hui",
+          "meta": "Tous les salariés · Dès 1h"
         }
       },
       "items": {
@@ -2920,6 +2935,204 @@
           "relatedMeta": {
             "handicaps-invisibles-sante-mentale": "Salariés, managers · Dès 1h"
           }
+        },
+        "parentalite": {
+          "crumb": "Parentalité & temps de vie",
+          "tag": "Formation · Guide WEL",
+          "h1": "La parentalité <span class='it v'>au pluriel</span>",
+          "lead": "PMA, adoption, coparentalité, familles recomposées, deuil périnatal, place des pères : la diversité des parcours et les bons réflexes.",
+          "formats": [
+            {
+              "b": "Formation",
+              "d": "dès 1h"
+            },
+            {
+              "b": "Conférence",
+              "d": "1h, échanges inclus"
+            }
+          ],
+          "presentation": "Derrière le mot « parent », il y a des réalités très diverses : parcours de PMA, adoption, coparentalité, familles recomposées, deuil périnatal, pères qui veulent prendre toute leur place. Cette formation aide à comprendre ces parcours et donne aux équipes et aux managers les bons réflexes au quotidien. Elle s'appuie sur le guide parentalité WEL, remis aux participant·es.",
+          "objectives": [
+            "Comprendre la diversité des parcours de parentalité.",
+            "Connaître les droits, les congés et les dispositifs existants.",
+            "Adopter les bons réflexes de manager, avant, pendant et après un congé."
+          ],
+          "programTitle": "Déroulé",
+          "program": [
+            {
+              "t": "Les parcours",
+              "d": "PMA, adoption, coparentalité, familles recomposées."
+            },
+            {
+              "t": "Les moments sensibles",
+              "d": "Annonce, absences, deuil périnatal, retour de congé."
+            },
+            {
+              "t": "La place des pères",
+              "d": "Congé paternité, partage des tâches, stéréotypes."
+            },
+            {
+              "t": "Les bons réflexes",
+              "d": "Ce que le manager peut faire, et le guide parentalité WEL."
+            }
+          ],
+          "extraItems": [
+            "Quiz sur les congés et les dispositifs",
+            "Situations réelles et échanges entre participant·es",
+            "Le guide parentalité WEL remis à chacun·e",
+            "Un contenu adapté à vos accords et dispositifs internes"
+          ],
+          "pillar": "Cette intervention prépare le <b>pilier 4 du label WEL : équilibre des temps de vie, parentalité et aidants</b>.",
+          "publics": "Tous les salariés · Managers · RH",
+          "brief": [
+            {
+              "b": "Formation :",
+              "d": "dès 1h"
+            },
+            {
+              "b": "Aussi disponible en conférence :",
+              "d": "1h, échanges inclus"
+            },
+            {
+              "b": "Lieu :",
+              "d": "sur place ou à distance"
+            }
+          ],
+          "note": "Le guide parentalité WEL peut être personnalisé à vos couleurs.",
+          "questionH2": "Une question sur cette intervention ?"
+        },
+        "equilibre-des-temps-de-vie": {
+          "crumb": "Parentalité & temps de vie",
+          "tag": "Formation",
+          "h1": "Équilibre <span class='it v'>des temps de vie</span>",
+          "lead": "Télétravail, retour de congé maternité, rôle d'aidant·e, charge mentale : poser ses limites et connaître ses droits.",
+          "formats": [
+            {
+              "b": "Formation",
+              "d": "dès 1h"
+            },
+            {
+              "b": "Conférence",
+              "d": "1h"
+            }
+          ],
+          "presentation": "Télétravail, horaires élargis, retour de congé maternité, proche malade à accompagner : la frontière entre vie professionnelle et vie personnelle est de plus en plus floue, et la charge mentale pèse encore davantage sur les femmes. Cette formation aide chacun·e à poser ses limites, à connaître ses droits et les dispositifs, et à en parler avec son manager.",
+          "objectives": [
+            "Comprendre ce que recouvre la charge mentale et ses effets.",
+            "Connaître les droits et dispositifs : télétravail, déconnexion, congés, aidants.",
+            "Savoir poser ses limites et ouvrir le dialogue avec son manager."
+          ],
+          "programTitle": "Déroulé",
+          "program": [
+            {
+              "t": "Où en sommes-nous ?",
+              "d": "Quiz sur les temps de vie et la charge mentale."
+            },
+            {
+              "t": "Les moments clés",
+              "d": "Retour de congé, aidance, télétravail, horaires."
+            },
+            {
+              "t": "Les droits et dispositifs",
+              "d": "Déconnexion, congés, aménagements, accords internes."
+            },
+            {
+              "t": "Passer à l'action",
+              "d": "Poser ses limites, en parler, et le rôle du manager."
+            }
+          ],
+          "extraItems": [
+            "Quiz pour faire le point sur sa propre situation",
+            "Situations réelles et échanges en petits groupes",
+            "Des leviers concrets, individuels et collectifs",
+            "Un contenu adapté à vos accords internes"
+          ],
+          "pillar": "Cette intervention prépare le <b>pilier 4 du label WEL : équilibre des temps de vie, parentalité et aidants</b>.",
+          "publics": "Tous les salariés",
+          "brief": [
+            {
+              "b": "Formation :",
+              "d": "dès 1h"
+            },
+            {
+              "b": "Aussi disponible en conférence :",
+              "d": "1h"
+            },
+            {
+              "b": "Lieu :",
+              "d": "sur place ou à distance"
+            }
+          ],
+          "note": "Une version managers est possible, centrée sur l'organisation du travail en équipe.",
+          "questionH2": "Une question sur cette intervention ?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Salariés, managers · Dès 1h"
+          }
+        },
+        "autonomie-financiere": {
+          "crumb": "Carrières & leadership",
+          "tag": "Formation",
+          "h1": "Autonomie financière : <span class='it v'>ce qui se joue dès aujourd'hui</span>",
+          "lead": "Temps partiel, congés, séparation : ce qui pèse sur sa trajectoire et sa future pension, et vers qui se tourner.",
+          "formats": [
+            {
+              "b": "Formation",
+              "d": "dès 1h"
+            },
+            {
+              "b": "Conférence",
+              "d": "1h"
+            }
+          ],
+          "presentation": "Temps partiel, congé parental, séparation, carrière interrompue pour accompagner un proche : des décisions prises au fil de la vie qui pèsent, des années plus tard, sur le salaire et la pension. Les femmes en sont les premières concernées. Cette formation donne des repères simples pour comprendre ces effets et savoir vers qui se tourner, sans jamais donner de conseil financier personnalisé.",
+          "objectives": [
+            "Comprendre ce qui influence sa trajectoire de revenus et sa future pension.",
+            "Connaître les droits et dispositifs : retraite, temps partiel, congés.",
+            "Savoir où trouver de l'information fiable et vers qui se tourner."
+          ],
+          "programTitle": "Déroulé",
+          "program": [
+            {
+              "t": "Les idées reçues",
+              "d": "Quiz sur les écarts de salaire et de pension."
+            },
+            {
+              "t": "Les moments qui comptent",
+              "d": "Temps partiel, congés, séparation, aidance."
+            },
+            {
+              "t": "Les droits et dispositifs",
+              "d": "Retraite, surcotisation, épargne salariale, accords internes."
+            },
+            {
+              "t": "Les ressources",
+              "d": "Où s'informer et vers qui se tourner."
+            }
+          ],
+          "extraItems": [
+            "Quiz et cas concrets",
+            "Des simulations simples, sans données personnelles",
+            "Des repères fiables et des ressources officielles",
+            "Un contenu adapté aux dispositifs de votre entreprise"
+          ],
+          "pillar": "Cette intervention prépare le <b>pilier 2 du label WEL : égalité salariale</b>.",
+          "publics": "Tous les salariés",
+          "brief": [
+            {
+              "b": "Formation :",
+              "d": "dès 1h"
+            },
+            {
+              "b": "Aussi disponible en conférence :",
+              "d": "1h"
+            },
+            {
+              "b": "Lieu :",
+              "d": "sur place ou à distance"
+            }
+          ],
+          "note": "Cette formation ne remplace pas un conseil financier personnalisé.",
+          "questionH2": "Une question sur cette intervention ?"
         }
       }
     }
