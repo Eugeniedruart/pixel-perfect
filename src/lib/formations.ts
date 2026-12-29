@@ -28,4 +28,8 @@ export const FORMATION_PAGES: Record<string, { group: string; related: string[] 
   "sexisme-ordinaire": { group: "sexisme", related: ["referent-harcelement", "place-des-hommes", "biais-inconscients"] },
   "referent-harcelement": { group: "sexisme", related: ["sexisme-ordinaire", "handicaps-invisibles-sante-mentale", "biais-inconscients"] },
   "handicaps-invisibles-sante-mentale": { group: "sante", related: ["sexisme-ordinaire", "referent-harcelement", "place-des-hommes"] },
+  "leadership-au-feminin": { group: "carrieres", related: ["place-des-hommes", "biais-inconscients", "sexisme-ordinaire"] },
+  "biais-inconscients": { group: "carrieres", related: ["place-des-hommes", "leadership-au-feminin", "sexisme-ordinaire"] },
+  "place-des-hommes": { group: "carrieres", related: ["leadership-au-feminin", "biais-inconscients", "sexisme-ordinaire"] },
+  "cartes-sur-table": { group: "sexisme", related: ["escape-game", "oser-ou-ne-pas-oser", "sexisme-ordinaire"] },
 };

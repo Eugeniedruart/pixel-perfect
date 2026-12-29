@@ -329,6 +329,26 @@ export const routeDefinitions: RouteDefinition[] = [
     "Comprendre pourquoi handicaps invisibles et troubles de santé mentale restent moins repérés chez les femmes, et leurs effets au travail."
   ),
   frOnly(
+    "/formations/leadership-au-feminin",
+    "Formation leadership au féminin | WEL",
+    "Affirmer son leadership, gagner en visibilité et dépasser les freins à l'évolution professionnelle : une formation pour les femmes en poste."
+  ),
+  frOnly(
+    "/formations/biais-inconscients",
+    "Formation biais inconscients pour managers | WEL",
+    "Recrutement, évaluation, promotion : une formation pour repérer les biais inconscients qui influencent les décisions des managers."
+  ),
+  frOnly(
+    "/formations/place-des-hommes",
+    "Égalité femmes-hommes : quelle place pour les hommes ? | WEL",
+    "Une formation pour faire de l'égalité professionnelle un projet collectif, porté par les femmes comme par les hommes de l'entreprise."
+  ),
+  frOnly(
+    "/formations/cartes-sur-table",
+    "Jeu Cartes sur table : parlons sexisme ! | WEL",
+    "Notre jeu phare en 30 minutes : qualifier des situations sexistes du quotidien et trouver les bons réflexes, en équipe."
+  ),
+  frOnly(
     "/conferences",
     "Conférences égalité professionnelle en entreprise | WEL",
     "Des conférences interactives sur mesure, de 1 h à 1 h 30, animées par Eugénie Druart et des expert·es de l'égalité femmes-hommes."

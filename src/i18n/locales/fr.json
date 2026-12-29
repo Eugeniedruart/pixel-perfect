@@ -1992,6 +1992,21 @@
           "tag": "Formation · Managers",
           "title": "Biais inconscients : décidons-nous vraiment objectivement ?",
           "meta": "Managers · Dès ½ journée"
+        },
+        "leadership-au-feminin": {
+          "tag": "Formation",
+          "title": "Leadership au féminin : oser prendre sa place",
+          "meta": "Femmes cadres et talents · Dès ½ journée"
+        },
+        "escape-game": {
+          "tag": "Jeu · En équipe",
+          "title": "Escape game : sortir du sexisme ordinaire",
+          "meta": "Tous les salariés · 1h"
+        },
+        "oser-ou-ne-pas-oser": {
+          "tag": "Jeu",
+          "title": "Quiz « Oser ou ne pas oser ? »",
+          "meta": "Tous les salariés · Dès 30 min"
         }
       },
       "items": {
@@ -2123,6 +2138,206 @@
           "publics": "Tous collaborateurs · Managers · RH · QVCT · Mission handicap",
           "conf": "1h à 1h30",
           "note": "En collaboration avec Ça fait sens, l'agence de Carole Sens spécialisée dans le handicap invisible, la santé mentale et la qualité de vie au travail."
+        },
+        "leadership-au-feminin": {
+          "crumb": "Carrières & leadership",
+          "tag": "Formation",
+          "h1": "Leadership au féminin : <span class='it v'>oser</span> prendre sa place",
+          "lead": "Affirmer son leadership et dépasser les freins qui limitent sa visibilité et son évolution professionnelle.",
+          "formats": [
+            {
+              "b": "Atelier participatif",
+              "d": "½ journée"
+            },
+            {
+              "b": "Formation approfondie",
+              "d": "1 journée"
+            }
+          ],
+          "objectives": [
+            "Identifier et comprendre les freins à l'affirmation de soi : autocensure, syndrome de l'imposteur, stéréotypes.",
+            "Développer une posture de leadership affirmée et authentique.",
+            "Oser prendre la parole, valoriser ses réussites et saisir les opportunités.",
+            "Renforcer sa visibilité et son réseau professionnel."
+          ],
+          "program": [
+            {
+              "t": "Déconstruire les freins à l'affirmation de soi",
+              "d": "Identifier les mécanismes d'autocensure, les croyances limitantes et l'influence des stéréotypes sur son parcours."
+            },
+            {
+              "t": "Affirmer son leadership et sa légitimité",
+              "d": "Identifier ses forces, valoriser ses réussites et développer une posture professionnelle affirmée."
+            },
+            {
+              "t": "Oser prendre sa place dans les échanges",
+              "d": "Prendre la parole avec assurance, exprimer ses ambitions, poser ses limites et gérer les désaccords."
+            },
+            {
+              "t": "Gagner en visibilité et saisir les opportunités",
+              "d": "Développer son réseau, mobiliser ses alliés et oser se positionner sur de nouvelles responsabilités."
+            }
+          ],
+          "pillar": "Cette formation prépare le <b>pilier 1 du label WEL : gouvernance</b>.",
+          "publics": "Femmes cadres et talents · Managers · Futures dirigeantes · Cheffes de projet",
+          "conf": "1h à 1h30",
+          "note": "Jeu « Oser ou ne pas oser ? » : quiz interactif et anonyme sur 5 situations professionnelles, suivi d'un débriefing collectif."
+        },
+        "biais-inconscients": {
+          "crumb": "Carrières & leadership",
+          "tag": "Formation · Managers",
+          "h1": "Biais inconscients : décidons-nous <span class='it v'>vraiment</span> objectivement ?",
+          "lead": "Mettre en lumière les automatismes qui influencent nos décisions professionnelles.",
+          "formats": [
+            {
+              "b": "Atelier participatif",
+              "d": "½ journée"
+            },
+            {
+              "b": "Formation managers",
+              "d": "½ journée"
+            }
+          ],
+          "objectives": [
+            "Comprendre comment se construisent les biais et pourquoi personne n'en est totalement exempt.",
+            "Identifier leur influence dans le recrutement, l'évaluation, la promotion et l'attribution des opportunités.",
+            "Acquérir des réflexes permettant de prendre des décisions plus équitables."
+          ],
+          "program": [
+            {
+              "t": "Compétence ou potentiel",
+              "d": "Évalue-t-on les femmes et les hommes de la même manière ?"
+            },
+            {
+              "t": "Visibilité, réseaux, sponsoring",
+              "d": "L'accès aux missions stratégiques."
+            },
+            {
+              "t": "Parentalité, disponibilité perçue, mobilité",
+              "d": "Ce que l'on suppose, et ce que cela change dans les parcours."
+            },
+            {
+              "t": "Des critères plus équitables",
+              "d": "Construire des critères et processus de carrière plus équitables."
+            }
+          ],
+          "pillar": "Cette formation prépare le <b>pilier 2 du label WEL : égalité salariale</b>.",
+          "publics": "Managers · RH · Recruteurs · CODIR/COMEX · Tous collaborateurs",
+          "conf": "1h à 1h30"
+        },
+        "place-des-hommes": {
+          "crumb": "Carrières & leadership",
+          "tag": "Formation",
+          "h1": "Égalité femmes-hommes : <span class='it v'>quelle place</span> pour les hommes ?",
+          "lead": "Faire de l'égalité un projet collectif, porté par les femmes comme par les hommes.",
+          "formats": [
+            {
+              "b": "Atelier participatif",
+              "d": "½ journée"
+            },
+            {
+              "b": "Formation managers",
+              "d": "½ journée"
+            }
+          ],
+          "objectives": [
+            "Comprendre pourquoi l'égalité professionnelle concerne l'ensemble des équipes.",
+            "Identifier les mécanismes qui peuvent freiner l'engagement des hommes : sentiment d'exclusion, peur de la discrimination positive, manque de repères.",
+            "Donner des leviers concrets pour devenir allié et acteur du changement."
+          ],
+          "program": [
+            {
+              "t": "État des lieux",
+              "d": "Où persistent les inégalités professionnelles ?"
+            },
+            {
+              "t": "Stéréotypes, biais et réactions défensives",
+              "d": "Comment les reconnaître sans culpabiliser ?"
+            },
+            {
+              "t": "Situations concrètes",
+              "d": "Réunions, recrutement, parentalité, carrière, sexisme."
+            },
+            {
+              "t": "Passer à l'action",
+              "d": "Sponsoriser, partager les opportunités, intervenir et rendre visibles les pratiques équitables."
+            }
+          ],
+          "pillar": "Cette formation prépare le <b>pilier 1 du label WEL : gouvernance</b>.",
+          "publics": "Tous collaborateurs · Managers · CODIR/COMEX · RH",
+          "conf": "1h à 1h30"
+        },
+        "cartes-sur-table": {
+          "crumb": "Sexisme ordinaire",
+          "tag": "Jeu · Sexisme ordinaire",
+          "h1": "Cartes sur table : <span class='it v'>parlons sexisme !</span>",
+          "lead": "Notre jeu phare : qualifier des situations du quotidien et trouver les bons réflexes, en 30 minutes.",
+          "formats": [
+            {
+              "b": "Jeu",
+              "d": "30 min"
+            },
+            {
+              "b": "Pause déjeuner",
+              "d": "sessions enchaînées"
+            }
+          ],
+          "ask": "Demander ce jeu",
+          "presentation": "Par tables de six, les participant·es piochent une phrase ou une situation réellement entendue au travail. Est-ce du sexisme ? Si oui, quelle forme : masqué, bienveillant ou hostile ? Un format court et convivial, qui libère la parole sans jugement et touche aussi celles et ceux qui ne viendraient pas à une formation.",
+          "objIntro": "À l'issue du jeu, les participant·es sauront :",
+          "objectives": [
+            "Repérer les remarques sexistes du quotidien, même involontaires.",
+            "Distinguer les trois formes du sexisme : masqué, bienveillant et hostile.",
+            "Connaître quelques réflexes simples pour réagir."
+          ],
+          "programTitle": "Déroulé",
+          "program": [
+            {
+              "t": "Mise en place",
+              "d": "Tables de six, un jeu de cartes par table."
+            },
+            {
+              "t": "La pioche",
+              "d": "Une situation réelle à lire et à qualifier ensemble."
+            },
+            {
+              "t": "Le débat",
+              "d": "Sexisme ou pas ? Quelle forme ? Chaque table argumente."
+            },
+            {
+              "t": "Le débriefing",
+              "d": "Les trois formes du sexisme et les bons réflexes, en 10 minutes."
+            }
+          ],
+          "extraTitle": "Pourquoi ça marche",
+          "extraItems": [
+            "Des situations tirées du quotidien professionnel, conçues par WEL",
+            "Un format qui embarque aussi les hommes et les plus sceptiques",
+            "Aucun planning à bousculer : sur le temps du déjeuner",
+            "Plusieurs sites animés en parallèle le même jour",
+            "Des référent·es internes peuvent être formé·es pour animer le jeu toute l'année"
+          ],
+          "pillar": "Ce jeu prépare le <b>pilier 3 du label WEL : prévention du sexisme et du harcèlement</b>.",
+          "publics": "Tous les salariés",
+          "brief": [
+            {
+              "b": "Durée :",
+              "d": "30 min (20 min de jeu, 10 min de débriefing)"
+            },
+            {
+              "b": "Groupe :",
+              "d": "tables de six, sessions enchaînées"
+            },
+            {
+              "b": "Lieu :",
+              "d": "sur place"
+            }
+          ],
+          "note": "Offert dès 3 interventions pendant la semaine du 8 mars : vos équipes gardent le jeu.",
+          "questionH2": "Une question sur ce jeu ?",
+          "relatedTags": {
+            "sexisme-ordinaire": "Formation · Managers"
+          }
         }
       }
     }
