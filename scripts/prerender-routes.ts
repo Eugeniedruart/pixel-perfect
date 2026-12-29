@@ -18,6 +18,15 @@ export interface RouteDefinition {
   meta: Record<Language, RouteMeta>;
 }
 
+/** Pages not translated yet: every language falls back to the French meta. */
+const frOnly = (path: string, title: string, description: string): RouteDefinition => ({
+  path,
+  meta: Object.fromEntries(LANGUAGES.map((lang) => [lang, { title, description }])) as Record<
+    Language,
+    RouteMeta
+  >,
+});
+
 export const routeDefinitions: RouteDefinition[] = [
   {
     path: "/",
@@ -289,6 +298,16 @@ export const routeDefinitions: RouteDefinition[] = [
       },
     },
   },
+  frOnly(
+    "/benchmark",
+    "Benchmark égalité femmes-hommes : se situer | WEL",
+    "Situez votre entreprise face à son secteur ou mesurez les pratiques de votre réseau : un benchmark égalité femmes-hommes pour cibler vos actions."
+  ),
+  frOnly(
+    "/conseil",
+    "Conseil en égalité professionnelle femmes-hommes | WEL",
+    "Accord égalité, transparence salariale, mixité des postes de direction, prévention du sexisme : des missions de conseil ciblées sur vos enjeux."
+  ),
 ];
 
 export interface PrerenderRoute {

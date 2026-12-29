@@ -9,6 +9,8 @@ import EntreprisesLabellisees from "./pages/EntreprisesLabellisees.tsx";
 import MentionsLegales from "./pages/MentionsLegales.tsx";
 import PolitiqueConfidentialite from "./pages/PolitiqueConfidentialite.tsx";
 import GestionCookies from "./pages/GestionCookies.tsx";
+import Benchmark from "./pages/Benchmark.tsx";
+import Conseil from "./pages/Conseil.tsx";
 
 const AppRoutes = () => (
   <Routes>
@@ -21,6 +23,8 @@ const AppRoutes = () => (
     <Route path="/mentions-legales" element={<MentionsLegales />} />
     <Route path="/politique-confidentialite" element={<PolitiqueConfidentialite />} />
     <Route path="/gestion-cookies" element={<GestionCookies />} />
+    <Route path="/benchmark" element={<Benchmark />} />
+    <Route path="/conseil" element={<Conseil />} />
     {/* Redirects for old URLs still indexed by search engines.
         Inside the language-prefixed basename, so they work as /en/labellisation, etc. */}
     <Route path="/labellisation" element={<Navigate to="/methodologie" replace />} />

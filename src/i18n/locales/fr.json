@@ -938,6 +938,401 @@
         "btn1": "Tester mon éligibilité",
         "btn2": "Réserver 30 min d'échange"
       }
+    },
+    "benchmark": {
+      "st": "Benchmark égalité",
+      "h1": "Savoir où vous en êtes, <span class='it v'>pour mieux agir</span>",
+      "lead": "Deux benchmarks pour piloter votre politique d'égalité professionnelle : situer votre entreprise au sein de son secteur, ou mesurer les pratiques de l'ensemble de votre réseau. Avec, à la clé, des actions ciblées.",
+      "cards": [
+        {
+          "tag": "Votre entreprise",
+          "title": "Benchmark sectoriel",
+          "quote": "« Où nous situons-nous face à notre secteur ? »",
+          "items": [
+            "Vos indicateurs comparés à ceux de votre secteur et de vos concurrents",
+            "Des données sourcées et datées",
+            "Un socle pour définir vos objectifs"
+          ],
+          "cta": "Voir le benchmark sectoriel ↓"
+        },
+        {
+          "tag": "Votre réseau",
+          "title": "Benchmark réseau",
+          "quote": "« Où en sont nos distributeurs, filiales, franchisés ? »",
+          "items": [
+            "Vue du siège : l'ensemble du réseau dans un tableau de bord",
+            "Vue des entités : un score, un badge et un plan d'action pour chacune",
+            "Les entités les plus avancées, prêtes pour le label",
+            "Une édition annuelle pour mesurer les progrès"
+          ],
+          "cta": "Voir le benchmark réseau ↓"
+        }
+      ],
+      "sect": {
+        "kicker": "Benchmark sectoriel · votre entreprise",
+        "h2": "Votre position face à <span class='it v'>votre secteur</span>",
+        "p": "Une plateforme pour situer précisément votre entreprise face à son secteur et à ses concurrents, avant d'engager la suite. Des données sourcées, datées et anonymisées.",
+        "videoAria": "Film : le benchmark sectoriel en 21 secondes",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Votre position",
+            "d": "Vos indicateurs comparés à la médiane et aux meilleures pratiques de votre secteur."
+          },
+          {
+            "n": "02",
+            "t": "Vos écarts",
+            "d": "Votre classement, vos points forts et vos axes de progrès prioritaires."
+          },
+          {
+            "n": "03",
+            "t": "Vos pistes d'action",
+            "d": "Des pistes d'actions concrètes, inspirées des pratiques qui ont fait leurs preuves dans votre secteur."
+          }
+        ]
+      },
+      "net": {
+        "kicker": "Benchmark réseau · votre réseau",
+        "h2": "Une plateforme pour faire progresser <span class='it lv'>l'ensemble de votre réseau</span>",
+        "p": "Deux vues sur une même plateforme : le siège pilote l'ensemble de son réseau, chaque entité consulte ses propres résultats. Une édition annuelle permet de mesurer les progrès.",
+        "canInclude": "Votre réseau peut réunir :",
+        "chips": [
+          "Distributeurs",
+          "Filiales",
+          "Franchisés",
+          "Fournisseurs",
+          "Agences et points de vente"
+        ],
+        "imgAlt": "Tableau de bord du benchmark réseau WEL",
+        "caption": "Exemple illustratif, données fictives.",
+        "cols": [
+          {
+            "t": "Vue du siège",
+            "items": [
+              "La participation de l'ensemble du réseau, par région et par taille",
+              "Le score moyen du réseau et sa répartition par niveau de maturité",
+              "Les entités prêtes à candidater au label WEL",
+              "Les forces et les priorités du réseau sur les 4 piliers",
+              "L'évolution d'une édition à l'autre, et un rapport annuel"
+            ]
+          },
+          {
+            "t": "Vue des entités",
+            "items": [
+              "Son score sur 100 et son niveau : Fondations, Progression ou Excellence",
+              "Son positionnement anonyme parmi les entités comparables",
+              "Ses résultats sur chacun des 4 piliers",
+              "Ses prochaines étapes : un plan d'action, puis la candidature au label WEL"
+            ]
+          },
+          {
+            "t": "Confidentialité",
+            "items": [
+              "WEL conduit le benchmark en qualité de tiers indépendant",
+              "Le siège n'accède qu'à des données consolidées ; chaque entité choisit ce qu'elle partage",
+              "Les comparaisons ne s'affichent que pour des groupes suffisamment représentatifs"
+            ]
+          }
+        ],
+        "videoAria": "Film : le benchmark réseau en 23 secondes"
+      },
+      "table": {
+        "st": "En résumé",
+        "h2": "Sectoriel ou réseau : <span class='it v'>les différences</span>",
+        "colA": "Benchmark sectoriel",
+        "colB": "Benchmark réseau",
+        "rows": [
+          {
+            "h": "La question",
+            "a": "Où se situe mon entreprise face à son secteur et à ses concurrents ?",
+            "b": "Où en est mon réseau, entité par entité ?"
+          },
+          {
+            "h": "Pour qui",
+            "a": "Une entreprise, une filiale, un site",
+            "b": "Une tête de réseau : distributeurs, filiales, franchisés, fournisseurs"
+          },
+          {
+            "h": "Données",
+            "a": "Données de votre secteur et de vos concurrents, sourcées et anonymisées",
+            "b": "Questionnaire en ligne rempli par chaque entité"
+          },
+          {
+            "h": "Livrable",
+            "a": "Votre position chiffrée face au secteur",
+            "b": "Tableau de bord pour le siège ; score, badge et plan d'action pour chaque entité"
+          },
+          {
+            "h": "Rythme",
+            "a": "Une édition par an pour mesurer les progrès",
+            "b": "Une édition par an pour mesurer les progrès"
+          }
+        ]
+      },
+      "pillars": {
+        "st": "Le cadre commun",
+        "h2": "Les 4 piliers <span class='it v'>du label WEL</span>",
+        "p": "Les deux benchmarks reposent sur le référentiel du label WEL : leurs résultats s'inscrivent pleinement dans la démarche de labellisation.",
+        "word": "PILIER",
+        "names": [
+          "Gouvernance",
+          "Égalité salariale",
+          "Prévention du sexisme et du harcèlement",
+          "Équilibre des temps de vie"
+        ]
+      },
+      "practical": {
+        "title": "En pratique",
+        "rows": [
+          "<b>Démo :</b> 45 min, sur rendez-vous",
+          "<b>Données :</b> sourcées, datées, anonymisées",
+          "<b>Tarif :</b> sur devis, selon le périmètre"
+        ],
+        "cta": "Demander une démo"
+      },
+      "cta": {
+        "h2": "Le benchmark, <span class='it'>première étape</span> vers le label",
+        "p": "Le benchmark établit où vous en êtes sur les 4 piliers. Les entreprises et les entités les plus avancées peuvent ensuite candidater directement au label WEL.",
+        "btn1": "Réserver 30 min d'échange",
+        "btn2": "Découvrir le label"
+      }
+    },
+    "conseil": {
+      "st": "Mission de conseil",
+      "h1": "Des missions ciblées <span class='it v'>sur vos enjeux</span>",
+      "lead": "Transparence salariale, accès des femmes aux postes de direction, prévention du sexisme… Nous intervenons sur un enjeu précis, ou en appui continu de votre démarche d'égalité professionnelle.",
+      "btn1": "Réserver 30 min d'échange",
+      "btn2": "Découvrir le label",
+      "situations": {
+        "st": "Quand faire appel à nous",
+        "h2": "Vous êtes dans l'une de <span class='it v'>ces situations ?</span>",
+        "items": [
+          "Votre accord ou votre plan d'action égalité arrive à échéance",
+          "Votre Index de l'égalité professionnelle recule ou plafonne",
+          "La directive européenne sur la transparence salariale approche",
+          "Votre CODIR et vos postes de management restent peu féminisés",
+          "Certains métiers peinent à attirer et à fidéliser des femmes",
+          "Un signalement de sexisme ou de harcèlement vous a alerté",
+          "Vos référent·es harcèlement doivent être formé·es et outillé·es",
+          "Vous souhaitez préparer une labellisation"
+        ],
+        "note": "Chacune appelle une réponse différente : nous construisons la mission à partir de votre situation, et non d'une offre standard."
+      },
+      "missions": {
+        "imgAlt": "Deux collègues relisent un document ensemble",
+        "starsAria": "5 étoiles sur 5",
+        "quote": "« WEL allie expertise, pédagogie et écoute pour faire avancer efficacement notre projet. Une collaboration de grande qualité que nous recommandons. »",
+        "author": "<b>Jean-Marc Aubineau</b>, dirigeant fondateur, Prolaser",
+        "st": "Missions ciblées",
+        "h2": "Une mission, <span class='it v'>votre enjeu</span>",
+        "p": "Chaque mission répond à une problématique précise. Quelques exemples des enjeux sur lesquels nous intervenons :",
+        "eg": "Par exemple",
+        "items": [
+          "Transparence salariale",
+          "Accès des femmes aux postes de direction",
+          "Prévention du sexisme et du harcèlement",
+          "Mixité des métiers",
+          "Accord égalité et conformité"
+        ],
+        "more": "… et tout autre enjeu d'égalité professionnelle propre à votre organisation."
+      },
+      "method": {
+        "st": "Notre méthode",
+        "h2": "Quatre étapes, <span class='it dv'>un seul interlocuteur</span>",
+        "p": "Du premier échange au suivi des résultats, un même interlocuteur vous accompagne à chaque étape.",
+        "steps": [
+          {
+            "t": "Définir le périmètre",
+            "d": "Nous définissons ensemble le périmètre de la mission. Pour les grandes structures, nous commençons par un premier périmètre test."
+          },
+          {
+            "t": "Analyser",
+            "d": "Un état des lieux ciblé sur votre problématique : vos données, vos pratiques, vos process."
+          },
+          {
+            "t": "Prioriser",
+            "d": "Un plan d'actions concret, priorisé et adapté à votre secteur."
+          },
+          {
+            "t": "Accompagner dans la durée",
+            "d": "Mise en œuvre, formation des équipes et suivi des progrès, au-delà de la mission."
+          }
+        ]
+      },
+      "deliver": {
+        "st": "Ce que vous obtenez",
+        "h2": "Des livrables <span class='it v'>concrets et utilisables</span>",
+        "items": [
+          {
+            "t": "Un état des lieux ciblé",
+            "d": "Vos forces, vos écarts et vos risques sur l'enjeu traité, appuyés sur vos données."
+          },
+          {
+            "t": "Des recommandations concrètes",
+            "d": "Des actions ciblées sur l'enjeu de la mission, priorisées, avec un pilote et un calendrier pour chacune."
+          },
+          {
+            "badge": "RH · CSRD",
+            "t": "Des indicateurs prêts pour votre reporting RH et CSRD",
+            "d": "Un tableau de bord directement exploitable dans votre bilan social, votre rapport de durabilité et vos échanges avec les investisseurs."
+          },
+          {
+            "t": "Des supports de restitution",
+            "d": "Des présentations adaptées à votre direction, à votre CODIR et à votre CSE."
+          },
+          {
+            "t": "Des outils prêts à l'emploi",
+            "d": "Trames, procédure de signalement, guides pratiques pour les managers : de quoi passer à l'action sans attendre."
+          },
+          {
+            "t": "Un suivi dans la durée",
+            "d": "Des points réguliers pour mesurer les progrès, ajuster le plan et préparer vos prochaines échéances."
+          }
+        ],
+        "deco": {
+          "c1": {
+            "k": "État des lieux",
+            "title": "Transparence salariale : vos écarts par catégorie",
+            "rows": [
+              "Cadres",
+              "Agents de maîtrise",
+              "Employé·es",
+              "Ouvrier·es"
+            ]
+          },
+          "c2": {
+            "title": "Plan d'actions 2027",
+            "count": "12 actions",
+            "head": [
+              "Action",
+              "Pilote",
+              "Niveau"
+            ],
+            "rows": [
+              [
+                "Grille de rémunération",
+                "DRH · T1",
+                "Priorité 1"
+              ],
+              [
+                "Vivier de talents pour le CODIR",
+                "DG · T2",
+                "Priorité 1"
+              ],
+              [
+                "Formation des managers",
+                "RH · T2",
+                "Priorité 2"
+              ],
+              [
+                "Charte temps de vie",
+                "CSE · T3",
+                "Priorité 2"
+              ]
+            ]
+          },
+          "c3": {
+            "title": "Tableau de bord de suivi",
+            "badge": "Export CSRD",
+            "kpis": [
+              {
+                "v": "38 %",
+                "l": "femmes au CODIR"
+              },
+              {
+                "v": "-4 pts",
+                "l": "écart salarial"
+              },
+              {
+                "v": "9/12",
+                "l": "actions lancées"
+              }
+            ],
+            "note": "Données illustratives"
+          }
+        }
+      },
+      "done": {
+        "st": "Ils nous ont fait confiance",
+        "h2": "Exemples de <span class='it v'>missions réalisées</span>",
+        "items": [
+          {
+            "tag": "Gouvernance",
+            "t": "Accès des femmes aux postes de direction",
+            "d": "Identifier les freins dans les parcours et renforcer la présence des femmes au CODIR et au COMEX."
+          },
+          {
+            "tag": "Finance",
+            "t": "Fonds d'investissement et égalité",
+            "d": "Intégrer l'égalité dans les pratiques d'investissement et le suivi du portefeuille."
+          },
+          {
+            "tag": "Agroalimentaire · Transports",
+            "t": "Mixité des métiers",
+            "d": "Lever les freins à l'attractivité et au recrutement des femmes là où elles sont sous-représentées."
+          },
+          {
+            "tag": "Conformité",
+            "t": "Accompagnement réglementaire",
+            "d": "Rédaction et mise en œuvre de l'accord égalité, mise en conformité, formation des référent·es harcèlement."
+          }
+        ]
+      },
+      "ext": {
+        "kicker": "Une autre formule · Responsable égalité externalisé·e",
+        "h2": "Une expertise égalité <span class='it lv'>à vos côtés</span>, sans recrutement",
+        "p": "Un·e expert·e WEL devient votre référent·e égalité professionnelle : il ou elle pilote la démarche dans la durée, en lien avec votre DRH, votre direction et votre CSE.",
+        "forWho": "<b>Pour qui :</b> les PME et ETI qui ne disposent pas de fonction dédiée, et les grands groupes qui ont besoin d'un renfort ponctuel.",
+        "missionsTitle": "Ses missions",
+        "missions": [
+          "Pilotage et suivi du plan d'actions égalité",
+          "Préparation de l'Index et de l'accord égalité",
+          "Veille réglementaire, dont la transparence salariale",
+          "Animation des référent·es harcèlement et lien avec le CSE",
+          "Appui à la direction en cas de signalement",
+          "Actions de sensibilisation et communication interne"
+        ],
+        "formats": [
+          {
+            "tag": "Essentiel",
+            "t": "1 jour par mois",
+            "d": "Suivi du plan d'actions, veille réglementaire et point mensuel avec la DRH."
+          },
+          {
+            "tag": "Pilotage",
+            "t": "2 à 3 jours par mois",
+            "d": "Pilotage complet de la démarche, animation des instances et communication interne."
+          },
+          {
+            "tag": "Renfort",
+            "t": "Sur une période définie",
+            "d": "Un accord à négocier, la transparence salariale à préparer, une réorganisation à accompagner."
+          }
+        ],
+        "note": "Formats indicatifs, ajustés à votre organisation.",
+        "cta": "Échanger sur vos besoins"
+      },
+      "quote": {
+        "starsAria": "5 étoiles sur 5",
+        "q": "« WEL nous a permis, en un temps record, d'obtenir un diagnostic et un plan d'actions parfaitement ciblés à notre organisation. »",
+        "author": "<b>Arnaud Guibret</b>, responsable des ressources humaines, La Cité des Congrès de Nantes"
+      },
+      "practical": {
+        "title": "En pratique",
+        "rows": [
+          "<b>Durée :</b> selon le périmètre défini ensemble",
+          "<b>Lieu :</b> sur place ou à distance",
+          "<b>Interlocuteurs :</b> RH, RSE, direction générale, CSE",
+          "<b>Tarif :</b> sur devis"
+        ],
+        "cta": "Réserver 30 min d'échange"
+      },
+      "cta": {
+        "h2": "Le conseil, <span class='it'>un tremplin</span> vers le label",
+        "p": "Chaque mission peut être menée indépendamment. Si vous souhaitez ensuite faire reconnaître votre démarche, le travail réalisé est pleinement valorisé dans la labellisation WEL.",
+        "btn1": "Réserver 30 min d'échange",
+        "btn2": "Découvrir le label"
+      }
     }
   }
 }

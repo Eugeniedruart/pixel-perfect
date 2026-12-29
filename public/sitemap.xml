@@ -111,6 +111,116 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.womenequitylabel.fr/benchmark</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/benchmark" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/benchmark" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/benchmark" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/benchmark" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/benchmark" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/benchmark" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/en/benchmark</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/benchmark" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/benchmark" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/benchmark" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/benchmark" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/benchmark" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/benchmark" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/es/benchmark</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/benchmark" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/benchmark" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/benchmark" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/benchmark" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/benchmark" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/benchmark" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/de/benchmark</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/benchmark" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/benchmark" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/benchmark" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/benchmark" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/benchmark" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/benchmark" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/sv/benchmark</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/benchmark" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/benchmark" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/benchmark" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/benchmark" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/benchmark" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/benchmark" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/conseil</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/conseil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/conseil" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/conseil" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/conseil" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/conseil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/conseil" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/en/conseil</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/conseil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/conseil" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/conseil" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/conseil" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/conseil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/conseil" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/es/conseil</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/conseil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/conseil" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/conseil" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/conseil" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/conseil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/conseil" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/de/conseil</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/conseil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/conseil" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/conseil" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/conseil" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/conseil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/conseil" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/sv/conseil</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/conseil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/conseil" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/conseil" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/conseil" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/conseil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/conseil" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.womenequitylabel.fr/methodologie</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/methodologie" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/methodologie" />
