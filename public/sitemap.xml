@@ -331,6 +331,116 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.womenequitylabel.fr/ressources</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/ressources" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/ressources" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/ressources" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/ressources" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/ressources" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/ressources" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/en/ressources</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/ressources" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/ressources" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/ressources" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/ressources" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/ressources" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/ressources" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/es/ressources</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/ressources" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/ressources" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/ressources" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/ressources" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/ressources" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/ressources" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/de/ressources</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/ressources" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/ressources" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/ressources" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/ressources" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/ressources" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/ressources" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/sv/ressources</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/ressources" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/ressources" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/ressources" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/ressources" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/ressources" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/ressources" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/ressources/diagnostic-tardif-femmes-travail</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/ressources/diagnostic-tardif-femmes-travail" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/en/ressources/diagnostic-tardif-femmes-travail</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/ressources/diagnostic-tardif-femmes-travail" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/es/ressources/diagnostic-tardif-femmes-travail</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/ressources/diagnostic-tardif-femmes-travail" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/de/ressources/diagnostic-tardif-femmes-travail</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/ressources/diagnostic-tardif-femmes-travail" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/sv/ressources/diagnostic-tardif-femmes-travail</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/ressources/diagnostic-tardif-femmes-travail" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/ressources/diagnostic-tardif-femmes-travail" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.womenequitylabel.fr/methodologie</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/methodologie" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/methodologie" />

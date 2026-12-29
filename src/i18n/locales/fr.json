@@ -1737,6 +1737,178 @@
         "btn1": "Réserver 30 min d'échange",
         "btn2": "Voir les formations"
       }
+    },
+    "ressources": {
+      "st": "Ressources",
+      "h1": "Comprendre, mesurer, <span class='it v'>agir</span>",
+      "lead": "Décryptages, méthodes et outils pour faire progresser l'égalité professionnelle femmes-hommes dans votre organisation.",
+      "navAria": "Sections de la page",
+      "chips": [
+        "Presse",
+        "Articles",
+        "Guide parentalité",
+        "IPEP®"
+      ],
+      "press": {
+        "st": "Presse et podcasts",
+        "h2": "Ils parlent <span class='it v'>de WEL</span>",
+        "items": [
+          {
+            "alt": "Ouest-France",
+            "tag": "Article",
+            "title": "« À partir de ce jeudi, les Françaises cessent d'être payées » : un label nantais pour l'égalité salariale en entreprise",
+            "src": "Ouest-France · 19 novembre 2026",
+            "more": "Lire l'article ↗"
+          },
+          {
+            "alt": "Le Parisien Étudiant",
+            "tag": "Conférence",
+            "title": "Conférence d'Eugénie Druart : l'égalité de genre en entreprise et le Women Equity Label",
+            "src": "Le Parisien Étudiant · Audencia, Nantes",
+            "more": "Voir l'annonce ↗"
+          },
+          {
+            "alt": "Spotify",
+            "brand": "HeForShe Audencia",
+            "tag": "Podcast",
+            "title": "Égalité des genres au travail : rendez-vous en 2167 avec Eugénie Druart",
+            "src": "Podcast HeForShe Audencia",
+            "more": "Écouter sur Spotify ↗",
+            "more2": "Autres plateformes ↗"
+          }
+        ]
+      },
+      "articles": {
+        "st": "Nos articles",
+        "h2": "Décryptages et <span class='it v'>méthodes</span>",
+        "featTag": "À la une · Réglementation",
+        "banner": "Vous accompagnez des futurs ou jeunes parents ? Découvrez notre <span class='it'>Guide de la parentalité</span> en entreprise.",
+        "bannerBtn": "Découvrir le guide"
+      },
+      "tools": {
+        "st": "Nos outils",
+        "h2": "Des outils pour <span class='it v'>passer à l'action</span>",
+        "items": [
+          {
+            "tag": "Guide WEL",
+            "title": "Guide de la parentalité en entreprise",
+            "p": "Droits, démarches et bonnes pratiques pour accompagner chaque étape de la parentalité.",
+            "btn": "Découvrir le guide"
+          },
+          {
+            "tag": "Outil WEL",
+            "title": "IPEP® – Mesurer la perception de l'égalité",
+            "p": "Découvrez comment vos équipes vivent l'égalité professionnelle au quotidien.",
+            "btn": "Découvrir l'IPEP®"
+          }
+        ]
+      },
+      "guide": {
+        "tag": "Guide WEL",
+        "h2": "Guide de la parentalité en entreprise",
+        "p": "PMA, grossesse, congés, retour au travail, second parent : les droits, les démarches et les bonnes pratiques réunis dans un guide clair, pour les salarié·es, les managers et les RH.",
+        "pts": [
+          "Les droits et démarches, étape par étape",
+          "Les bons réflexes pour les managers",
+          "Les pratiques des entreprises engagées"
+        ],
+        "formTitle": "Demander le guide",
+        "submit": "Demander le guide"
+      },
+      "ipep": {
+        "tag": "Outil WEL",
+        "h2": "IPEP® – Indice de Perception de l'Égalité Professionnelle",
+        "p": "Les indicateurs RH ne disent pas tout : grâce à un questionnaire court et anonyme, l'IPEP® mesure la manière dont vos équipes vivent l'égalité au quotidien.",
+        "pts": [
+          "Questionnaire court et anonyme",
+          "Résultats restitués par dimension",
+          "Suivi d'une année sur l'autre"
+        ],
+        "formTitle": "Déployer l'IPEP® dans mon organisation",
+        "submit": "Demander une présentation"
+      },
+      "form": {
+        "firstName": "Prénom",
+        "lastName": "Nom",
+        "company": "Entreprise",
+        "role": "Fonction",
+        "email": "E-mail professionnel",
+        "headcount": "Effectif",
+        "optional": "(facultatif)",
+        "select": "Sélectionner",
+        "headcounts": [
+          "Moins de 50",
+          "50 à 249",
+          "250 à 999",
+          "1 000 et plus"
+        ],
+        "consentPre": "J'accepte que WEL utilise mes coordonnées pour répondre à ma demande, conformément à la ",
+        "consentLink": "politique de confidentialité",
+        "consentPost": "."
+      },
+      "cta": {
+        "h2": "Votre organisation est-elle prête pour <span class='it'>le label WEL</span> ?",
+        "p": "Quelques questions suffisent pour savoir où vous en êtes sur les 4 piliers du label.",
+        "btn1": "Tester mon éligibilité",
+        "btn2": "Nous contacter"
+      }
+    },
+    "articles": {
+      "crumb1": "Ressources",
+      "crumb2": "Articles",
+      "readMore": "Lire l'article →",
+      "also": "À lire aussi",
+      "aside": {
+        "tag": "Outil WEL",
+        "title": "IPEP® – Mesurer la perception de l'égalité",
+        "p": "Découvrez comment vos équipes vivent l'égalité professionnelle au quotidien.",
+        "btn": "Découvrir l'IPEP®",
+        "qTitle": "Une question sur ce sujet ?",
+        "qP": "Échangeons 30 minutes sur votre situation.",
+        "qBtn": "Réserver 30 min d'échange"
+      },
+      "items": {
+        "directive-transparence-salariale": {
+          "tag": "Réglementation",
+          "title": "Transparence salariale : ce que la directive européenne va changer pour votre entreprise",
+          "desc": "Projet de loi n° 944, fin de l'Index égalité, sept indicateurs, droit à l'information : le point sur la transparence salariale et les chantiers à lancer.",
+          "alt": "Responsable RH analysant un tableau de rémunérations",
+          "read": "6 min · 16 novembre 2026"
+        },
+        "accord-egalite-professionnelle": {
+          "tag": "Méthode",
+          "title": "Accord égalité professionnelle : comment le négocier, le renouveler et le faire vivre",
+          "desc": "Obligations, domaines d'action, durée, plan d'action, pénalité de 1 % : la méthode pour négocier un premier accord égalité ou réussir son renouvellement.",
+          "alt": "Réunion d'équipe autour d'une table",
+          "read": "6 min · 16 novembre 2026"
+        },
+        "label-egalite-femmes-hommes": {
+          "tag": "Labels & certifications",
+          "title": "Label égalité femmes-hommes : bien choisir le référentiel adapté à votre organisation",
+          "desc": "WEL, label Égalité AFNOR, GEEIS, EDGE : périmètre, exigences, durée, livrables. Les critères pour choisir le label égalité femmes-hommes adapté.",
+          "alt": "Deux collègues dans un open space lumineux",
+          "read": "6 min · 16 novembre 2026"
+        },
+        "sante-mentale-femmes-travail": {
+          "tag": "Santé & QVCT",
+          "title": "Santé mentale des femmes au travail : les enseignements de notre webinar",
+          "desc": "73 % des femmes ont connu un trouble de santé mentale lié au travail. Causes, coûts et six leviers d'action : les enseignements du webinar WEL x Ça fait sens.",
+          "alt": "Femme souriante échangeant avec un collègue lors d'une pause café",
+          "read": "9 min · 16 novembre 2026"
+        },
+        "diagnostic-tardif-femmes-travail": {
+          "tag": "Santé & QVCT",
+          "title": "Autisme, TDAH, endométriose : le diagnostic tardif des femmes, un angle mort du monde du travail",
+          "desc": "Les femmes sont diagnostiquées des années plus tard pour le TDAH, l'autisme ou l'endométriose. Conséquences au travail et actions concrètes pour l'employeur.",
+          "alt": "Femme concentrée à son poste avec un casque anti-bruit",
+          "read": "5 min · 6 juillet 2026",
+          "page": {
+            "lead": "Les femmes sont diagnostiquées des années plus tard pour le TDAH, l'autisme ou l'endométriose. Conséquences au travail et actions concrètes pour l'employeur.",
+            "meta": "5 min de lecture · 6 juillet 2026 · mis à jour le 16 novembre 2026",
+            "body": "<blockquote>\n<p>Version enrichie d'un article publié le 6 juillet 2026 sur le site du <a href=\"https://www.manifesteinclusion.org\" target=\"_blank\" rel=\"noopener\">#ManifesteInclusion</a>, avec la participation d'Eugénie Druart, dirigeante de WEL – Women Equity Label.</p>\n</blockquote>\n<p>Les politiques relatives au handicap et à l'égalité professionnelle sont encore souvent abordées séparément. Pourtant, certaines femmes se trouvent précisément à la croisée de ces deux enjeux.</p>\n<p>Autisme, TDAH, endométriose, maladies auto-immunes… De nombreuses études montrent que les femmes sont diagnostiquées plus tardivement que les hommes, avec des conséquences directes sur leur santé, leur parcours professionnel et leur accès aux aménagements.</p>\n<h2>Des années de retard, à symptômes égaux</h2>\n<p>Dans le cas du TDAH, une étude publiée en 2025 dans <em>European Psychiatry</em> et présentée en octobre 2025 au congrès de l'European College of Neuropsychopharmacology (ECNP) l'a mesuré sur 900 adultes : les femmes avaient été diagnostiquées à 29 ans en moyenne, contre 24 ans pour les hommes, alors même que leurs symptômes étaient apparus au même âge. Au moment du diagnostic, elles présentaient des symptômes plus sévères et davantage de dépression et d'anxiété.</p>\n<p>Au-delà des différences de symptômes, plusieurs chercheurs soulignent le rôle des biais de genre dans le repérage et le diagnostic. Certains signes d'alerte sont plus facilement identifiés chez les garçons que chez les filles. Des difficultés d'attention ou d'organisation peuvent ainsi être attribuées à un manque de rigueur ou de confiance en soi plutôt qu'à un trouble nécessitant un accompagnement.</p>\n<p>Le phénomène est également observé dans l'autisme. Les femmes autistes développent fréquemment des stratégies de compensation qui masquent leurs difficultés.</p>\n<blockquote>\n<p>« On m'a souvent dit : \"On ne peut pas aménager ton poste parce que tes collègues vont être jaloux de toi\". » témoigne Justine Langlois, autrice de <em>Jungle : Une traversée de l'autisme au féminin</em>, diagnostiquée à 23 ans.</p>\n</blockquote>\n<p>Les maladies chroniques touchant majoritairement les femmes connaissent elles aussi des retards de diagnostic importants. C'est notamment le cas de l'endométriose, qui touche environ une femme sur dix : en France, le délai moyen de diagnostic est estimé à sept ans. Pendant cette période, de nombreuses femmes poursuivent leur activité professionnelle tout en faisant face à des douleurs chroniques et à une fatigue importante dont l'origine reste souvent incomprise.</p>\n<h2>Ce que cela change au travail</h2>\n<p>Un diagnostic tardif, c'est d'abord un accès tardif aux droits et aux aménagements. Sans diagnostic, pas de reconnaissance de la qualité de travailleur handicapé (RQTH) et souvent pas de demande d'aménagement. Les difficultés sont alors lues comme un manque d'organisation, d'engagement ou de résistance, avec des effets bien réels sur les évaluations, les promotions et parfois le maintien dans l'emploi.</p>\n<blockquote>\n<p>« Pour les entreprises, l'enjeu n'est pas de poser des diagnostics mais de créer un environnement dans lequel chacun peut exprimer ses besoins sans crainte de jugement. » souligne Eugénie Druart, fondatrice de Women Equity Label (WEL).</p>\n</blockquote>\n<p>Trois repères pour l'employeur :</p>\n<ul>\n<li><strong>Le diagnostic relève du secret médical.</strong> L'employeur n'a pas à le connaître ; son rôle est de rendre possible la demande d'aménagement.</li>\n<li><strong>Un aménagement ne suppose pas forcément de RQTH.</strong> Le médecin du travail peut proposer des aménagements du poste ou du temps de travail justifiés par l'état de santé physique ou mental du salarié (article L4624-3 du Code du travail).</li>\n<li><strong>Des financements existent.</strong> Certaines dépenses engagées en faveur de l'emploi et du maintien dans l'emploi des personnes handicapées peuvent être déduites de la contribution due au titre de l'obligation d'emploi (OETH), dans les conditions prévues par le Code du travail.</li>\n</ul>\n<h2>Quelques actions qui peuvent faire la différence</h2>\n<ul>\n<li><strong>Intégrer une analyse différenciée femmes-hommes</strong> dans le DUERP et l'évaluation des risques psychosociaux, comme le prévoit l'article L4121-3 du Code du travail ;</li>\n<li><strong>analyser les indicateurs handicap par sexe</strong> : RQTH, absentéisme, turnover, promotions ;</li>\n<li><strong>sensibiliser les managers</strong> aux manifestations des handicaps et maladies chroniques touchant les femmes, souvent invisibles ;</li>\n<li><strong>faciliter les aménagements</strong> lorsque cela est nécessaire : horaires, télétravail, environnement de travail plus calme, pauses ;</li>\n<li><strong>mesurer le ressenti des équipes</strong>, par exemple avec l'<a href=\"/ressources#ipep\">IPEP® WEL</a>, pour repérer ce que les indicateurs ne montrent pas.</li>\n</ul>\n<blockquote>\n<p>« Mieux comprendre les réalités vécues par les femmes concernées par le handicap constitue aujourd'hui un levier concret pour renforcer l'inclusion et la santé au travail. » complète Eugénie Druart.</p>\n</blockquote>\n<p><strong>Pour aller plus loin :</strong> retrouvez notre <a href=\"/ressources/sante-mentale-femmes-travail\">retour sur le webinar « Santé mentale des femmes au travail »</a>, co-animé avec l'agence Ça fait sens, et notre méthode pour inscrire ces sujets dans votre <a href=\"/ressources/accord-egalite-professionnelle\">accord égalité professionnelle</a>.</p>\n<p><strong>Sensibiliser vos équipes ?</strong> WEL anime la conférence « Handicaps invisibles &amp; santé mentale : les femmes sous les radars », un format interactif qui trouve naturellement sa place pendant la SEEPH ou autour du 8 mars.</p>\n<p><strong><a href=\"/formations\">Découvrir nos formations et conférences →</a></strong> · <strong><a href=\"/contact\">Nous contacter →</a></strong></p>\n<h2>Questions fréquentes</h2>\n<p><strong>Pourquoi les femmes sont-elles diagnostiquées plus tard ?</strong><br />\nLes symptômes se manifestent souvent différemment chez les femmes (inattention plutôt qu'agitation, par exemple), la recherche s'est longtemps appuyée sur des sujets masculins, et beaucoup de femmes développent des stratégies de compensation qui masquent leurs difficultés.</p>\n<p><strong>Un employeur peut-il demander un diagnostic à un·e salarié·e ?</strong><br />\nNon. Les informations médicales relèvent du secret médical. C'est le médecin du travail qui apprécie la situation et peut préconiser des aménagements.</p>\n<p><strong>La RQTH est-elle nécessaire pour obtenir un aménagement de poste ?</strong><br />\nNon. Le médecin du travail peut proposer des aménagements justifiés par l'état de santé du salarié. La RQTH ouvre en revanche des droits et des aides supplémentaires.</p>\n<p><em>Article mis à jour le 16 novembre 2026. Sources : Mestres et al., European Psychiatry, 2025 ; Inserm ; Code du travail (articles L4121-3 et L4624-3).</em></p>"
+          }
+        }
+      }
     }
   }
 }

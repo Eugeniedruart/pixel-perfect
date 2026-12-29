@@ -318,6 +318,16 @@ export const routeDefinitions: RouteDefinition[] = [
     "Conférences égalité professionnelle en entreprise | WEL",
     "Des conférences interactives sur mesure, de 1 h à 1 h 30, animées par Eugénie Druart et des expert·es de l'égalité femmes-hommes."
   ),
+  frOnly(
+    "/ressources",
+    "Ressources égalité professionnelle femmes-hommes | WEL",
+    "Articles, décryptages, Guide de la parentalité et IPEP® : des ressources pour faire progresser l'égalité femmes-hommes dans votre organisation."
+  ),
+  frOnly(
+    "/ressources/diagnostic-tardif-femmes-travail",
+    "TDAH, autisme, endométriose : le diagnostic tardif | WEL",
+    "Les femmes sont diagnostiquées des années plus tard pour le TDAH, l'autisme ou l'endométriose. Conséquences au travail et actions concrètes pour l'employeur."
+  ),
 ];
 
 export interface PrerenderRoute {

@@ -27,7 +27,18 @@ const EligibiliteSchema = z.object({
   answers: z.record(str(1000)).optional().default({}),
 })
 
-const BodySchema = z.discriminatedUnion('type', [ContactSchema, EligibiliteSchema])
+const ResourceSchema = z.object({
+  type: z.enum(['guide-parentalite', 'ipep']),
+  firstName: str(200).min(1),
+  lastName: str(200).min(1),
+  email: z.string().trim().email().max(320),
+  company: str(300).min(1),
+  fonction: str(200).min(1),
+  headcount: str(50).optional().default(''),
+})
+const RESOURCE_LABEL = { 'guide-parentalite': 'Guide de la parentalité', ipep: 'IPEP®' } as const
+
+const BodySchema = z.discriminatedUnion('type', [ContactSchema, EligibiliteSchema, ResourceSchema])
 
 const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
@@ -62,6 +73,14 @@ Deno.serve(async (req) => {
     rows = [
       row('Prénom', d.firstName), row('Nom', d.lastName), row('Entreprise', d.company),
       row('E-mail', d.email), row('Message', d.message), row('Date/heure', date),
+    ].join('')
+  } else if (d.type === 'guide-parentalite' || d.type === 'ipep') {
+    subject = `Nouvelle demande « ${RESOURCE_LABEL[d.type]} » via womenequitylabel.fr – ${d.firstName} ${d.lastName} (${d.company})`
+    rows = [
+      row('Type de demande', d.type), row('Prénom', d.firstName), row('Nom', d.lastName),
+      row('Entreprise', d.company), row('Fonction', d.fonction), row('E-mail', d.email),
+      ...(d.type === 'ipep' ? [row('Effectif', d.headcount)] : []),
+      row('Date/heure', date),
     ].join('')
   } else {
     const name = `${d.firstName} ${d.lastName}`.trim()

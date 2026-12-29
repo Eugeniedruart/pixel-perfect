@@ -17,6 +17,8 @@ const entries: SitemapEntry[] = [
   { path: "/conseil", changefreq: "monthly", priority: "0.8" },
   { path: "/formations", changefreq: "monthly", priority: "0.8" },
   { path: "/conferences", changefreq: "monthly", priority: "0.8" },
+  { path: "/ressources", changefreq: "weekly", priority: "0.8" },
+  { path: "/ressources/diagnostic-tardif-femmes-travail", changefreq: "monthly", priority: "0.7" },
   { path: "/methodologie", changefreq: "monthly", priority: "0.8" },
   { path: "/entreprises-labellisees", changefreq: "monthly", priority: "0.8" },
   { path: "/eligibilite", changefreq: "monthly", priority: "0.7" },

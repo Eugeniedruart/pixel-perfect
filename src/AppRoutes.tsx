@@ -13,6 +13,8 @@ import Benchmark from "./pages/Benchmark.tsx";
 import Conseil from "./pages/Conseil.tsx";
 import Formations from "./pages/Formations.tsx";
 import Conferences from "./pages/Conferences.tsx";
+import Ressources from "./pages/Ressources.tsx";
+import Article from "./pages/Article.tsx";
 
 const AppRoutes = () => (
   <Routes>
@@ -29,6 +31,8 @@ const AppRoutes = () => (
     <Route path="/conseil" element={<Conseil />} />
     <Route path="/formations" element={<Formations />} />
     <Route path="/conferences" element={<Conferences />} />
+    <Route path="/ressources" element={<Ressources />} />
+    <Route path="/ressources/:slug" element={<Article />} />
     {/* Redirects for old URLs still indexed by search engines.
         Inside the language-prefixed basename, so they work as /en/labellisation, etc. */}
     <Route path="/labellisation" element={<Navigate to="/methodologie" replace />} />
