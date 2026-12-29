@@ -324,6 +324,16 @@ export const routeDefinitions: RouteDefinition[] = [
     "Articles, décryptages, Guide de la parentalité et IPEP® : des ressources pour faire progresser l'égalité femmes-hommes dans votre organisation."
   ),
   frOnly(
+    "/ressources/directive-transparence-salariale",
+    "Directive transparence salariale : où en est la France ? | WEL",
+    "Projet de loi n° 944, fin de l'Index égalité, sept indicateurs, droit à l'information : le point sur la transparence salariale et les chantiers à lancer."
+  ),
+  frOnly(
+    "/ressources/accord-egalite-professionnelle",
+    "Accord égalité professionnelle : négocier et renouveler | WEL",
+    "Obligations, domaines d'action, durée, plan d'action, pénalité de 1 % : la méthode pour négocier un premier accord égalité ou réussir son renouvellement."
+  ),
+  frOnly(
     "/ressources/diagnostic-tardif-femmes-travail",
     "TDAH, autisme, endométriose : le diagnostic tardif | WEL",
     "Les femmes sont diagnostiquées des années plus tard pour le TDAH, l'autisme ou l'endométriose. Conséquences au travail et actions concrètes pour l'employeur."

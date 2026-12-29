@@ -10,6 +10,16 @@ export const ARTICLES = [
 export type ArticleSlug = (typeof ARTICLES)[number]["slug"];
 
 export const RELATED: Partial<Record<ArticleSlug, ArticleSlug[]>> = {
+  "directive-transparence-salariale": [
+    "accord-egalite-professionnelle",
+    "label-egalite-femmes-hommes",
+    "sante-mentale-femmes-travail",
+  ],
+  "accord-egalite-professionnelle": [
+    "directive-transparence-salariale",
+    "label-egalite-femmes-hommes",
+    "sante-mentale-femmes-travail",
+  ],
   "diagnostic-tardif-femmes-travail": [
     "directive-transparence-salariale",
     "accord-egalite-professionnelle",
