@@ -713,5 +713,2435 @@
         "labelDate": "2026"
       }
     ]
+  },
+  "v2": {
+    "header": {
+      "navLabel": "Hauptmenü",
+      "openMenu": "Menü öffnen",
+      "closeMenu": "Menü schließen",
+      "nav": {
+        "label": "Das Label",
+        "benchmark": "Der Benchmark",
+        "conseil": "Die Beratung",
+        "formations": "Die Schulungen",
+        "conferences": "Die Vorträge",
+        "ressources": "Ressourcen"
+      },
+      "cta": "Meine Eignung testen"
+    },
+    "footer": {
+      "tagline": "WEL – Women Equity Label · Die Referenz für die berufliche Gleichstellung von Frauen und Männern",
+      "linkedin": "LinkedIn",
+      "mentions": "Impressum",
+      "privacy": "Datenschutz",
+      "cookies": "Cookies"
+    },
+    "home": {
+      "eyebrow": "WEL (Women Equity Label)",
+      "h1": "WEL, das Referenzlabel <br>für die berufliche Gleichstellung <br><span class=\"it\">von Frauen und Männern</span>",
+      "ctaTest": "Meine Eignung testen",
+      "ctaLabel": "Ich möchte Welbellisiert werden",
+      "tagline": "Erstes europäisches Label, das Unternehmen zertifiziert und begleitet",
+      "trust": {
+        "title": "Sie vertrauen uns",
+        "sub": "Zertifizierte Unternehmen, begleitete Organisationen und Partner des WEL-Ökosystems",
+        "seenIn": "Bekannt aus"
+      },
+      "why": {
+        "st": "Warum das WEL-Label",
+        "h2": "Was das Label <span class=\"it v\">für Sie verändert</span>",
+        "intro": "WEL in Zahlen, bei den Unternehmen, die wir begleiten:",
+        "stats": [
+          {
+            "n": "−2 Punkte",
+            "l": "Entgeltunterschied zwischen Frauen und Männern"
+          },
+          {
+            "n": "+20 %",
+            "l": "Geschlechtermix bei Einstellungen"
+          },
+          {
+            "n": "+14 %",
+            "l": "Frauen, die in Führungspositionen befördert wurden"
+          }
+        ],
+        "note": "Durchschnittswerte, die bei den von WEL begleiteten Unternehmen zwischen 2025 und 2026 festgestellt wurden.",
+        "passedH2": "Sie haben <span class=\"it v\">auf WEL</span> gesetzt",
+        "seeLabeled": "Zertifizierte Unternehmen ansehen →"
+      },
+      "testimonials": [
+        {
+          "alt": "Clémentine Chevrier",
+          "q": "„Das WEL-Label war für uns die Gelegenheit, unser Engagement sichtbar zu machen, intern wie extern.“",
+          "name": "Clémentine Chevrier",
+          "role": "HR-Verantwortliche, Valeuriad"
+        },
+        {
+          "alt": "Xavier Maire",
+          "q": "„Es geht nicht nur darum, einen Stempel zu haben, um sagen zu können, dass man ein Label hat, sondern darum, mit einem Blick von außen gemeinsam voranzukommen.“",
+          "name": "Xavier Maire",
+          "role": "Gründer, Kanoma"
+        },
+        {
+          "alt": "Cassandre Guillet",
+          "q": "„Wir haben die Begleitung im Rahmen der Zertifizierung sehr geschätzt: Bei WEL gibt es ein echtes Verständnis von Engagement.“",
+          "name": "Cassandre Guillet",
+          "role": "HR-Verantwortliche, Inklusion und Diversität, Kanoma"
+        },
+        {
+          "alt": "Stéphane Maisonneuve",
+          "q": "„Eine Initiative mit WEL durchzuführen, bewahrt uns davor, uns auf unseren Lorbeeren auszuruhen, und hält unseren Maßnahmen einen Spiegel vor.“",
+          "name": "Stéphane Maisonneuve",
+          "role": "Stellvertretender Geschäftsführer, Valeuriad"
+        },
+        {
+          "alt": "Nabila Hocquard",
+          "q": "„Ich fand die Veranstaltung besonders interessant und dynamisch, vor allem dank der verschiedenen Spiele und Rollenspiele.“",
+          "name": "Nabila Hocquard",
+          "role": "Leiterin Kommunikation & Marketing, CSR-Beauftragte, Mobiapps"
+        },
+        {
+          "alt": "Das Prolaser-Team",
+          "q": "„WEL verbindet Fachwissen, Didaktik und Zuhören, um unser Projekt wirksam voranzubringen. Eine Zusammenarbeit von hoher Qualität, die wir empfehlen.“",
+          "name": "Jean-Marc Aubineau",
+          "role": "Geschäftsführender Gründer, Prolaser"
+        },
+        {
+          "alt": "Annabelle Sadet",
+          "q": "„Diese Zertifizierung war nicht nur ein Aktionsplan: Sie war auch ein ganzes Ökosystem, eine Begleitung von A bis Z.“",
+          "name": "Annabelle Sadet",
+          "role": "Leiterin Personalwesen, Mobiapps"
+        },
+        {
+          "alt": "Arnaud Guibret",
+          "q": "„Die Begleitung durch die Teams des WEL-Labels hat es uns ermöglicht, in Rekordzeit eine Diagnose und einen Aktionsplan zu erhalten, die genau auf unsere Organisation zugeschnitten sind.“",
+          "name": "Arnaud Guibret",
+          "role": "Leiter Personalwesen, La Cité des Congrès de Nantes"
+        }
+      ],
+      "label": {
+        "st": "Das WEL-Label",
+        "h2": "Weit mehr als ein Score: eine Diagnose, ein Aktionsplan und eine <span class=\"it v\">Anerkennung</span>",
+        "svgAria": "Der WEL-Referenzrahmen und seine 4 Säulen: 1 Governance, 2 Entgeltgleichheit, 3 Prävention von Sexismus und Belästigung, 4 Work-Life-Balance",
+        "pillarWord": "SÄULE",
+        "center": "Referenzrahmen",
+        "pillars": [
+          {
+            "name": "Governance",
+            "lines": [
+              "Governance"
+            ]
+          },
+          {
+            "name": "Entgeltgleichheit",
+            "lines": [
+              "Entgeltgleichheit"
+            ]
+          },
+          {
+            "name": "Prävention von Sexismus und Belästigung",
+            "lines": [
+              "Prävention von",
+              "Sexismus und",
+              "Belästigung"
+            ]
+          },
+          {
+            "name": "Work-Life-Balance",
+            "lines": [
+              "Work-Life-",
+              "Balance"
+            ]
+          }
+        ],
+        "intro": "Das Label stützt sich auf den <b>WEL-Referenzrahmen</b>: 4 Säulen, die alle Themen der beruflichen Gleichstellung abdecken, weit über die Indikatoren des Index de l'égalité (des in Frankreich verpflichtenden Gleichstellungsindex) hinaus.",
+        "checks": [
+          {
+            "t": "Messbare statt deklarativer Kriterien",
+            "d": "Jede Antwort stützt sich auf dokumentierte Nachweise."
+          },
+          {
+            "t": "Ein unabhängiges Ethikkomitee",
+            "d": "Es wacht über die Strenge und Integrität des Referenzrahmens."
+          },
+          {
+            "t": "Ein an der Regulierung ausgerichteter Referenzrahmen",
+            "d": "Index de l'égalité, loi Rixain (französisches Gesetz über Geschlechterquoten in Führungspositionen), CSRD, europäische Richtlinie."
+          }
+        ],
+        "cta": "Ich möchte Welbellisiert werden"
+      },
+      "offers": {
+        "st": "Unsere Angebote",
+        "h2": "Messen, handeln, <span class=\"it v\">anerkennen lassen</span>",
+        "badge": "★ Kernangebot",
+        "items": [
+          {
+            "title": "Zertifizierung",
+            "text": "Das erste europäische Label für berufliche Gleichstellung. Lassen Sie Ihr Engagement anerkennen und gehen Sie vom Messen zum Handeln über, mit einem priorisierten Plan und 3 Jahren Begleitung.",
+            "cta": "Das Label entdecken",
+            "alt": "Das Team von Valeuriad, einem WEL-zertifizierten Unternehmen"
+          },
+          {
+            "title": "Benchmark",
+            "text": "Verorten Sie sich gegenüber Ihrer Branche oder messen Sie die Praktiken Ihres gesamten Netzwerks, um die Maßnahmen zu bestimmen, die zählen.",
+            "cta": "Mehr erfahren",
+            "alt": "Dashboard des WEL-Benchmarks"
+          },
+          {
+            "title": "Beratung",
+            "text": "Entgelttransparenz, Zugang von Frauen zu Führungspositionen, Prävention von Sexismus: ein auf Ihr Thema zugeschnittenes Projekt.",
+            "cta": "Mehr erfahren",
+            "alt": "Zwei Teammitglieder lesen ein Dokument durch"
+          },
+          {
+            "title": "Schulungen & Vorträge",
+            "text": "Interaktive und spielerische Formate, um Ihre Teams zu sensibilisieren und Praktiken weiterzuentwickeln.",
+            "cta": "Mehr erfahren",
+            "alt": "Ein WEL-Vortrag vor vollem Saal"
+          }
+        ]
+      },
+      "video": {
+        "st": "Erfahrungsbericht",
+        "h2": "Sie sagen es <span class=\"it v\">besser als wir</span>",
+        "intro": "Annabelle Sadet, Leiterin Personalwesen bei Mobiapps, erzählt, was die WEL-Zertifizierung ihrem Unternehmen gebracht hat. <b class=\"nw\">Video · 45 s</b>",
+        "quote": "„Für uns war es wirklich die Gelegenheit, loszulegen und konkrete Maßnahmen zu ergreifen.“",
+        "author": "<b>Annabelle Sadet</b>, Leiterin Personalwesen, Mobiapps"
+      },
+      "faq": {
+        "st": "Häufige Fragen",
+        "items": [
+          {
+            "q": "Wie lange dauert es, das Label zu erhalten?",
+            "a": "Ab 6 Wochen, vom Fragebogen bis zur Übergabe des Zertifikats."
+          },
+          {
+            "q": "Wie viel Zeit erfordert das von den HR-Teams?",
+            "a": "Ab zwei halben Tagen: WEL ist so konzipiert, dass Ihre Teams so wenig wie möglich beansprucht werden."
+          },
+          {
+            "q": "Was kostet die Zertifizierung?",
+            "a": "Ab 4 900 € HT (zzgl. MwSt.). Der Preis hängt anschließend von Ihrer Beschäftigtenzahl und vom Umfang ab: Wir unterbreiten Ihnen ein maßgeschneidertes Angebot."
+          },
+          {
+            "q": "Wie lange ist das Label gültig?",
+            "a": "3 Jahre, mit Begleitung über den gesamten Zeitraum."
+          },
+          {
+            "q": "Können wir beginnen, ohne sofort das Label anzustreben?",
+            "a": "Ja: Schulung, Benchmark oder Diagnose allein. Jeder Schritt wird anschließend bei der Zertifizierung angerechnet."
+          }
+        ]
+      },
+      "cta": {
+        "h2": "Und wenn Ihr Unternehmen das nächste <span class=\"it\">WEL-zertifizierte</span> wäre?",
+        "btn1": "Meine Eignung testen",
+        "btn2": "30 Min. Austausch buchen"
+      }
+    },
+    "benchmark": {
+      "st": "Gleichstellungs-Benchmark",
+      "h1": "Wissen, wo Sie stehen, <span class='it v'>um besser zu handeln</span>",
+      "lead": "Zwei Benchmarks zur Steuerung Ihrer Politik der beruflichen Gleichstellung: Ihr Unternehmen innerhalb seiner Branche verorten oder die Praktiken Ihres gesamten Netzwerks messen. Mit gezielten Maßnahmen als Ergebnis.",
+      "cards": [
+        {
+          "tag": "Ihr Unternehmen",
+          "title": "Branchen-Benchmark",
+          "quote": "„Wo stehen wir im Vergleich zu unserer Branche?“",
+          "items": [
+            "Ihre Indikatoren im Vergleich zu denen Ihrer Branche und Ihrer Wettbewerber",
+            "Daten mit Quelle und Datum",
+            "Eine Grundlage, um Ihre Ziele festzulegen"
+          ],
+          "cta": "Zum Branchen-Benchmark ↓"
+        },
+        {
+          "tag": "Ihr Netzwerk",
+          "title": "Netzwerk-Benchmark",
+          "quote": "„Wo stehen unsere Vertriebspartner, Tochtergesellschaften, Franchisenehmer?“",
+          "items": [
+            "Sicht der Zentrale: das gesamte Netzwerk in einem Dashboard",
+            "Sicht der Einheiten: ein Score, ein Badge und ein Aktionsplan für jede einzelne",
+            "Die fortgeschrittensten Einheiten, bereit für das Label",
+            "Eine jährliche Ausgabe, um Fortschritte zu messen"
+          ],
+          "cta": "Zum Netzwerk-Benchmark ↓"
+        }
+      ],
+      "sect": {
+        "kicker": "Branchen-Benchmark · Ihr Unternehmen",
+        "h2": "Ihre Position gegenüber <span class='it v'>Ihrer Branche</span>",
+        "p": "Eine Plattform, um Ihr Unternehmen präzise gegenüber seiner Branche und seinen Wettbewerbern zu verorten, bevor Sie die nächsten Schritte einleiten. Daten mit Quelle, Datum und anonymisiert.",
+        "videoAria": "Film: der Branchen-Benchmark in 21 Sekunden",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Ihre Position",
+            "d": "Ihre Indikatoren im Vergleich zum Median und zu den besten Praktiken Ihrer Branche."
+          },
+          {
+            "n": "02",
+            "t": "Ihre Abweichungen",
+            "d": "Ihr Ranking, Ihre Stärken und Ihre vorrangigen Verbesserungsfelder."
+          },
+          {
+            "n": "03",
+            "t": "Ihre Handlungsansätze",
+            "d": "Konkrete Handlungsansätze, inspiriert von Praktiken, die sich in Ihrer Branche bewährt haben."
+          }
+        ]
+      },
+      "net": {
+        "kicker": "Netzwerk-Benchmark · Ihr Netzwerk",
+        "h2": "Eine Plattform, um <span class='it lv'>Ihr gesamtes Netzwerk</span> voranzubringen",
+        "p": "Zwei Sichten auf derselben Plattform: Die Zentrale steuert ihr gesamtes Netzwerk, jede Einheit sieht ihre eigenen Ergebnisse ein. Eine jährliche Ausgabe ermöglicht es, die Fortschritte zu messen.",
+        "canInclude": "Ihr Netzwerk kann umfassen:",
+        "chips": [
+          "Vertriebspartner",
+          "Tochtergesellschaften",
+          "Franchisenehmer",
+          "Lieferanten",
+          "Agenturen und Verkaufsstellen"
+        ],
+        "imgAlt": "Dashboard des WEL-Netzwerk-Benchmarks",
+        "caption": "Anschauungsbeispiel, fiktive Daten.",
+        "cols": [
+          {
+            "t": "Sicht der Zentrale",
+            "items": [
+              "Die Beteiligung des gesamten Netzwerks, nach Region und nach Größe",
+              "Der durchschnittliche Score des Netzwerks und seine Verteilung nach Reifegrad",
+              "Die Einheiten, die bereit sind, sich um das WEL-Label zu bewerben",
+              "Die Stärken und Prioritäten des Netzwerks in den 4 Säulen",
+              "Die Entwicklung von einer Ausgabe zur nächsten und ein Jahresbericht"
+            ]
+          },
+          {
+            "t": "Sicht der Einheiten",
+            "items": [
+              "Ihr Score von 100 und ihre Stufe: Fundament, Fortschritt oder Exzellenz",
+              "Ihre anonyme Positionierung unter den vergleichbaren Einheiten",
+              "Ihre Ergebnisse in jeder der 4 Säulen",
+              "Ihre nächsten Schritte: ein Aktionsplan, dann die Bewerbung um das WEL-Label"
+            ]
+          },
+          {
+            "t": "Vertraulichkeit",
+            "items": [
+              "WEL führt den Benchmark als unabhängiger Dritter durch",
+              "Die Zentrale hat nur Zugriff auf konsolidierte Daten; jede Einheit entscheidet, was sie teilt",
+              "Vergleiche werden nur für ausreichend repräsentative Gruppen angezeigt"
+            ]
+          }
+        ],
+        "videoAria": "Film: der Netzwerk-Benchmark in 23 Sekunden"
+      },
+      "table": {
+        "st": "Zusammengefasst",
+        "h2": "Branche oder Netzwerk: <span class='it v'>die Unterschiede</span>",
+        "colA": "Branchen-Benchmark",
+        "colB": "Netzwerk-Benchmark",
+        "rows": [
+          {
+            "h": "Die Frage",
+            "a": "Wo steht mein Unternehmen gegenüber seiner Branche und seinen Wettbewerbern?",
+            "b": "Wo steht mein Netzwerk, Einheit für Einheit?"
+          },
+          {
+            "h": "Für wen",
+            "a": "Ein Unternehmen, eine Tochtergesellschaft, ein Standort",
+            "b": "Eine Netzwerkzentrale: Vertriebspartner, Tochtergesellschaften, Franchisenehmer, Lieferanten"
+          },
+          {
+            "h": "Daten",
+            "a": "Daten Ihrer Branche und Ihrer Wettbewerber, mit Quelle und anonymisiert",
+            "b": "Online-Fragebogen, den jede Einheit ausfüllt"
+          },
+          {
+            "h": "Ergebnis",
+            "a": "Ihre bezifferte Position gegenüber der Branche",
+            "b": "Dashboard für die Zentrale; Score, Badge und Aktionsplan für jede Einheit"
+          },
+          {
+            "h": "Rhythmus",
+            "a": "Eine Ausgabe pro Jahr, um Fortschritte zu messen",
+            "b": "Eine Ausgabe pro Jahr, um Fortschritte zu messen"
+          }
+        ]
+      },
+      "pillars": {
+        "st": "Der gemeinsame Rahmen",
+        "h2": "Die 4 Säulen <span class='it v'>des WEL-Labels</span>",
+        "p": "Beide Benchmarks beruhen auf dem Referenzrahmen des WEL-Labels: Ihre Ergebnisse fügen sich vollständig in den Zertifizierungsprozess ein.",
+        "word": "SÄULE",
+        "names": [
+          "Governance",
+          "Entgeltgleichheit",
+          "Prävention von Sexismus und Belästigung",
+          "Work-Life-Balance"
+        ]
+      },
+      "practical": {
+        "title": "In der Praxis",
+        "rows": [
+          "<b>Demo:</b> 45 Min., nach Terminvereinbarung",
+          "<b>Daten:</b> mit Quelle, Datum, anonymisiert",
+          "<b>Preis:</b> auf Anfrage, je nach Umfang"
+        ],
+        "cta": "Demo anfragen"
+      },
+      "cta": {
+        "h2": "Der Benchmark, <span class='it'>erster Schritt</span> zum Label",
+        "p": "Der Benchmark stellt fest, wo Sie in den 4 Säulen stehen. Die fortgeschrittensten Unternehmen und Einheiten können sich anschließend direkt um das WEL-Label bewerben.",
+        "btn1": "30 Min. Austausch buchen",
+        "btn2": "Das Label entdecken"
+      }
+    },
+    "conseil": {
+      "st": "Beratungsprojekt",
+      "h1": "Gezielte Projekte <span class='it v'>zu Ihren Themen</span>",
+      "lead": "Entgelttransparenz, Zugang von Frauen zu Führungspositionen, Prävention von Sexismus … Wir arbeiten an einem konkreten Thema oder unterstützen Ihre Gleichstellungsarbeit fortlaufend.",
+      "btn1": "30 Min. Austausch buchen",
+      "btn2": "Das Label entdecken",
+      "situations": {
+        "st": "Wann Sie uns hinzuziehen sollten",
+        "h2": "Befinden Sie sich in einer <span class='it v'>dieser Situationen?</span>",
+        "items": [
+          "Ihre Gleichstellungsvereinbarung oder Ihr Gleichstellungs-Aktionsplan läuft aus",
+          "Ihr Index de l'égalité professionnelle (der in Frankreich verpflichtende Gleichstellungsindex) sinkt oder stagniert",
+          "Die europäische Richtlinie zur Entgelttransparenz rückt näher",
+          "In Ihrer Geschäftsleitung und Ihren Führungspositionen sind Frauen weiterhin wenig vertreten",
+          "Manche Berufe tun sich schwer, Frauen zu gewinnen und zu halten",
+          "Eine Meldung von Sexismus oder Belästigung hat Sie alarmiert",
+          "Ihre Ansprechpersonen bei Belästigung müssen geschult und ausgestattet werden",
+          "Sie möchten eine Zertifizierung vorbereiten"
+        ],
+        "note": "Jede erfordert eine andere Antwort: Wir entwickeln das Projekt ausgehend von Ihrer Situation und nicht von einem Standardangebot."
+      },
+      "missions": {
+        "imgAlt": "Zwei Teammitglieder lesen gemeinsam ein Dokument durch",
+        "starsAria": "5 von 5 Sternen",
+        "quote": "„WEL verbindet Fachwissen, Didaktik und Zuhören, um unser Projekt wirksam voranzubringen. Eine Zusammenarbeit von hoher Qualität, die wir empfehlen.“",
+        "author": "<b>Jean-Marc Aubineau</b>, geschäftsführender Gründer, Prolaser",
+        "st": "Gezielte Projekte",
+        "h2": "Ein Projekt, <span class='it v'>Ihr Thema</span>",
+        "p": "Jedes Projekt antwortet auf eine konkrete Fragestellung. Einige Beispiele für Themen, an denen wir arbeiten:",
+        "eg": "Zum Beispiel",
+        "items": [
+          "Entgelttransparenz",
+          "Zugang von Frauen zu Führungspositionen",
+          "Prävention von Sexismus und Belästigung",
+          "Geschlechtermix in den Berufen",
+          "Gleichstellungsvereinbarung und Compliance"
+        ],
+        "more": "… und jedes andere Thema der beruflichen Gleichstellung, das Ihre Organisation betrifft."
+      },
+      "method": {
+        "st": "Unsere Methode",
+        "h2": "Vier Schritte, <span class='it dv'>eine einzige Ansprechperson</span>",
+        "p": "Vom ersten Gespräch bis zur Nachverfolgung der Ergebnisse begleitet Sie in jedem Schritt dieselbe Ansprechperson.",
+        "steps": [
+          {
+            "t": "Den Umfang festlegen",
+            "d": "Wir legen gemeinsam den Umfang des Projekts fest. Bei großen Strukturen beginnen wir mit einem ersten Testumfang."
+          },
+          {
+            "t": "Analysieren",
+            "d": "Eine gezielte Bestandsaufnahme zu Ihrer Fragestellung: Ihre Daten, Ihre Praktiken, Ihre Prozesse."
+          },
+          {
+            "t": "Priorisieren",
+            "d": "Ein konkreter, priorisierter und an Ihre Branche angepasster Aktionsplan."
+          },
+          {
+            "t": "Langfristig begleiten",
+            "d": "Umsetzung, Schulung der Teams und Nachverfolgung der Fortschritte, über das Projekt hinaus."
+          }
+        ]
+      },
+      "deliver": {
+        "st": "Was Sie erhalten",
+        "h2": "Ergebnisse, <span class='it v'>konkret und nutzbar</span>",
+        "items": [
+          {
+            "t": "Eine gezielte Bestandsaufnahme",
+            "d": "Ihre Stärken, Ihre Abweichungen und Ihre Risiken beim behandelten Thema, gestützt auf Ihre Daten."
+          },
+          {
+            "t": "Konkrete Empfehlungen",
+            "d": "Auf das Thema des Projekts ausgerichtete, priorisierte Maßnahmen, jeweils mit einer verantwortlichen Person und einem Zeitplan."
+          },
+          {
+            "badge": "HR · CSRD",
+            "t": "Indikatoren, die für Ihr HR- und CSRD-Reporting bereitstehen",
+            "d": "Ein Dashboard, das Sie direkt in Ihrer Sozialbilanz, Ihrem Nachhaltigkeitsbericht und im Austausch mit Investoren nutzen können."
+          },
+          {
+            "t": "Unterlagen zur Ergebnispräsentation",
+            "d": "Präsentationen, zugeschnitten auf Ihre Unternehmensleitung, Ihre Geschäftsleitung und Ihren CSE (Comité social et économique, die französische Arbeitnehmervertretung)."
+          },
+          {
+            "t": "Einsatzbereite Werkzeuge",
+            "d": "Vorlagen, Meldeverfahren, Praxisleitfäden für Führungskräfte: alles, um ohne Verzögerung ins Handeln zu kommen."
+          },
+          {
+            "t": "Eine langfristige Begleitung",
+            "d": "Regelmäßige Termine, um Fortschritte zu messen, den Plan anzupassen und Ihre nächsten Fristen vorzubereiten."
+          }
+        ],
+        "deco": {
+          "c1": {
+            "k": "Bestandsaufnahme",
+            "title": "Entgelttransparenz: Ihre Abweichungen nach Kategorie",
+            "rows": [
+              "Führungskräfte",
+              "Teamleitungen",
+              "Angestellte",
+              "Gewerbliche"
+            ]
+          },
+          "c2": {
+            "title": "Aktionsplan 2027",
+            "count": "12 Maßnahmen",
+            "head": [
+              "Maßnahme",
+              "Leitung",
+              "Stufe"
+            ],
+            "rows": [
+              [
+                "Vergütungsraster",
+                "HR · Q1",
+                "Priorität 1"
+              ],
+              [
+                "Talentpool Geschäftsleitung",
+                "GF · Q2",
+                "Priorität 1"
+              ],
+              [
+                "Führungskräfteschulung",
+                "HR · Q2",
+                "Priorität 2"
+              ],
+              [
+                "Work-Life-Charta",
+                "CSE · Q3",
+                "Priorität 2"
+              ]
+            ]
+          },
+          "c3": {
+            "title": "Monitoring-Dashboard",
+            "badge": "CSRD-Export",
+            "kpis": [
+              {
+                "v": "38 %",
+                "l": "Frauen in der Geschäftsleitung"
+              },
+              {
+                "v": "-4 Pkt.",
+                "l": "Entgeltlücke"
+              },
+              {
+                "v": "9/12",
+                "l": "gestartete Maßnahmen"
+              }
+            ],
+            "note": "Beispieldaten"
+          }
+        }
+      },
+      "done": {
+        "st": "Sie haben uns vertraut",
+        "h2": "Beispiele für <span class='it v'>durchgeführte Projekte</span>",
+        "items": [
+          {
+            "tag": "Governance",
+            "t": "Zugang von Frauen zu Führungspositionen",
+            "d": "Die Hindernisse in den Laufbahnen identifizieren und die Präsenz von Frauen in Geschäftsleitung und Vorstand stärken."
+          },
+          {
+            "tag": "Finanzwesen",
+            "t": "Investmentfonds und Gleichstellung",
+            "d": "Gleichstellung in die Investitionspraxis und die Portfoliobetreuung integrieren."
+          },
+          {
+            "tag": "Lebensmittelindustrie · Transport",
+            "t": "Geschlechtermix in den Berufen",
+            "d": "Die Hindernisse für die Attraktivität und die Einstellung von Frauen dort abbauen, wo sie unterrepräsentiert sind."
+          },
+          {
+            "tag": "Compliance",
+            "t": "Regulatorische Begleitung",
+            "d": "Ausarbeitung und Umsetzung der Gleichstellungsvereinbarung, Herstellung der Konformität, Schulung der Ansprechpersonen bei Belästigung."
+          }
+        ]
+      },
+      "ext": {
+        "kicker": "Eine andere Formel · Externe Gleichstellungsverantwortung",
+        "h2": "Gleichstellungs­expertise <span class='it lv'>an Ihrer Seite</span>, ohne Einstellung",
+        "p": "Eine Expertin oder ein Experte von WEL wird Ihre Ansprechperson für berufliche Gleichstellung: Sie oder er steuert den Prozess langfristig, in Abstimmung mit Ihrer HR-Leitung, Ihrer Unternehmensleitung und Ihrem CSE.",
+        "forWho": "<b>Für wen:</b> KMU und mittelständische Unternehmen, die über keine eigene Funktion verfügen, und Großkonzerne, die punktuelle Verstärkung benötigen.",
+        "missionsTitle": "Die Aufgaben",
+        "missions": [
+          "Steuerung und Nachverfolgung des Gleichstellungs-Aktionsplans",
+          "Vorbereitung des Index und der Gleichstellungsvereinbarung",
+          "Regulatorisches Monitoring, einschließlich Entgelttransparenz",
+          "Koordination der Ansprechpersonen bei Belästigung und Verbindung zum CSE",
+          "Unterstützung der Unternehmensleitung im Fall einer Meldung",
+          "Sensibilisierungsmaßnahmen und interne Kommunikation"
+        ],
+        "formats": [
+          {
+            "tag": "Basis",
+            "t": "1 Tag pro Monat",
+            "d": "Nachverfolgung des Aktionsplans, regulatorisches Monitoring und monatlicher Termin mit der HR-Leitung."
+          },
+          {
+            "tag": "Steuerung",
+            "t": "2 bis 3 Tage pro Monat",
+            "d": "Vollständige Steuerung des Prozesses, Moderation der Gremien und interne Kommunikation."
+          },
+          {
+            "tag": "Verstärkung",
+            "t": "Für einen festgelegten Zeitraum",
+            "d": "Eine Vereinbarung, die zu verhandeln ist, Entgelttransparenz, die vorzubereiten ist, eine Reorganisation, die zu begleiten ist."
+          }
+        ],
+        "note": "Richtformate, angepasst an Ihre Organisation.",
+        "cta": "Über Ihren Bedarf sprechen"
+      },
+      "quote": {
+        "starsAria": "5 von 5 Sternen",
+        "q": "„WEL hat es uns ermöglicht, in Rekordzeit eine Diagnose und einen Aktionsplan zu erhalten, die genau auf unsere Organisation zugeschnitten sind.“",
+        "author": "<b>Arnaud Guibret</b>, Leiter Personalwesen, La Cité des Congrès de Nantes"
+      },
+      "practical": {
+        "title": "In der Praxis",
+        "rows": [
+          "<b>Dauer:</b> je nach gemeinsam festgelegtem Umfang",
+          "<b>Ort:</b> vor Ort oder remote",
+          "<b>Ansprechpersonen:</b> HR, CSR, Geschäftsführung, CSE",
+          "<b>Preis:</b> auf Anfrage"
+        ],
+        "cta": "30 Min. Austausch buchen"
+      },
+      "cta": {
+        "h2": "Die Beratung, <span class='it'>ein Sprungbrett</span> zum Label",
+        "p": "Jedes Projekt kann unabhängig durchgeführt werden. Wenn Sie Ihr Engagement anschließend anerkennen lassen möchten, wird die geleistete Arbeit bei der WEL-Zertifizierung voll angerechnet.",
+        "btn1": "30 Min. Austausch buchen",
+        "btn2": "Das Label entdecken"
+      }
+    },
+    "shared": {
+      "tested": "Sie haben es getestet",
+      "starsAria": "5 von 5 Sternen",
+      "testimonials": [
+        {
+          "q": "„Ein besonders interessantes und dynamisches Format, dank der Spiele und Rollenspiele. Man geht mit einem klaren Blick auf das Thema heraus.“",
+          "name": "Nabila Hocquard",
+          "role": "Leiterin Kommunikation & Marketing, Mobiapps"
+        },
+        {
+          "q": "„WEL verbindet Fachwissen, Didaktik und Zuhören, um unser Projekt wirksam voranzubringen. Eine Zusammenarbeit von hoher Qualität, die wir empfehlen.“",
+          "name": "Jean-Marc Aubineau",
+          "role": "Geschäftsführer, Prolaser"
+        },
+        {
+          "q": "„WEL hat es uns ermöglicht, in Rekordzeit eine Diagnose und einen Aktionsplan zu erhalten, die genau auf unsere Organisation zugeschnitten sind.“",
+          "name": "Arnaud Guibret",
+          "role": "HR-Verantwortlicher, La Cité des Congrès de Nantes"
+        }
+      ],
+      "budget": "Das Budget kann von den Bereichen HR, CSR, Kommunikation oder Geschäftsentwicklung getragen werden.",
+      "program": "Programm entdecken →",
+      "alsoConf": "Auch als Vortrag verfügbar"
+    },
+    "formations": {
+      "st": "Schulungen und Workshops",
+      "h1": "Praktiken <span class='it v'>nachhaltig</span> weiterentwickeln",
+      "lead": "Unser Anspruch ist es nicht, Ihren Teams Schuldgefühle zu machen, sondern sie dazu zu bringen, ihre Gewohnheiten zu hinterfragen. Spiele, Workshops und Schulungen zur Gleichstellung von Frauen und Männern, maßgeschneidert für Ihre Teams vorbereitet. Vor Ort oder remote, das ganze Jahr über und in der Woche des 8. März.",
+      "formats": [
+        {
+          "b": "30 Min.",
+          "s": "Spiel in der Mittagspause",
+          "badge": "Spiele"
+        },
+        {
+          "b": "½ Tag",
+          "s": "Partizipativer Workshop"
+        },
+        {
+          "b": "1 Tag",
+          "s": "Vertiefende Schulung"
+        },
+        {
+          "b": "Individuell",
+          "s": "Thema und Format angepasst"
+        }
+      ],
+      "phares": {
+        "h2": "Unsere <span class='it v'>wichtigsten</span> Schulungen",
+        "pil": "Jede bereitet eine Säule des WEL-Labels vor",
+        "p": "Sechs Schulungen, entwickelt aus unseren Projekten in Unternehmen, mit detailliertem Programm und klaren Zielen.",
+        "cards": [
+          {
+            "tag": "Schulung · Führungskräfte",
+            "title": "Alltagssexismus: was wir nicht mehr sehen",
+            "desc": "Normalisierte Verhaltensweisen erkennen, ihre Auswirkungen verstehen und reagieren können.",
+            "dur": "1 Std. bis ½ Tag",
+            "aud": "Führungskräfte, HR",
+            "place": "Vor Ort oder remote"
+          },
+          {
+            "tag": "Schulung · Ansprechpersonen",
+            "title": "Ansprechperson bei Belästigung: erkennen können, handeln können",
+            "desc": "Die Schulung für Ansprechpersonen bei sexueller Belästigung und sexistischem Verhalten, aufseiten des CSE wie des Arbeitgebers.",
+            "dur": "1 Tag",
+            "aud": "Ansprechpersonen von CSE und HR",
+            "place": "Vor Ort oder remote"
+          },
+          {
+            "tag": "Schulung",
+            "title": "Unsichtbare Behinderungen & psychische Gesundheit: Frauen unter dem Radar",
+            "desc": "Verstehen, warum manche Schwierigkeiten bei Frauen seltener erkannt werden, und welche Folgen das bei der Arbeit hat.",
+            "dur": "Ab 1 Std.",
+            "aud": "Beschäftigte, Führungskräfte",
+            "place": "Vor Ort oder remote"
+          },
+          {
+            "tag": "Schulung",
+            "title": "Weibliche Führung: den eigenen Platz einnehmen",
+            "desc": "Was den Zugang von Frauen zu Verantwortung bremst und wie sich diese Hindernisse abbauen lassen.",
+            "dur": "Ab 1 Std.",
+            "aud": "Alle Beschäftigten",
+            "place": "Vor Ort oder remote"
+          },
+          {
+            "tag": "Schulung · Führungskräfte",
+            "title": "Unbewusste Vorurteile: Entscheiden wir wirklich objektiv?",
+            "desc": "Recruiting, Jahresgespräche, Beförderungen, Aufgabenverteilung: die Verzerrungen erkennen, die Entscheidungen verfälschen, und sie korrigieren.",
+            "dur": "1 Std. bis ½ Tag",
+            "aud": "Führungskräfte",
+            "place": "Vor Ort oder remote"
+          },
+          {
+            "tag": "Schulung",
+            "title": "Gleichstellung von Frauen und Männern: Welcher Platz für die Männer?",
+            "desc": "Männer in den Prozess einbinden, ohne Schuldzuweisung: was sie dabei gewinnen und was sie schon morgen ändern können.",
+            "dur": "Ab 1 Std.",
+            "aud": "Beschäftigte, Führungskräfte",
+            "place": "Vor Ort oder remote"
+          }
+        ]
+      },
+      "all": {
+        "title": "Und <span class='it lv'>12 weitere</span> Schulungen und Workshops",
+        "sub": "Spiele zum Alltagssexismus, Frauengesundheit, Elternschaft, Karrieren …",
+        "btn": "Alle unsere Schulungen ansehen ▾"
+      },
+      "groups": [
+        {
+          "h2": "Alltagssexismus",
+          "pil": "Bereitet Säule 3 des Labels vor: Prävention von Sexismus und Belästigung",
+          "p": "Sexistische Bemerkungen und Verhaltensweisen erkennen, auch unbeabsichtigte, und darauf reagieren können.",
+          "cards": [
+            {
+              "tag": "Spiel · Am häufigsten angefragt",
+              "title": "Karten auf den Tisch: Reden wir über Sexismus!",
+              "desc": "Unser wichtigstes Spiel: Alltagssituationen einordnen und die richtigen Reflexe finden. Auch in der Mittagspause möglich.",
+              "dur": "30 Min.",
+              "aud": "Alle Beschäftigten",
+              "place": "Vor Ort"
+            },
+            {
+              "tag": "Spiel · Thema nach Wahl",
+              "title": "Das Buzzer-Quiz",
+              "desc": "In Teams, den Buzzer in der Hand: Vorurteile fallen in guter Stimmung. Sexismus, Frauengesundheit, Elternschaft oder Karrieren.",
+              "dur": "30 Min.",
+              "aud": "Alle Beschäftigten",
+              "place": "Vor Ort oder remote"
+            },
+            {
+              "tag": "Spiel · Thema nach Wahl",
+              "title": "Die Rubbelkarten",
+              "desc": "Rubbelkarten, um Vorurteile abzubauen, zum Thema Ihrer Wahl. Von WEL moderiert oder einfach zur Selbstbedienung ausgelegt.",
+              "dur": "30 Min.",
+              "aud": "Alle Beschäftigten",
+              "place": "Vor Ort"
+            },
+            {
+              "tag": "Spiel · Anonyme Antworten",
+              "title": "Quiz „Wagen oder nicht wagen?“",
+              "desc": "5 Situationen, anonyme Antworten und eine gemeinsame Nachbesprechung, um ganz offen zu sprechen.",
+              "dur": "Ab 30 Min.",
+              "aud": "Alle Beschäftigten",
+              "place": "Vor Ort oder remote"
+            },
+            {
+              "tag": "Spiel · Im Team",
+              "title": "Escape Game: raus aus dem Alltagssexismus",
+              "desc": "Im Team Rätsel rund um Vorurteile und Unterschiede zwischen Frauen und Männern lösen.",
+              "dur": "1 Std.",
+              "aud": "Alle Beschäftigten",
+              "place": "Vor Ort"
+            },
+            {
+              "tag": "Workshop · Theater · Mit Ça fait sens",
+              "title": "Das Forumtheater",
+              "desc": "Eine Szene von Alltagssexismus wird gespielt und dann vom Publikum erneut gespielt, um das Ende zu ändern. Mit Ça fait sens.",
+              "dur": "1 Std. 30 Min.",
+              "aud": "Alle Beschäftigten",
+              "place": "Vor Ort"
+            }
+          ]
+        },
+        {
+          "h2": "Frauengesundheit, Behinderung & Lebensqualität am Arbeitsplatz",
+          "pil": "Bereitet Säule 4 des Labels vor: Work-Life-Balance",
+          "p": "Endometriose, hormonelle Umstellungen, Wechseljahre, psychische Gesundheit: bei der Arbeit noch immer Tabuthemen. In Zusammenarbeit mit Ça fait sens, der Agentur von Carole Sens, spezialisiert auf unsichtbare Behinderung, psychische Gesundheit und Lebensqualität am Arbeitsplatz.",
+          "cards": [
+            {
+              "tag": "Schulung · Am häufigsten angefragt",
+              "title": "Tabus rund um die Frauengesundheit abbauen",
+              "desc": "Endometriose, Wechseljahre, Andropause, unsichtbare Behinderungen: Orientierung, um darüber zu sprechen und Unterstützung zu finden, unter Wahrung der Privatsphäre.",
+              "dur": "Ab 1 Std.",
+              "aud": "Beschäftigte, Führungskräfte",
+              "place": "Vor Ort oder remote"
+            },
+            {
+              "tag": "Spiel · Mit Ça fait sens",
+              "title": "Das Spiel der unsichtbaren Behinderungen",
+              "desc": "Verstehen, warum diese Schwierigkeiten bei Frauen häufiger unbemerkt bleiben.",
+              "dur": "Ab 30 Min.",
+              "aud": "Alle Beschäftigten",
+              "place": "Vor Ort"
+            },
+            {
+              "tag": "Prävention · Maßgeschneidert",
+              "title": "Ihr geschlechtersensibles DUERP",
+              "desc": "Die spezifischen Risiken für Frauen und für Männer in Ihr DUERP (das in Frankreich vorgeschriebene Dokument zur Gefährdungsbeurteilung) integrieren.",
+              "dur": "Individuell",
+              "aud": "HR, Fachkräfte für Prävention, CSE"
+            }
+          ]
+        },
+        {
+          "h2": "Elternschaft & Work-Life-Balance",
+          "pil": "Bereitet Säule 4 des Labels vor: Elternschaft und pflegende Angehörige",
+          "cards": [
+            {
+              "tag": "Schulung · WEL-Leitfaden",
+              "title": "Elternschaft in ihrer Vielfalt",
+              "desc": "Kinderwunschbehandlung, Adoption, Co-Elternschaft, Patchworkfamilien, perinatale Trauer, Rolle der Väter: die Vielfalt der Lebenswege und die richtigen Reflexe. Begleitet vom WEL-Leitfaden zur Elternschaft.",
+              "dur": "Ab 1 Std.",
+              "aud": "Beschäftigte, Führungskräfte, HR",
+              "place": "Vor Ort oder remote"
+            },
+            {
+              "tag": "Schulung",
+              "title": "Work-Life-Balance",
+              "desc": "Homeoffice, Rückkehr aus dem Mutterschaftsurlaub, Rolle als pflegende Angehörige, Mental Load: Grenzen setzen und die eigenen Rechte kennen.",
+              "dur": "Ab 1 Std.",
+              "aud": "Alle Beschäftigten",
+              "place": "Vor Ort oder remote"
+            }
+          ]
+        },
+        {
+          "h2": "Karrieren & Führung",
+          "pil": "Bereitet die Säulen 1 und 2 des Labels vor: Governance und Entgeltgleichheit",
+          "p": "Verhandlung, Zugang zu Verantwortung, Rolle der Männer und der Führungskräfte, finanzielle Unabhängigkeit: dort, wo Laufbahnen enger werden, und wie man sie wieder öffnet.",
+          "cards": [
+            {
+              "tag": "Schulung",
+              "title": "Finanzielle Unabhängigkeit: was sich schon heute entscheidet",
+              "desc": "Teilzeit, Auszeiten, Trennung: was die eigene Laufbahn und die künftige Rente belastet und an wen man sich wenden kann.",
+              "dur": "Ab 1 Std.",
+              "aud": "Alle Beschäftigten",
+              "place": "Vor Ort oder remote"
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "h2": "Eine Schulung ist <span class='it'>ein erster Schritt</span> zum Label",
+        "p": "Jeder Einsatz bereitet eine der 4 Säulen des WEL-Labels vor. Stellen wir gemeinsam Ihr Programm zusammen, punktuell oder über das Jahr.",
+        "btn1": "30 Min. Austausch buchen",
+        "btn2": "Das Label entdecken"
+      }
+    },
+    "conferences": {
+      "st": "Vorträge",
+      "h1": "Vorträge, um die berufliche <span class='it v'>Gleichstellung</span> voranzubringen",
+      "lead": "Interaktive Vorträge von 1 Std. bis 1 Std. 30 Min., maßgeschneidert für Ihre Organisation entwickelt, an einem oder mehreren Standorten. Gehalten von Eugénie Druart, CEO von WEL, und von unserem Netzwerk von Referentinnen und Referenten mit Expertise in beruflicher Gleichstellung, Gesundheit am Arbeitsplatz und Prävention sexistischer Gewalt.",
+      "btn1": "Vortrag anfragen",
+      "btn2": "30 Min. Austausch buchen",
+      "seenIn": "Bekannt aus",
+      "heroAlt": "Ein WEL-Vortrag",
+      "feats": [
+        {
+          "b": "Individuell",
+          "s": "Jeder Vortrag wird nach Ihrer Branche, Ihren Themen und Ihrem Publikum aufgebaut."
+        },
+        {
+          "b": "Interaktiv",
+          "s": "Quiz, Live-Umfragen und Zeit für Austausch: Das Publikum wird zum Akteur."
+        },
+        {
+          "b": "Standortübergreifend",
+          "s": "Vor Ort, remote oder hybrid, live an mehreren Standorten verfolgt."
+        },
+        {
+          "b": "Für alle",
+          "s": "Eine gemeinsame Botschaft für alle Mitarbeitenden, vom Vorstand bis zu den Teams vor Ort."
+        }
+      ],
+      "ex": {
+        "st": "Sie haben uns vertraut",
+        "h2": "Beispiele für <span class='it v'>Vorträge</span>",
+        "imgAlt": "Ein WEL-Vortrag vor vollem Saal",
+        "items": [
+          {
+            "alt": "Audencia",
+            "org": "Audencia",
+            "title": "Gleichstellung von Frau und Mann bei der Arbeit: Wir sehen uns 2167",
+            "meta": "Oktober 2026 · 150 Personen"
+          },
+          {
+            "alt": "CCI",
+            "org": "CCI Nantes",
+            "title": "Die Stellung der Frauen in der Berufswelt",
+            "meta": "Juni 2026 · 150 Personen"
+          },
+          {
+            "alt": "Glion Institute of Higher Education",
+            "org": "Glion Institute of Higher Education (GIHE), Schweiz",
+            "title": "Frauen & Unternehmertum",
+            "meta": "Juni 2026 · 400 Personen"
+          },
+          {
+            "alt": "La French Tech",
+            "org": "La French Tech",
+            "title": "Der Platz der Frauen in der Tech-Branche",
+            "meta": "September 2026 · 400 Personen"
+          }
+        ]
+      },
+      "themes": {
+        "st": "Unsere Themen",
+        "h2": "Vortragsthemen, <span class='it v'>anpassbar</span> an Ihr Publikum",
+        "p": "Jedes Thema kann auch durch eine Schulung oder einen Workshop für Ihre Führungskräfte und Ihre Teams vertieft werden.",
+        "ask": "Diesen Vortrag anfragen →",
+        "more": "Mehr erfahren →",
+        "cards": [
+          {
+            "tag": "Alltagssexismus",
+            "title": "Alltagssexismus: verstehen, um zu handeln",
+            "desc": "Was Alltagssexismus ist und warum er unbemerkt bleibt, seine drei Formen (verdeckt, wohlwollend, feindselig), der rechtliche Rahmen und Zeit für den Austausch mit dem Saal.",
+            "dur": "1 Std.",
+            "aud": "Das gesamte Unternehmen"
+          },
+          {
+            "tag": "Frauengesundheit",
+            "title": "Tabus rund um die Frauengesundheit abbauen",
+            "desc": "Endometriose, hormonelle Umstellungen, Wechseljahre, unsichtbare Behinderungen: Orientierung, um darüber zu sprechen und Unterstützung zu finden, unter Wahrung der Privatsphäre.",
+            "dur": "1 Std., Austausch inbegriffen",
+            "aud": "Beschäftigte, Führungskräfte"
+          },
+          {
+            "tag": "Psychische Gesundheit · Behinderung",
+            "title": "Unsichtbare Behinderungen & psychische Gesundheit: Frauen unter dem Radar",
+            "desc": "Warum manche Schwierigkeiten bei Frauen seltener erkannt werden, und welche Folgen das bei der Arbeit hat.",
+            "dur": "1 Std. bis 1 Std. 30 Min.",
+            "aud": "Beschäftigte, Führungskräfte, HR"
+          },
+          {
+            "tag": "Elternschaft",
+            "title": "Elternschaft in ihrer Vielfalt",
+            "desc": "Kinderwunschbehandlung, Adoption, Co-Elternschaft, Patchworkfamilien, perinatale Trauer, Rolle der Väter: die Vielfalt der Lebenswege und die richtigen Reflexe im Alltag.",
+            "dur": "1 Std., Austausch inbegriffen",
+            "aud": "Beschäftigte, Führungskräfte, HR"
+          },
+          {
+            "tag": "Work-Life-Balance",
+            "title": "Work-Life-Balance",
+            "desc": "Homeoffice, Rückkehr aus dem Mutterschaftsurlaub, Rolle als pflegende Angehörige, Mental Load: Grenzen setzen und die eigenen Rechte kennen.",
+            "dur": "1 Std.",
+            "aud": "Alle Beschäftigten"
+          },
+          {
+            "tag": "Karrieren & Führung",
+            "title": "Weibliche Führung: den eigenen Platz einnehmen",
+            "desc": "Was den Zugang von Frauen zu Verantwortung bremst und wie sich diese Hindernisse abbauen lassen.",
+            "dur": "1 Std. bis 1 Std. 30 Min.",
+            "aud": "Alle Beschäftigten"
+          },
+          {
+            "tag": "Karrieren & Führung",
+            "title": "Gleichstellung von Frauen und Männern: Welcher Platz für die Männer?",
+            "desc": "Gleichstellung zu einem gemeinsamen Projekt machen, getragen von Frauen wie von Männern, ohne Schuldzuweisung.",
+            "dur": "1 Std. bis 1 Std. 30 Min.",
+            "aud": "Beschäftigte, Führungskräfte, Geschäftsleitung"
+          },
+          {
+            "tag": "Karrieren & Führung",
+            "title": "Unbewusste Vorurteile: Entscheiden wir wirklich objektiv?",
+            "desc": "Die Automatismen, die Recruiting, Beurteilung, Beförderung und die Vergabe von Chancen beeinflussen.",
+            "dur": "1 Std. bis 1 Std. 30 Min.",
+            "aud": "Führungskräfte, HR, Geschäftsleitung"
+          },
+          {
+            "tag": "Karrieren & Führung",
+            "title": "Finanzielle Unabhängigkeit: was sich schon heute entscheidet",
+            "desc": "Teilzeit, Auszeiten, Trennung: was die eigene Laufbahn und die künftige Rente belastet und an wen man sich wenden kann.",
+            "dur": "1 Std.",
+            "aud": "Alle Beschäftigten"
+          }
+        ],
+        "custom": {
+          "tag": "Individuell",
+          "title": "Ihr Thema, Ihre Veranstaltung",
+          "desc": "Lebensqualität am Arbeitsplatz, Behinderung und Inklusion, Frauengesundheit bei der Arbeit, Gleichstellung in Ihrer Branche: Wir bauen den Vortrag rund um Ihre Themen auf.",
+          "cta": "Sprechen Sie uns an →"
+        }
+      },
+      "part": {
+        "h2": "Ein Vortrag, der zum Mitmachen einlädt",
+        "items": [
+          "Interaktive Quiz, um die eigene Wahrnehmung zu testen und manche Vorurteile abzubauen",
+          "Live-Umfragen und Austausch mit den Teilnehmenden",
+          "Situationen, inspiriert von tatsächlich in Unternehmen erlebten Ereignissen",
+          "Zeit für den Austausch mit dem Saal",
+          "Handlungshebel, die sich direkt in den Alltag übertragen lassen"
+        ]
+      },
+      "practical": {
+        "h2": "In der Praxis",
+        "rows": [
+          "<b>Dauer:</b> 1 Std. bis 1 Std. 30 Min., Austausch inbegriffen",
+          "<b>Format:</b> vor Ort, remote, hybrid oder als Webinar",
+          "<b>Mehrere Standorte:</b> live an mehreren Standorten oder im Homeoffice verfolgt",
+          "<b>Anlässe:</b> 8. März, 25. Januar, SEEPH (Europäische Woche für die Beschäftigung von Menschen mit Behinderung), Führungsklausur, Tagung, Netzwerk- oder Kundenveranstaltung",
+          "<b>Preis:</b> auf Anfrage"
+        ],
+        "lastLabel": "Thementag:",
+        "lastPre": " ein Vortrag am Vormittag, dann Spiele oder eine ",
+        "lastLink": "Schulung",
+        "lastPost": " am Nachmittag."
+      },
+      "cta": {
+        "h2": "Gestalten wir gemeinsam <span class='it'>Ihren Vortrag</span>",
+        "p": "Thema, Format, Anzahl der Standorte: Jeder Vortrag passt sich Ihrer Organisation und Ihrer Veranstaltung an.",
+        "btn1": "30 Min. Austausch buchen",
+        "btn2": "Schulungen ansehen"
+      }
+    },
+    "ressources": {
+      "st": "Ressourcen",
+      "h1": "Verstehen, messen, <span class='it v'>handeln</span>",
+      "lead": "Analysen, Methoden und Werkzeuge, um die berufliche Gleichstellung von Frauen und Männern in Ihrer Organisation voranzubringen.",
+      "navAria": "Abschnitte der Seite",
+      "chips": [
+        "Presse",
+        "Artikel",
+        "Leitfaden Elternschaft",
+        "IPEP®"
+      ],
+      "press": {
+        "st": "Presse und Podcasts",
+        "h2": "Sie sprechen <span class='it v'>über WEL</span>",
+        "items": [
+          {
+            "alt": "Ouest-France",
+            "tag": "Artikel",
+            "title": "„Ab diesem Donnerstag werden die Französinnen nicht mehr bezahlt“: ein Label aus Nantes für Entgeltgleichheit im Unternehmen",
+            "src": "Ouest-France · 19. November 2026",
+            "more": "Artikel lesen ↗"
+          },
+          {
+            "alt": "Le Parisien Étudiant",
+            "tag": "Vortrag",
+            "title": "Vortrag von Eugénie Druart: Geschlechtergleichstellung im Unternehmen und das Women Equity Label",
+            "src": "Le Parisien Étudiant · Audencia, Nantes",
+            "more": "Ankündigung ansehen ↗"
+          },
+          {
+            "alt": "Spotify",
+            "brand": "HeForShe Audencia",
+            "tag": "Podcast",
+            "title": "Geschlechtergleichstellung bei der Arbeit: Wir sehen uns 2167, mit Eugénie Druart",
+            "src": "Podcast HeForShe Audencia",
+            "more": "Auf Spotify anhören ↗",
+            "more2": "Weitere Plattformen ↗"
+          }
+        ]
+      },
+      "articles": {
+        "st": "Unsere Artikel",
+        "h2": "Analysen und <span class='it v'>Methoden</span>",
+        "featTag": "Im Fokus · Regulierung",
+        "banner": "Sie begleiten werdende oder junge Eltern? Entdecken Sie unseren <span class='it'>Leitfaden zur Elternschaft</span> im Unternehmen.",
+        "bannerBtn": "Leitfaden entdecken"
+      },
+      "tools": {
+        "st": "Unsere Werkzeuge",
+        "h2": "Werkzeuge, um <span class='it v'>ins Handeln zu kommen</span>",
+        "items": [
+          {
+            "tag": "WEL-Leitfaden",
+            "title": "Leitfaden zur Elternschaft im Unternehmen",
+            "p": "Rechte, Verfahren und bewährte Praktiken, um jede Etappe der Elternschaft zu begleiten.",
+            "btn": "Leitfaden entdecken"
+          },
+          {
+            "tag": "WEL-Werkzeug",
+            "title": "IPEP® – Die Wahrnehmung der Gleichstellung messen",
+            "p": "Erfahren Sie, wie Ihre Teams die berufliche Gleichstellung im Alltag erleben.",
+            "btn": "IPEP® entdecken"
+          }
+        ]
+      },
+      "guide": {
+        "tag": "WEL-Leitfaden",
+        "h2": "Leitfaden zur Elternschaft im Unternehmen",
+        "p": "Kinderwunschbehandlung, Schwangerschaft, Auszeiten, Rückkehr an den Arbeitsplatz, zweiter Elternteil: Rechte, Verfahren und bewährte Praktiken, gebündelt in einem klaren Leitfaden für Beschäftigte, Führungskräfte und HR.",
+        "pts": [
+          "Rechte und Verfahren, Schritt für Schritt",
+          "Die richtigen Reflexe für Führungskräfte",
+          "Die Praktiken engagierter Unternehmen"
+        ],
+        "formTitle": "Leitfaden anfordern",
+        "submit": "Leitfaden anfordern"
+      },
+      "ipep": {
+        "tag": "WEL-Werkzeug",
+        "h2": "IPEP® – Indice de Perception de l'Égalité Professionnelle (Index der Wahrnehmung der beruflichen Gleichstellung)",
+        "p": "HR-Kennzahlen sagen nicht alles: Mit einem kurzen, anonymen Fragebogen misst der IPEP®, wie Ihre Teams Gleichstellung im Alltag erleben.",
+        "pts": [
+          "Kurzer, anonymer Fragebogen",
+          "Ergebnisse nach Dimension aufbereitet",
+          "Nachverfolgung von Jahr zu Jahr"
+        ],
+        "formTitle": "Den IPEP® in meiner Organisation einführen",
+        "submit": "Präsentation anfragen"
+      },
+      "form": {
+        "firstName": "Vorname",
+        "lastName": "Nachname",
+        "company": "Unternehmen",
+        "role": "Funktion",
+        "email": "Geschäftliche E-Mail-Adresse",
+        "headcount": "Beschäftigtenzahl",
+        "optional": "(optional)",
+        "select": "Auswählen",
+        "headcounts": [
+          "Weniger als 50",
+          "50 bis 249",
+          "250 bis 999",
+          "1 000 und mehr"
+        ],
+        "consentPre": "Ich bin damit einverstanden, dass WEL meine Kontaktdaten zur Beantwortung meiner Anfrage verwendet, gemäß der ",
+        "consentLink": "Datenschutzerklärung",
+        "consentPost": "."
+      },
+      "cta": {
+        "h2": "Ist Ihre Organisation bereit für <span class='it'>das WEL-Label</span>?",
+        "p": "Wenige Fragen genügen, um zu erfahren, wo Sie in den 4 Säulen des Labels stehen.",
+        "btn1": "Meine Eignung testen",
+        "btn2": "Kontakt aufnehmen"
+      }
+    },
+    "articles": {
+      "crumb1": "Ressourcen",
+      "crumb2": "Artikel",
+      "readMore": "Artikel lesen →",
+      "also": "Lesen Sie auch",
+      "aside": {
+        "ipep": {
+          "tag": "WEL-Werkzeug",
+          "title": "IPEP® – Die Wahrnehmung der Gleichstellung messen",
+          "p": "Erfahren Sie, wie Ihre Teams die berufliche Gleichstellung im Alltag erleben.",
+          "btn": "IPEP® entdecken"
+        },
+        "guide": {
+          "tag": "WEL-Leitfaden",
+          "title": "Leitfaden zur Elternschaft im Unternehmen",
+          "p": "Rechte, Verfahren und bewährte Praktiken, um jede Etappe der Elternschaft zu begleiten.",
+          "btn": "Leitfaden entdecken"
+        },
+        "qTitle": "Eine Frage zu diesem Thema?",
+        "qP": "Sprechen wir 30 Minuten über Ihre Situation.",
+        "qBtn": "30 Min. Austausch buchen"
+      },
+      "items": {
+        "directive-transparence-salariale": {
+          "tag": "Regulierung",
+          "title": "Entgelttransparenz: was die europäische Richtlinie für Ihr Unternehmen ändern wird",
+          "desc": "Gesetzentwurf Nr. 944, Ende des Index égalité (des in Frankreich verpflichtenden Gleichstellungsindex), sieben Indikatoren, Auskunftsrecht: der Stand der Entgelttransparenz und die Arbeiten, die jetzt anzustoßen sind.",
+          "alt": "HR-Verantwortliche analysiert eine Vergütungstabelle",
+          "read": "6 Min. · 16. November 2026",
+          "page": {
+            "lead": "Gesetzentwurf Nr. 944, Ende des Index égalité (des in Frankreich verpflichtenden Gleichstellungsindex), sieben Indikatoren, Auskunftsrecht: der Stand der Entgelttransparenz und die Arbeiten, die jetzt anzustoßen sind.",
+            "meta": "6 Min. Lesezeit · 16. November 2026",
+            "body": "<p>Die europäische Richtlinie zur Entgelttransparenz hätte in Frankreich ab dem 7. Juni 2026 gelten sollen. Das ist noch nicht der Fall: Der Gesetzentwurf zur Umsetzung wartet auf seine Prüfung im Parlament. Sein Inhalt ist dennoch bekannt, und er verändert grundlegend die Art und Weise, wie Unternehmen die Entgeltunterschiede zwischen Frauen und Männern messen, begründen und korrigieren müssen.</p>\n<p>Hier erfahren Sie, was Sie wissen müssen und welche Arbeiten Sie schon jetzt anstoßen sollten.</p>\n<h2>Wo steht die Umsetzung?</h2>\n<ul>\n<li><strong>10. Mai 2023</strong>: Verabschiedung der Richtlinie (EU) 2023/970 zur Entgeltgleichheit durch Transparenz.</li>\n<li><strong>7. Juni 2026</strong>: Umsetzungsfrist, die Frankreich nicht eingehalten hat.</li>\n<li><strong>10. September 2026</strong>: Der Gesetzentwurf Nr. 944 wird im Ministerrat vorgestellt und im beschleunigten Verfahren im Senat eingebracht.</li>\n<li><strong>Mitte November 2026</strong>: Der Text wird an den Sozialausschuss des Senats überwiesen, ohne festgelegten Prüfungstermin. Die Regierung spricht von einer Abstimmung im Senat Ende 2026 oder Anfang 2027, bevor der Text in die Nationalversammlung geht.</li>\n</ul>\n<p><strong>Es ist also noch keine Bestimmung anwendbar.</strong> Der Zeitplan bleibt jedoch eng, da die Präsidentschaftswahl 2027 das parlamentarische Zeitfenster verkleinert: Es ist besser, sich unverzüglich vorzubereiten.</p>\n<h2>Was ab der Veröffentlichung des Gesetzes gelten würde</h2>\n<p>Mehrere Maßnahmen würden am Tag nach der Veröffentlichung im Journal officiel in Kraft treten, unabhängig von der Unternehmensgröße:</p>\n<ul>\n<li><strong>Transparenz bei der Einstellung</strong>: Die Vergütung oder ihre Spanne muss in der Stellenanzeige stehen oder vor dem Gespräch schriftlich mitgeteilt werden.</li>\n<li><strong>Ende der Fragen zur Gehaltshistorie</strong>: Es wird nicht mehr möglich sein, Bewerbende nach ihrer früheren Vergütung zu fragen.</li>\n<li><strong>Abschaffung der Klauseln zur Gehaltsvertraulichkeit</strong>: Beschäftigte dürfen frei über ihre Vergütung sprechen.</li>\n<li><strong>Umkehr der Beweislast</strong>: Im Streitfall obliegt es dem Arbeitgeber nachzuweisen, dass keine Entgeltdiskriminierung vorliegt.</li>\n</ul>\n<p>Die übrigen Pflichten (Indikatoren, Auskunftsrecht, Korrektur der Unterschiede) würden in einem zweiten Schritt folgen, nach einem Zeitplan, der vom Datum der Abstimmung und von den Durchführungsverordnungen abhängt.</p>\n<h2>Ein Auskunftsrecht für alle Beschäftigten</h2>\n<p>Das ist eine der konkretesten Neuerungen für die HR-Teams. Alle Beschäftigten können schriftlich Auskunft über ihre Vergütungshöhe und über die durchschnittlichen, nach Geschlecht aufgeschlüsselten Vergütungshöhen der Personen verlangen, die die gleiche oder eine gleichwertige Arbeit verrichten. Der Arbeitgeber muss innerhalb einer geregelten Frist antworten und die Beschäftigten jedes Jahr über dieses Recht informieren.</p>\n<p>Anders gesagt: Die Frage „Werde ich so bezahlt wie meine Kollegen?“ bleibt nicht länger unbeantwortet.</p>\n<h2>Das Ende des Index égalité, wie wir ihn kennen</h2>\n<p>Der seit 2019 bestehende Index de l'égalité professionnelle (der in Frankreich verpflichtende Gleichstellungsindex) und seine Note von 100 würden für die Meldung 2027 beibehalten. <strong>Anschließend würden sie sieben Indikatoren weichen</strong>, die direkt aus der Richtlinie stammen und ab 2028 angekündigt sind:</p>\n<ol>\n<li>der durchschnittliche Entgeltunterschied zwischen Frauen und Männern;</li>\n<li>der mediane Entgeltunterschied;</li>\n<li>der durchschnittliche Unterschied bei den variablen oder ergänzenden Bestandteilen (Prämien, Boni …);</li>\n<li>der mediane Unterschied bei denselben Bestandteilen;</li>\n<li>der Anteil der Frauen und der Männer, die diese erhalten;</li>\n<li>die Verteilung von Frauen und Männern nach Vergütungsquartil;</li>\n<li><strong>der Entgeltunterschied nach Kategorie von Beschäftigten, die gleiche oder gleichwertige Arbeit verrichten.</strong></li>\n</ol>\n<p>Die Schwelle der Verpflichtung bleibt unverändert: Der Gesetzentwurf behält die Pflicht ab <strong>50 Beschäftigten</strong> bei, während die Richtlinie sie erst ab 100 vorschrieb. Ab 100 Beschäftigten würde der CSE (Comité social et économique, die französische Arbeitnehmervertretung) in jedem Schritt konsultiert.</p>\n<p>Der siebte Indikator ist mit Abstand der anspruchsvollste. Er setzt voraus, <strong>die Stellen nach „gleichem Wert“ einzustufen</strong>, das heißt, unterschiedliche Positionen anhand objektiver Kriterien zu vergleichen: Kompetenzen, Verantwortung, Belastungen und Arbeitsbedingungen. Eine Übung, die die meisten Unternehmen noch nie durchgeführt haben.</p>\n<h2>Begründen, dann korrigieren</h2>\n<p>Die eigentliche Veränderung liegt nicht in der Veröffentlichung der Zahlen, sondern in der Pflicht, <strong>die Unterschiede zu begründen</strong>, und zwar anhand objektiver und nicht sexistischer Kriterien, und sie dann zu <strong>korrigieren</strong>. Ist ein Unterschied von mindestens 5 % innerhalb derselben Kategorie nicht begründet (das ist die von der Richtlinie festgelegte Schwelle), würde eine gemeinsame Bewertung mit der Arbeitnehmervertretung ausgelöst.</p>\n<p>Eine gute Note im Index wird also nicht mehr ausreichen: Man muss Stelle für Stelle erklären können, warum zwei Personen, die eine gleichwertige Arbeit ausüben, nicht die gleiche Vergütung erhalten.</p>\n<h2>Sechs Arbeiten, die jetzt anzugehen sind</h2>\n<ol>\n<li><strong>Die Stellen kartieren</strong> und nach Kategorien gleichen Werts gruppieren. Das ist die langwierigste Arbeit: Es lohnt sich, sie vor der Abstimmung über das Gesetz zu beginnen.</li>\n<li><strong>Die Lohndaten verlässlich machen</strong> (DSN, SIRH): Grundvergütung, variabler Anteil, Zusatzleistungen, Teilzeit.</li>\n<li><strong>Die sieben Indikatoren probeweise berechnen</strong>, um die Unterschiede zu erkennen, bevor sie öffentlich werden.</li>\n<li><strong>Die Kriterien formalisieren</strong>, nach denen Gehälter, Erhöhungen und Beförderungen festgelegt werden.</li>\n<li><strong>Führungskräfte und Recruiting vorbereiten</strong>, eine Spanne anzugeben und Auskunftsersuchen der Beschäftigten zu beantworten.</li>\n<li><strong>Über die Gehälter hinausschauen.</strong> Entgeltunterschiede sind oft das Symptom anderer Ungleichheiten: Zugang zu Beförderungen, Teilzeit, Rückkehr aus dem Mutterschaftsurlaub, gläserne Decke. Genau hier macht ein Aktionsplan den Unterschied, zum Beispiel in Ihrer <a href=\"/ressources/accord-egalite-professionnelle\">Vereinbarung zur beruflichen Gleichstellung</a>.</li>\n</ol>\n<h2>Wie WEL Ihnen helfen kann</h2>\n<p>Sich auf die Entgelttransparenz vorzubereiten erfordert vor allem Methode und Vermittlung. WEL – Women Equity Label begleitet Unternehmen in jedem Schritt:</p>\n<ul>\n<li><strong>Beratungsprojekt</strong>: Vorbereitung auf die Compliance, Diagnose der Entgeltunterschiede und Aktionsplan, um sie zu korrigieren.</li>\n<li><strong>Schulungen</strong>: Führungskräfte und Recruiting darauf vorbereiten, eine Gehaltsspanne anzugeben und Auskunftsersuchen der Beschäftigten zu beantworten, zum Beispiel mit den Formaten „Gleichstellung führen“ oder „Karriere: bei gleichen Kompetenzen gleiche Chancen?“.</li>\n<li><strong>Label</strong>, für Organisationen, die über die Compliance hinausgehen und ihr Engagement anerkennen lassen wollen: siehe unseren Leitfaden zur <a href=\"/ressources/label-egalite-femmes-hommes\">Wahl eines Labels für berufliche Gleichstellung</a>.</li>\n</ul>\n<p><strong><a href=\"/\">Unsere Angebote entdecken →</a></strong> · <strong><a href=\"/contact\">Kontakt aufnehmen →</a></strong></p>\n<h2>Häufige Fragen</h2>\n<p><strong>Ist das Gesetz zur Entgelttransparenz bereits anwendbar?</strong><br />\nNein. Der Gesetzentwurf Nr. 944 wurde am 10. September 2026 im Senat eingebracht. Er muss noch von beiden Kammern geprüft werden und kann sich ändern.</p>\n<p><strong>Ab wann muss das Gehalt in Stellenanzeigen angegeben werden?</strong><br />\nLaut Gesetzentwurf ab dem Tag nach der Veröffentlichung des Gesetzes im Journal officiel, für alle Arbeitgeber. Die Vergütung oder ihre Spanne kann auch vor dem Gespräch schriftlich mitgeteilt werden.</p>\n<p><strong>Wann verschwindet der Index égalité?</strong><br />\nNach dem Entwurf der Regierung würde der Index für die Meldung 2027 beibehalten und ab 2028 durch sieben neue Indikatoren ersetzt, vorbehaltlich der Verabschiedung des Gesetzes.</p>\n<p><strong>Ist ein Unternehmen mit 60 Beschäftigten betroffen?</strong><br />\nJa. Der Gesetzentwurf behält die Schwelle von 50 Beschäftigten für die Indikatoren bei. Die für die Einstellung geltenden Regeln (Gehaltsspanne, Gehaltshistorie) würden alle Arbeitgeber betreffen.</p>\n<p><strong>Was versteht man unter „gleichwertiger Arbeit“?</strong><br />\nZwei unterschiedliche Positionen können gleichwertig sein, wenn sie ein vergleichbares Maß an Kompetenzen, Verantwortung und Belastungen erfordern, unter ähnlichen Arbeitsbedingungen. Das ist zum Beispiel bei einem überwiegend von Frauen und einem überwiegend von Männern ausgeübten Beruf auf gleichem Niveau der Fall.</p>\n<p><em>Artikel aktualisiert am 16. November 2026. Quellen: Richtlinie (EU) 2023/970; Gesetzgebungsdossier zum Gesetzentwurf Nr. 944 (Senat); service-public.gouv.fr.</em></p>"
+          }
+        },
+        "accord-egalite-professionnelle": {
+          "tag": "Methode",
+          "title": "Vereinbarung zur beruflichen Gleichstellung: wie man sie verhandelt, erneuert und mit Leben füllt",
+          "desc": "Pflichten, Handlungsfelder, Laufzeit, Aktionsplan, Strafzahlung von 1 %: die Methode, um eine erste Gleichstellungsvereinbarung zu verhandeln oder ihre Erneuerung erfolgreich zu gestalten.",
+          "alt": "Teambesprechung an einem Tisch",
+          "read": "6 Min. · 16. November 2026",
+          "page": {
+            "lead": "Pflichten, Handlungsfelder, Laufzeit, Aktionsplan, Strafzahlung von 1 %: die Methode, um eine erste Gleichstellungsvereinbarung zu verhandeln oder ihre Erneuerung erfolgreich zu gestalten.",
+            "meta": "6 Min. Lesezeit · 16. November 2026",
+            "body": "<p>Für viele Unternehmen beschränkt sich die Vereinbarung zur beruflichen Gleichstellung auf eine rechtliche Frist: ein Text, der alle drei oder vier Jahre zu erneuern ist und oft von einer Fassung zur nächsten übernommen wird. Damit bleibt ihr Potenzial ungenutzt. Gut aufgebaut ist die Vereinbarung das strukturierendste Instrument einer Gleichstellungspolitik: Sie verpflichtet die Unternehmensleitung, bindet die Sozialpartner ein und gibt einen messbaren Kurs vor.</p>\n<p>Ob Sie Ihre erste Vereinbarung verhandeln oder die vorherige ausläuft: Hier sind die Regeln, die Sie kennen sollten, und die Methode, um daraus einen Hebel für Fortschritt zu machen.</p>\n<h2>Wer ist betroffen?</h2>\n<p>Jedes Unternehmen mit mindestens <strong>50 Beschäftigten</strong> muss durch eine Vereinbarung zur beruflichen Gleichstellung von Frauen und Männern oder ersatzweise durch einen vom Arbeitgeber aufgestellten Aktionsplan abgedeckt sein.</p>\n<ul>\n<li><strong>Gibt es einen Gewerkschaftsdelegierten</strong>, muss der Arbeitgeber die Verhandlung aufnehmen. Das Gesetz verpflichtet zum Verhandeln, nicht zum Abschluss: Scheitert die Verhandlung, beschließt der Arbeitgeber einen einseitigen Aktionsplan. In Unternehmen mit mindestens 300 Beschäftigten muss das Scheitern durch ein Protokoll über die Nichteinigung belegt werden.</li>\n<li><strong>Gibt es keinen Gewerkschaftsdelegierten</strong>, stellt der Arbeitgeber direkt einen Aktionsplan auf.</li>\n</ul>\n<p>Fehlt sowohl eine Vereinbarung als auch ein Aktionsplan, drohen dem Unternehmen eine <strong>Strafzahlung von bis zu 1 % der Lohnsumme</strong> (Artikel L2242-8 des Code du travail, des französischen Arbeitsgesetzbuchs).</p>\n<h2>Was die Vereinbarung enthalten muss</h2>\n<h3>Eine gemeinsame Diagnose</h3>\n<p>Die Verhandlung stützt sich auf die Indikatoren der Datenbank für wirtschaftliche, soziale und ökologische Daten (BDESE, base de données économiques, sociales et environnementales, in Frankreich vorgeschrieben): Beschäftigtenzahlen, Vergütungen, Beförderungen, Weiterbildung, Teilzeit, Arbeitsbedingungen, nach Geschlecht aufgeschlüsselt. Die Ergebnisse des Index égalité (des in Frankreich verpflichtenden Gleichstellungsindex) haben dort selbstverständlich ihren Platz.</p>\n<h3>Handlungsfelder</h3>\n<p>Die Vereinbarung legt Fortschrittsziele und Maßnahmen in mehreren Feldern fest, darunter: Einstellung, Weiterbildung, beruflicher Aufstieg, Qualifikation, Einstufung, Arbeitsbedingungen, Gesundheit und Sicherheit am Arbeitsplatz, tatsächliche Vergütung und Vereinbarkeit von Berufs- und Privatleben.</p>\n<ul>\n<li><strong>Weniger als 300 Beschäftigte</strong>: mindestens <strong>drei</strong> Handlungsfelder.</li>\n<li><strong>300 Beschäftigte und mehr</strong>: mindestens <strong>vier</strong> Handlungsfelder.</li>\n<li><strong>Die tatsächliche Vergütung ist Pflicht</strong> unter den gewählten Feldern.</li>\n</ul>\n<h3>Bezifferte Ziele und Indikatoren</h3>\n<p>Jedes Feld wird in Fortschrittsziele, konkrete Maßnahmen und bezifferte Indikatoren zur Nachverfolgung übersetzt. Liegt der Index égalité unter 85 Punkten, muss die Vereinbarung außerdem Fortschrittsziele für jeden seiner Indikatoren festlegen; unter 75 Punkten muss sie die geeigneten Korrekturmaßnahmen vorsehen.</p>\n<h2>Laufzeit und Turnus</h2>\n<p>Standardmäßig findet die Verhandlung über die berufliche Gleichstellung jährlich statt. Eine <strong>Methodenvereinbarung</strong> erlaubt es, den Turnus anzupassen, <strong>höchstens auf vier Jahre</strong>. In der Praxis werden die meisten Gleichstellungsvereinbarungen für drei oder vier Jahre geschlossen.</p>\n<p>Der einseitige Aktionsplan hingegen gilt jährlich (Artikel L2242-3 des Code du travail): ein weiteres Argument für den Verhandlungsweg, der mehr Stabilität bietet.</p>\n<p>Nach der Unterzeichnung muss die Vereinbarung, ebenso wie der Aktionsplan, <strong>auf der Plattform TéléAccords hinterlegt werden</strong>.</p>\n<h2>Eine erste Vereinbarung verhandeln: die Methode in fünf Schritten</h2>\n<p><strong>1. Die Diagnose erstellen.</strong> Tragen Sie die Daten der BDESE zusammen, analysieren Sie die Unterschiede und ergänzen Sie die Zahlen um einen Blick auf die Praktiken: wie über Beförderungen entschieden wird, wie die Rückkehr aus dem Mutterschaftsurlaub verläuft, wer Zugang zu Positionen mit Verantwortung hat. Ein Blick von außen hilft oft, die Situation zu objektivieren.</p>\n<p><strong>2. Eine Methodenvereinbarung treffen.</strong> Sitzungskalender, den Gewerkschaften übermittelte Informationen, Turnus der Verhandlung: Die Spielregeln vorab zu klären erleichtert den Austausch.</p>\n<p><strong>3. Felder wählen, die zählen.</strong> Die Felder müssen sich aus der Diagnose ergeben und nicht aus einer Mustervorlage. Besser vier wirklich bearbeitete Felder als acht nur der Form halber abgehakte.</p>\n<p><strong>4. Erreichbare, aber ehrgeizige Ziele festlegen.</strong> Ein nützliches Ziel ist beziffert, terminiert und mit einem Indikator versehen: den Frauenanteil in der Geschäftsleitung in drei Jahren von 22 % auf 35 % erhöhen, allen Arbeitnehmerinnen, die aus dem Mutterschaftsurlaub zurückkehren, ein Gespräch und eine Gehaltsanpassung mindestens in Höhe des Durchschnitts garantieren, alle Führungskräfte in der Prävention von Sexismus schulen.</p>\n<p><strong>5. Die Nachverfolgung vorsehen.</strong> Ein Begleitausschuss, eine dem CSE (Comité social et économique, der französischen Arbeitnehmervertretung) vorgelegte Jahresbilanz, aktualisierte Indikatoren: Ohne Steuerung bleibt eine Vereinbarung toter Buchstabe.</p>\n<h2>Eine Vereinbarung erneuern: einen Neuanfang daraus machen</h2>\n<p>Die Erneuerung ist der ideale Zeitpunkt, um den zurückgelegten Weg zu messen und das Ambitionsniveau anzuheben. Einige Reflexe:</p>\n<ul>\n<li><strong>Die Bilanz der vorherigen Vereinbarung ziehen</strong>: Welche Ziele wurden erreicht, welche nicht, und warum? Diese Bilanz ist der Ausgangspunkt der neuen Verhandlung.</li>\n<li><strong>Die Diagnose aktualisieren</strong>: Die Unterschiede können sich verlagert haben, zum Beispiel von der Einstellung zu den Beförderungen oder von der Grundvergütung zum variablen Anteil.</li>\n<li><strong>Wirkungslose Maßnahmen streichen</strong> und diejenigen beibehalten, die sich bewährt haben, und sie vertiefen.</li>\n<li><strong>Neue Themen aufnehmen</strong>: Prävention von Sexismus sowie sexistischer und sexueller Gewalt, Elternschaft und Auszeit des zweiten Elternteils, <a href=\"/ressources/sante-mentale-femmes-travail\">Frauengesundheit bei der Arbeit</a> (psychische Gesundheit, Endometriose, Wechseljahre), Pflege von Angehörigen.</li>\n<li><strong>Die Entgelttransparenz vorwegnehmen</strong>: Der Gesetzentwurf zur Umsetzung der europäischen Richtlinie, der derzeit im Parlament geprüft wird, sieht vor, den Index durch sieben neue Indikatoren zu ersetzen und vorzuschreiben, Entgeltunterschiede zwischen gleichwertigen Stellen zu begründen und dann zu korrigieren. Für eine 2027 erneuerte Vereinbarung lohnt es sich, diese Arbeit schon jetzt vorzubereiten. <a href=\"/ressources/directive-transparence-salariale\">Unsere Analyse lesen →</a></li>\n</ul>\n<p><strong>Achtung vor kontraproduktiven Effekten.</strong> Eine schlecht erklärte Maßnahme, etwa bezifferte Ziele, die als ungerecht empfunden werden, oder ein Programm, das als „Frauen vorbehalten“ präsentiert wird, kann Widerstände hervorrufen. Männer einzubinden, den Sinn des Vorgehens zu erläutern und das Empfinden der Teams zu messen, zum Beispiel mit dem <a href=\"/ressources#ipep\">IPEP® WEL</a>, hilft, ihnen vorzubeugen.</p>\n<h2>Wie WEL Ihnen helfen kann</h2>\n<p>WEL – Women Equity Label begleitet Unternehmen, die ihre Vereinbarung vorbereiten oder erneuern:</p>\n<ul>\n<li><strong>Beratungsprojekt</strong>: Diagnose der Situation, Wahl der Handlungsfelder, Ziele und Indikatoren, Aktionsplan zur Aufnahme in die Vereinbarung.</li>\n<li><strong>Schulungen und Workshops</strong>: Unternehmensleitung, Führungskräfte und Arbeitnehmervertretung mitnehmen, um die Vereinbarung nach der Unterzeichnung mit Leben zu füllen, zum Beispiel mit den Formaten „Gleichstellung führen“, „Unbewusste Vorurteile“ oder „Alltagssexismus“.</li>\n<li><strong>Label</strong>, wenn Sie Ihr Engagement anschließend anerkennen lassen möchten.</li>\n</ul>\n<p><strong><a href=\"/\">Unsere Angebote entdecken →</a></strong> · <strong><a href=\"/contact\">Kontakt aufnehmen →</a></strong></p>\n<h2>Häufige Fragen</h2>\n<p><strong>Was ist der Unterschied zwischen einer Vereinbarung und einem Gleichstellungs-Aktionsplan?</strong><br />\nDie Vereinbarung wird mit den repräsentativen Gewerkschaften verhandelt und unterzeichnet. Der Aktionsplan wird vom Arbeitgeber einseitig aufgestellt, wenn es keinen Gewerkschaftsdelegierten gibt oder die Verhandlung gescheitert ist. Beide müssen Ziele, Maßnahmen und bezifferte Indikatoren enthalten.</p>\n<p><strong>Wie lange gilt eine Gleichstellungsvereinbarung?</strong><br />\nDer Turnus der Verhandlung kann durch eine Methodenvereinbarung auf bis zu vier Jahre ausgedehnt werden. In der Praxis werden die Vereinbarungen in der Regel für drei oder vier Jahre geschlossen. Der einseitige Aktionsplan gilt dagegen jährlich.</p>\n<p><strong>Kann die Gleichstellungsvereinbarung mit der Vereinbarung zu Lebensqualität und Arbeitsbedingungen (QVCT) zusammengelegt werden?</strong><br />\nJa. Der Code du travail ordnet die berufliche Gleichstellung und die Lebensqualität und Arbeitsbedingungen demselben Block der Pflichtverhandlung zu (Artikel L2242-1). Eine einzige Vereinbarung ist möglich, sofern sie die für die Gleichstellung geforderten Handlungsfelder, Ziele und Indikatoren tatsächlich enthält.</p>\n<p><strong>Was riskiert ein Unternehmen ohne Vereinbarung und ohne Aktionsplan?</strong><br />\nEine von der Verwaltung verhängte Strafzahlung von bis zu 1 % der Lohnsumme sowie ein Imagerisiko bei Beschäftigten, Bewerbenden und Kunden.</p>\n<p><strong>Wann sollte man mit der Vorbereitung der Erneuerung beginnen?</strong><br />\nIdealerweise sechs Monate vor Ablauf, um die Bilanz der laufenden Vereinbarung zu ziehen, die Diagnose zu aktualisieren und die Verhandlung in Ruhe zu führen.</p>\n<p><em>Artikel aktualisiert am 16. November 2026. Quellen: Code du travail (Artikel L2242-1 ff.); DREETS.</em></p>"
+          }
+        },
+        "label-egalite-femmes-hommes": {
+          "tag": "Labels & Zertifizierungen",
+          "title": "Gleichstellungslabel: den passenden Referenzrahmen für Ihre Organisation wählen",
+          "desc": "WEL, Label Égalité AFNOR, GEEIS, EDGE: Geltungsbereich, Anforderungen, Laufzeit, Ergebnisse. Die Kriterien, um das passende Gleichstellungslabel zu wählen.",
+          "alt": "Zwei Teammitglieder in einem hellen Großraumbüro",
+          "read": "6 Min. · 16. November 2026",
+          "page": {
+            "lead": "WEL, Label Égalité AFNOR, GEEIS, EDGE: Geltungsbereich, Anforderungen, Laufzeit, Ergebnisse. Die Kriterien, um das passende Gleichstellungslabel zu wählen.",
+            "meta": "6 Min. Lesezeit · 16. November 2026",
+            "body": "<p>Sich zertifizieren zu lassen heißt, die eigene Politik der beruflichen Gleichstellung dem Blick eines unabhängigen Dritten zu unterziehen und dafür Anerkennung zu erhalten. Das Vorgehen stärkt die Arbeitgebermarke, verleiht Antworten auf Ausschreibungen Glaubwürdigkeit und gibt Investoren Sicherheit. Vor allem ist es ein starker Hebel zur Strukturierung.</p>\n<p>Allerdings muss man den richtigen Referenzrahmen wählen. Die bestehenden Labels unterscheiden sich deutlich in ihrem Geltungsbereich, ihrem Anspruch und in dem, was sie den Teams konkret bringen.</p>\n<h2>Warum einen Zertifizierungsprozess beginnen?</h2>\n<ul>\n<li><strong>Die Situation objektivieren</strong>: Ein Blick von außen zeigt, was funktioniert und was bremst, weit über die rein regulatorischen Indikatoren hinaus.</li>\n<li><strong>Die Politik strukturieren</strong>: Das Vorgehen zwingt dazu, Verpflichtungen, Ziele und ein System zur Nachverfolgung zu formalisieren.</li>\n<li><strong>Verpflichtungen sichtbar machen</strong>: Bewerbende, Kunden und Partner erwarten inzwischen Nachweise statt Absichtserklärungen.</li>\n<li><strong>Die Regulierung vorwegnehmen</strong>: Mit der <a href=\"/ressources/directive-transparence-salariale\">europäischen Richtlinie zur Entgelttransparenz</a> müssen Unternehmen ihre Entgeltunterschiede begründen. Ein zertifiziertes Vorgehen bereitet den Boden dafür sinnvoll vor.</li>\n</ul>\n<h2>Die wichtigsten Labels und Zertifizierungen</h2>\n<h3>WEL – Women Equity Label</h3>\n<p>WEL ist ein Label, das ausschließlich der beruflichen Gleichstellung von Frauen und Männern gewidmet ist. Sein Referenzrahmen wurde von Anfang an auf europäischer Ebene konzipiert: Er stützt sich auf die Norm ISO 30415, den Standard GRI 405, die ESRS-Standards der CSRD und die Richtlinie (EU) 2023/970 zur Entgelttransparenz und bezieht zugleich die französischen Anforderungen ein (Index égalité, der in Frankreich verpflichtende Gleichstellungsindex; lois Rixain und Copé-Zimmermann, französische Gesetze über Geschlechterquoten in Führungspositionen und Verwaltungsräten). WEL begleitet Organisationen in Europa.</p>\n<p>Die Bewertung beruht auf vier Säulen: Entgeltgleichheit, Vertretung von Frauen in Entscheidungsgremien, Prävention von Sexismus und Belästigung, Work-Life-Balance. Die Diagnose wird von den WEL-Teams durchgeführt; ein unabhängiges Ethikkomitee, in dem Vertreterinnen und Vertreter aus Wissenschaft, Unternehmen und Institutionen zusammenkommen, überwacht den Referenzrahmen und garantiert seine Strenge.</p>\n<p>Seine Besonderheit liegt in seinem Zweck: <strong>WEL begnügt sich nicht damit, eine Note zu vergeben, sondern liefert eine detaillierte Diagnose und einen priorisierten Aktionsplan über drei Jahre</strong>, der so ausgelegt ist, dass die Teams ihn tatsächlich umsetzen. Das Label ist drei Jahre gültig, mit Begleitung über den gesamten Zeitraum, und beansprucht wenig Zeit aufseiten von HR.</p>\n<h3>Das Label Égalité professionnelle (AFNOR)</h3>\n<p>Es wurde 2004 auf Initiative der öffentlichen Hand geschaffen und wird von AFNOR Certification nach Stellungnahme einer Kommission vergeben, in der Vertreterinnen und Vertreter des Staates, der Arbeitnehmergewerkschaften und der Arbeitgeberverbände zusammenkommen. Es wird für vier Jahre vergeben, mit einem Folgeaudit zur Halbzeit. Es richtet sich an private wie öffentliche Arbeitgeber und kann mit dem Label Diversité kombiniert werden. Es ist das historische Label in Frankreich.</p>\n<h3>GEEIS (Arborus)</h3>\n<p>Der 2010 vom Stiftungsfonds Arborus mit Bureau Veritas Certification ins Leben gerufene Gender Equality European &amp; International Standard richtet sich vor allem an europäische und internationale Konzerne, die einen gemeinsamen Rahmen für mehrere Länder suchen. Er beruht auf einem Audit vor Ort und einer Dokumentenprüfung.</p>\n<h3>EDGE</h3>\n<p>EDGE, eine internationale Zertifizierung schweizerischen Ursprungs, die 2011 beim Weltwirtschaftsforum lanciert wurde, bewertet die Geschlechtergerechtigkeit in vier Säulen (Vertretung, Entgeltgerechtigkeit, Laufbahnen, inklusive Kultur) und nach drei aufeinanderfolgenden Stufen (Assess, Move, Lead). Sie umfasst eine Befragung der Beschäftigten und einen von der Organisation aufgestellten Aktionsplan. Sie wird von zugelassenen Zertifizierungsstellen vergeben, ist zwei Jahre gültig und bei großen internationalen Organisationen geschätzt.</p>\n<h2>Die Kriterien, die Ihre Wahl leiten sollten</h2>\n<p><strong>1. Ihr Geltungsbereich</strong><br />\nEinzelne Einheit, Konzern in mehreren Ländern, Tochtergesellschaft? Ein am europäischen Rahmen ausgerichteter Referenzrahmen ermöglicht es, mehrere Standorte einheitlich zu steuern und zugleich die nationalen Anforderungen zu erfüllen.</p>\n<p><strong>2. Was Sie von dem Vorgehen erwarten: eine Feststellung oder einen Fahrplan</strong><br />\nManche Verfahren messen vor allem einen Reifegrad. Andere, wie WEL, sind darauf angelegt, den weiteren Weg aufzuzeigen: welche Maßnahmen einzuleiten sind, in welcher Reihenfolge und mit welchen Mitteln. Der Unterschied zeigt sich in den Monaten nach der Zertifizierung.</p>\n<p><strong>3. Die Verfügbarkeit Ihrer Teams</strong><br />\nFragen Sie nach dem tatsächlichen Aufwand: Anzahl der Tage aufseiten von HR, Umfang der zu erstellenden Dokumente, Gespräche oder interne Befragung. Oft entscheidet dieses Kriterium über den Erfolg des Projekts.</p>\n<p><strong>4. Ihr Reifegrad</strong><br />\nEine Organisation, die am Anfang steht, braucht einen anspruchsvollen, aber zugänglichen Rahmen; eine bereits fortgeschrittene Organisation wird ein Verfahren suchen, das das Bestehende würdigt, ohne sie zu zwingen, bei null anzufangen.</p>\n<p><strong>5. Die Nutzung des Labels</strong><br />\nPrüfen Sie die Regeln zur Verwendung des Logos, die Gültigkeitsdauer und die vorgesehene Begleitung, um das Label intern wie extern mit Leben zu füllen.</p>\n<h2>Vergleichstabelle</h2>\n<table>\n<thead>\n<tr>\n<th></th>\n<th><strong>WEL – Women Equity Label</strong></th>\n<th>Label Égalité (AFNOR)</th>\n<th>GEEIS</th>\n<th>EDGE</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Referenzrahmen</td>\n<td><strong>Europäisch: ISO 30415, GRI 405, ESRS/CSRD, Richtlinie 2023/970 + französisches Recht</strong></td>\n<td>Nationales Lastenheft</td>\n<td>Europäischer und internationaler Standard</td>\n<td>Weltweiter Standard</td>\n</tr>\n<tr>\n<td>Geografischer Geltungsbereich</td>\n<td><strong>Europa</strong></td>\n<td>Frankreich</td>\n<td>Europäische und internationale Konzerne</td>\n<td>International</td>\n</tr>\n<tr>\n<td>Zielorganisationen</td>\n<td><strong>Unternehmen und Organisationen jeder Größe</strong></td>\n<td>Öffentliche und private Arbeitgeber</td>\n<td>Europäische und internationale Konzerne</td>\n<td>Große internationale Organisationen</td>\n</tr>\n<tr>\n<td>Bewertete Dimensionen</td>\n<td><strong>4 Säulen: Entgeltgleichheit, Entscheidungsgremien, Prävention von Sexismus, Work-Life-Balance</strong></td>\n<td>Gemäß Lastenheft</td>\n<td>Gemäß Referenzrahmen</td>\n<td>4 Säulen</td>\n</tr>\n<tr>\n<td>Ergebnisse</td>\n<td><strong>Detaillierte Diagnose + priorisierter Aktionsplan über 3 Jahre + Label</strong></td>\n<td>Label nach Audit vor Ort</td>\n<td>Label nach Audit</td>\n<td>Zertifizierung nach Stufe + von der Organisation aufgestellter Aktionsplan</td>\n</tr>\n<tr>\n<td>Gültigkeit</td>\n<td><strong>3 Jahre, mit durchgehender Begleitung</strong></td>\n<td>4 Jahre, Folgeaudit zur Halbzeit</td>\n<td>Regelmäßige Folgeaudits</td>\n<td>2 Jahre</td>\n</tr>\n<tr>\n<td>Governance</td>\n<td><strong>Diagnose durch die WEL-Teams, Referenzrahmen unter Aufsicht eines unabhängigen Ethikkomitees</strong></td>\n<td>Kommission aus Staat, Gewerkschaften und Arbeitgebern</td>\n<td>Arborus und Bureau Veritas</td>\n<td>EDGE-Stiftung und zugelassene Stellen</td>\n</tr>\n</tbody>\n</table>\n<p><em>Angaben von den Websites der Organisationen, Stand 16. November 2026; vor jeder Entscheidung bei der jeweiligen Organisation zu überprüfen.</em></p>\n<h2>Und jetzt?</h2>\n<p>Mit dem Eignungstest erfahren Sie in wenigen Minuten, ob WEL zu Ihrer Organisation passt. Wenn Sie parallel die Verhandlung Ihrer <a href=\"/ressources/accord-egalite-professionnelle\">Vereinbarung zur beruflichen Gleichstellung</a> vorbereiten, kann die Diagnose direkt in sie einfließen.</p>\n<p><strong><a href=\"/eligibilite\">Meine Eignung testen →</a></strong> · <strong><a href=\"/\">Die WEL-Methodik entdecken →</a></strong></p>\n<h2>Häufige Fragen</h2>\n<p><strong>Ist ein Gleichstellungslabel verpflichtend?</strong><br />\nNein, die Zertifizierung ist ein freiwilliger Schritt. Verpflichtend sind dagegen der Index égalité (ab 50 Beschäftigten) und künftig die Indikatoren zur Entgelttransparenz.</p>\n<p><strong>Was ist der Unterschied zwischen dem Index égalité und einem Label?</strong><br />\nDer Index ist eine regulatorische Berechnung, die sich auf Vergütung und Beförderungen konzentriert. Ein Label bewertet eine Gleichstellungspolitik in all ihren Dimensionen (Kultur, Sexismus, Elternschaft, Governance …) und lässt sie von einem Dritten anerkennen.</p>\n<p><strong>Wie lange ist ein Gleichstellungslabel gültig?</strong><br />\nDas hängt vom Verfahren ab: drei Jahre bei WEL (mit Begleitung über den gesamten Zeitraum), vier Jahre beim Label Égalité professionnelle (mit einem Folgeaudit zur Halbzeit), zwei Jahre bei EDGE.</p>\n<p><strong>Kann man mehrere Labels kombinieren?</strong><br />\nJa. Manche Organisationen verbinden ein Label mit einer internationalen Zertifizierung. Entscheidend ist, Daten und Nachweise gemeinsam zu nutzen, um doppelten Arbeitsaufwand zu vermeiden.</p>\n<p><em>Artikel aktualisiert am 16. November 2026.</em></p>"
+          }
+        },
+        "sante-mentale-femmes-travail": {
+          "tag": "Gesundheit & Lebensqualität am Arbeitsplatz",
+          "title": "Psychische Gesundheit von Frauen bei der Arbeit: die Erkenntnisse aus unserem Webinar",
+          "desc": "73 % der Frauen haben eine arbeitsbedingte psychische Störung erlebt. Ursachen, Kosten und sechs Handlungshebel: die Erkenntnisse aus dem Webinar WEL x Ça fait sens.",
+          "alt": "Lächelnde Frau im Gespräch mit einem Kollegen in der Kaffeepause",
+          "read": "9 Min. · 16. November 2026",
+          "page": {
+            "lead": "73 % der Frauen haben eine arbeitsbedingte psychische Störung erlebt. Ursachen, Kosten und sechs Handlungshebel: die Erkenntnisse aus dem Webinar WEL x Ça fait sens.",
+            "meta": "9 Min. Lesezeit · 16. November 2026",
+            "body": "<blockquote>\n<p><strong>Das Webinar in Kürze</strong><br />\n<strong>Datum</strong>: Donnerstag, 5. November 2026, von 11:30 bis 12:15 Uhr, online<br />\n<strong>Referentinnen</strong>: Eugénie Druart, CEO von WEL – Women Equity Label, und Carole Sens, Gründerin der Agentur <a href=\"https://cafaitsens.com/\" target=\"_blank\" rel=\"noopener\">Ça fait sens</a>, Behindertenbeauftragte und Trainerin<br />\n<strong>Publikum</strong>: HR, Führungskräfte, Arbeitnehmervertretung und Akteure der Prävention<br />\n<strong>Format</strong>: 45 Minuten Vortrag mit Fragen an das Publikum, gefolgt von Zeit für Austausch</p>\n</blockquote>\n<p>Am 5. November 2026 haben WEL und die Agentur Ça fait sens HR-Verantwortliche, Führungskräfte und Akteure der Prävention online zu einer noch wenig behandelten Frage zusammengebracht: Wird psychische Gesundheit bei der Arbeit auf die gleiche Weise erlebt, je nachdem, ob man eine Frau oder ein Mann ist?</p>\n<p>Das Webinar verband zwei sich ergänzende Expertisen. Eugénie Druart, CEO von WEL, arbeitet zu beruflicher Gleichstellung, zur Prävention von Sexismus sowie sexistischer und sexueller Gewalt und zur Work-Life-Balance. Carole Sens, ehemalige Behindertenbeauftragte einer internationalen Unternehmensberatung, schult heute Organisationen in der Prävention psychosozialer Risiken, in psychischer Gesundheit und unsichtbarer Behinderung.</p>\n<p>Der Zeitpunkt war alles andere als zufällig. Der Termin fand drei Tage nach der Veröffentlichung des Berichts des Haut Conseil à l'Égalité (HCE) über Geschlecht und Depression am 2. November statt. Er ging außerdem zwei Höhepunkten des Jahres voraus: der Europäischen Woche für die Beschäftigung von Menschen mit Behinderung (SEEPH) vom 16. bis 20. November und dem Internationalen Tag zur Beseitigung von Gewalt gegen Frauen am 25. November.</p>\n<p>Hier sind die wichtigsten Erkenntnisse.</p>\n<h2>Psychische Gesundheit ist mehr als die Abwesenheit von Störungen</h2>\n<p>Die Weltgesundheitsorganisation definiert psychische Gesundheit als einen Zustand des Wohlbefindens, der es jedem Menschen ermöglicht, sein Potenzial zu entfalten, die normalen Schwierigkeiten des Lebens zu bewältigen, produktiv zu arbeiten und zum Leben seiner Gemeinschaft beizutragen.</p>\n<p>Zwei Gedanken prägen diese Definition:</p>\n<ul>\n<li><strong>Psychische Gesundheit und psychische Störungen sind zwei unterschiedliche Begriffe.</strong> Eine Person, die mit einer psychischen Störung lebt, kann bei guter Begleitung psychisch gesund sein; umgekehrt kann es einem schlecht gehen, ohne dass eine Störung diagnostiziert wurde;</li>\n<li><strong>es gibt keine Gesundheit ohne psychische Gesundheit.</strong> Körper und Psyche sind eng miteinander verbunden: Rücken- oder Bauchschmerzen können Ausdruck einer beeinträchtigten psychischen Gesundheit sein, und eine angeschlagene körperliche Gesundheit drückt auf die Stimmung.</li>\n</ul>\n<h2>Frauen sind stärker exponiert</h2>\n<p>Die vorgestellten Daten sind eindeutig:</p>\n<ul>\n<li><strong>73 % der Frauen</strong> haben bereits mindestens eine arbeitsbedingte psychische Störung erlebt, gegenüber 62 % der Männer;</li>\n<li><strong>38 %</strong> waren chronischem Stress ausgesetzt, gegenüber 25 % der Männer;</li>\n<li><strong>55 %</strong> leiden unter Schlafstörungen, gegenüber 42 % der Männer;</li>\n<li><strong>25 % der Arbeitnehmerinnen</strong> geben an, in schlechter psychischer Verfassung zu sein, gegenüber 19 % der Arbeitnehmer;</li>\n<li><strong>18,2 % der Frauen</strong> haben 2024 eine ausgeprägte depressive Episode durchlebt, gegenüber 12,8 % der Männer.</li>\n</ul>\n<p><em>Quellen: Grande enquête santé mentale au travail, Ifop für moka.care, BCG und GHU Paris, Januar 2026; baromètre Santé mentale &amp; QVCT, Qualisocial x Ipsos BVA, 2026; Baromètre Santé publique France 2024, aufgegriffen vom HCE.</em></p>\n<p>Im Austausch wurde eine Nuance angesprochen: Männer sprechen weniger bereitwillig über ihre psychische Gesundheit, und ein Teil von ihnen nimmt psychische Störungen noch immer als Schwäche wahr. Diese Unterschiede bedeuten also nicht, dass es Männern gut geht; sie zeigen, dass Frauen spezifischen Risikofaktoren ausgesetzt sind.</p>\n<h2>Weit mehr soziale als biologische Ursachen</h2>\n<p>Das ist einer der wichtigsten Beiträge des HCE-Berichts: <strong>Biologische Faktoren spielen nur eine marginale Rolle</strong> im Vergleich zum sozialen, kulturellen und wirtschaftlichen Umfeld. Das „das sind die Hormone“, das in manchen Teams noch zu hören ist, hält der Analyse nicht stand.</p>\n<p>Sechs Faktoren zeichnen sich ab:</p>\n<ol>\n<li><strong>Der Mental Load</strong>: 46 % der Frauen schätzen ihn als hoch ein, gegenüber 30 % der Männer.</li>\n<li><strong>Sexuelle Gewalt</strong>: 14 % der Frauen geben an, im Laufe ihres Lebens einen sexuellen Übergriff erlitten zu haben, gegenüber 4 % der Männer.</li>\n<li><strong>Prekarität</strong>: ein um 21,8 % niedrigeres Erwerbseinkommen und 26,6 % der Frauen in Teilzeit gegenüber 9,2 % der Männer.</li>\n<li><strong>Die Pflege von Angehörigen</strong>: 60 % der pflegenden Angehörigen sind Frauen, und 36 % der pflegenden Beschäftigten weisen einen depressiven Zustand auf.</li>\n<li><strong>Geschlechternormen</strong>: Druck in Bezug auf das Aussehen, die Erwartung, eine „perfekte Mutter“ zu sein, Sexismus.</li>\n<li><strong>Verspätete Diagnosen</strong>: ADHS, Autismus, Endometriose … allesamt Erkrankungen, die bei Frauen Jahre später diagnostiziert werden.</li>\n</ol>\n<h3>Das Gewicht des Sexismus bei der Arbeit</h3>\n<p>Fast jede dritte Französin (30 %) wurde an ihrem Arbeitsplatz bereits im rechtlichen Sinne sexuell belästigt oder angegriffen (Ifop für die Fondation Jean-Jaurès und die FEPS, 2019). Angst vor Repressalien, das Gefühl verletzter Intimität, Unkenntnis der Ansprechpersonen: Darüber zu sprechen bleibt schwierig, und nur wenige Betroffene wenden sich an eine Person, die intern handeln kann.</p>\n<p>Auch der Alltagssexismus belastet, durch Anhäufung: „Sie ist zu emotional“, Unterbrechungen in Besprechungen, unangebrachte Scherze … Mit der Zeit nährt er das Hochstapler-Syndrom und zehrt an der psychischen Gesundheit.</p>\n<h3>Zu späte Diagnosen</h3>\n<p>Bei Symptomen, die im gleichen Alter aufgetreten sind, erhalten Frauen die ADHS-Diagnose im Durchschnitt <strong>fünf Jahre später</strong> als Männer. Zum Zeitpunkt der Diagnose weisen sie schwerere Symptome sowie mehr Depressionen und Angststörungen auf (Mestres et al., <em>European Psychiatry</em>, 2025, Arbeiten, die im Oktober 2025 auf dem ECNP-Kongress vorgestellt wurden). Ihre erste Diagnose lautet häufig Depression, verbunden mit einer ungeeigneten Behandlung.</p>\n<p>Dafür gibt es mehrere Gründe. Die Forschung hat sich lange auf männliche Probanden gestützt. Bei Frauen werden die Symptome häufiger verinnerlicht: Grübeln und Angst statt sichtbarer Unruhe. Mädchen lernen früh, ihre Schwierigkeiten zu kompensieren und zu verbergen. Und die Diagnose erfolgt häufig anlässlich eines Einschnitts (Burn-out, Mutterschaft, Wechseljahre) oder wenn das eigene Kind diagnostiziert wird.</p>\n<p>Der Befund gilt auch für die Endometriose: Jede zehnte Frau ist betroffen, mit durchschnittlich <strong>sieben Jahren diagnostischer Irrfahrt</strong> in Frankreich.</p>\n<p>Wir haben dieses Thema in <a href=\"/ressources/diagnostic-tardif-femmes-travail\">unserem Artikel über die späte Diagnose bei Frauen</a> vertieft, der mit dem #ManifesteInclusion veröffentlicht wurde.</p>\n<h2>Im Unternehmen noch immer Tabuthemen</h2>\n<ul>\n<li>83 % der Arbeitnehmerinnen geben an, sich bei der Arbeit durch ihre Periode beeinträchtigt zu fühlen;</li>\n<li>jede zweite ist der Ansicht, dass die (Peri-)Menopause sich auf ihre Arbeit auswirkt;</li>\n<li><strong>nur 22 % fühlen sich wohl dabei, bei der Arbeit über ihre Gesundheit zu sprechen.</strong></li>\n</ul>\n<p><em>Quelle: AG2R La Mondiale, Umfrage Santé des femmes au travail 2025, durchgeführt unter 7 879 Arbeitnehmerinnen.</em></p>\n<p>Was man nicht benennt, kann man nicht anpassen.</p>\n<h2>Erhebliche menschliche und wirtschaftliche Kosten</h2>\n<p>Für die Frauen sind es Jahre der Erschöpfung, ein Schuldgefühl („Warum schaffe ich das nicht?“) und Karrieren, die ins Stocken geraten: unfreiwillige Teilzeit, abgelehnte Beförderungen, Weggänge.</p>\n<p>Für das Unternehmen sind es Fehlzeiten, Präsentismus und der Verlust von Talenten in der Mitte der Karriere:</p>\n<ul>\n<li><strong>37,8 % der Krankschreibungen von mehr als 30 Tagen</strong> hängen mit psychischen Störungen zusammen, die zum häufigsten Grund für lange Krankschreibungen geworden sind (Malakoff Humanis, Studie Absentéisme 2026);</li>\n<li><strong>zwei Drittel</strong> der langen Krankschreibungen wegen psychischer Störungen betreffen Frauen (AXA, Datascope 2026);</li>\n<li>Fehlzeiten kosten im Durchschnitt <strong>4 000 € pro Beschäftigten und Jahr</strong> (Ayming, 18e Baromètre de l'absentéisme, 2026).</li>\n</ul>\n<h2>Warnsignale erkennen können</h2>\n<p>Das verlässlichste Signal ist <strong>eine ungewöhnliche Veränderung, die sich dauerhaft festsetzt</strong>: eine Kollegin, die nie die Kaffeepause verpasst hat und sich seit einem Monat zurückzieht, unerklärliche Müdigkeit, Schlafstörungen, ein Leistungsabfall, wiederholte Verspätungen, ein erhöhter Konsum …</p>\n<p>Diese Signale erlauben keine Diagnose; sie laden dazu ein, das Gespräch zu eröffnen und der Person die Freiheit zu lassen, zu sagen, was sie möchte. Und wenn man sie bei sich selbst bemerkt, ist das der Moment, um Hilfe zu bitten, vor der Erschöpfung.</p>\n<h2>Sechs Handlungshebel für Unternehmen</h2>\n<p><strong>1. Messen.</strong> Fehlzeiten und Gesundheitsdaten nach Geschlecht verfolgen; das DUERP (das in Frankreich vorgeschriebene Dokument zur Gefährdungsbeurteilung) geschlechtersensibel gestalten, wie es Artikel L4121-3 des Code du travail (des französischen Arbeitsgesetzbuchs) verlangt, eine Pflicht, die noch selten eingehalten wird. Auch indirekte Signale beobachten: Inanspruchnahme des Vaterschaftsurlaubs, Gründe für Weggänge. Eine Wahrnehmungsbefragung wie der <a href=\"/ressources#ipep\">IPEP® WEL</a> ergänzt diese Daten sinnvoll.</p>\n<p><strong>2. Schulen.</strong> Führungskräfte, HR und Arbeitnehmervertretung für das Erkennen, für Vorurteile und für Alltagssexismus sensibilisieren. In Branchen, die mit dem Thema wenig vertraut sind, nehmen spielerische Formate (Kartenspiele, Workshops) die Menschen besser mit als ein Frontalvortrag.</p>\n<p><strong>3. Anpassen.</strong> Flexible Arbeitszeiten, Homeoffice, Pausen: allesamt Antworten auf Endometriose, Wechseljahre, ADHS oder die Pflege von Angehörigen. Unser <a href=\"/ressources#guide-parentalite\">Leitfaden zur Elternschaft im Unternehmen</a> beschreibt die Regelungen, die rund um die großen Lebensmomente genutzt werden können.</p>\n<p><strong>4. Sexistischer und sexueller Gewalt vorbeugen.</strong> Eine geschulte Ansprechperson, ein klarer Meldekanal, eine sorgfältige Nachverfolgung der Fälle und Informationen, die allen Teams zugänglich sind, auch denen ohne Computer.</p>\n<p><strong>5. Die Politiken verknüpfen.</strong> Berufliche Gleichstellung, Behinderung, Lebensqualität und Arbeitsbedingungen, Prävention psychosozialer Risiken: Diese Politiken sind noch zu oft voneinander abgeschottet. Sie zu verbinden vervielfacht ihre Wirksamkeit, zum Beispiel indem Sie die Frauengesundheit in Ihrer <a href=\"/ressources/accord-egalite-professionnelle\">Vereinbarung zur beruflichen Gleichstellung</a> verankern. Die Höhepunkte des Jahres (SEEPH, 25. November, 8. März) bieten hervorragende Gelegenheiten, die Verbindung herzustellen.</p>\n<p><strong>6. Das Sprechen erleichtern.</strong> Interne Kampagnen, Botschafterinnen oder Ansprechpersonen an jedem Standort, Ersthelfende für psychische Gesundheit, Netzwerke von Verbündeten, Männer eingeschlossen. Auch einfache Werkzeuge haben sich bewährt: ein informelles Gespräch nach jeder längeren Abwesenheit, eine App zur Tagesstimmung, ein Badge, das eine gesprächsbereite Person kennzeichnet.</p>\n<h2>Eine hohe Erwartung der Beschäftigten</h2>\n<p>Fast neun von zehn Beschäftigten erwarten von ihrem Arbeitgeber Maßnahmen zum Schutz ihrer psychischen Gesundheit. Dennoch <strong>arbeiten 44 % in einer Struktur ohne jede Präventionsmaßnahme</strong>, und nur 21 % profitieren von einem umfassenden Plan (Ifop für moka.care und GHU Paris; Qualisocial x Ipsos BVA, 2026).</p>\n<p>Unsere Überzeugung: Es geht weder darum, Frauen und Männer gegeneinanderzustellen, noch darum, getrennte Politiken zu vervielfachen, sondern darum, sehr reale Unterschiede zu berücksichtigen, um Politiken zu Behinderung, Lebensqualität und Arbeitsbedingungen sowie Gleichstellung zu entwickeln, von denen alle profitieren.</p>\n<h2>Zur Vertiefung</h2>\n<ul>\n<li>Der Bericht des <a href=\"https://www.haut-conseil-egalite.gouv.fr/rapport-sante-mentale-genre-et-troubles-depressifs-pourquoi-les-femmes-sont-elles-plus-risque\" target=\"_blank\" rel=\"noopener\">Haut Conseil à l'Égalité</a>: „Santé mentale, genre et troubles dépressifs : pourquoi les femmes sont-elles plus à risque ?“ (2026)</li>\n<li>Die <a href=\"https://www.ifop.com/wp-content/uploads/2026/03/rapport-danalyse-grande-enquete-sur-la-sante-mentale-au-travail-2026.pdf\" target=\"_blank\" rel=\"noopener\">Grande enquête santé mentale au travail 2026</a> (Ifop, moka.care, BCG, GHU Paris)</li>\n<li>Die Schulung <a href=\"https://www.pssmfrance.fr/\" target=\"_blank\" rel=\"noopener\">Premiers Secours en Santé Mentale</a> (PSSM France)</li>\n</ul>\n<p><strong>Sie möchten in Ihrer Organisation handeln?</strong> WEL und Ça fait sens begleiten Unternehmen zu psychischer Gesundheit, beruflicher Gleichstellung und Behinderung: geschlechtersensibles DUERP, Schulung der Ansprechpersonen bei Belästigung und der Behindertenbeauftragten, Workshops und Vorträge. Die Aufzeichnung des Webinars ist auf Anfrage erhältlich.</p>\n<p><strong><a href=\"/formations\">Unsere Schulungen und Vorträge entdecken →</a></strong> · <strong><a href=\"/contact\">Kontakt aufnehmen →</a></strong></p>\n<h2>Häufige Fragen</h2>\n<p><strong>Warum sind Frauen stärker von psychischen Störungen betroffen?</strong><br />\nLaut dem Haut Conseil à l'Égalité vor allem aufgrund sozialer und wirtschaftlicher Faktoren: Mental Load, sexuelle Gewalt, Prekarität, Pflege von Angehörigen, Geschlechternormen und verspätete Diagnosen. Biologische Faktoren spielen nur eine marginale Rolle.</p>\n<p><strong>Gehört die psychische Gesundheit zu den Pflichten des Arbeitgebers?</strong><br />\nJa. Der Arbeitgeber muss die erforderlichen Maßnahmen ergreifen, um die Sicherheit zu gewährleisten und die körperliche und psychische Gesundheit der Beschäftigten zu schützen (Artikel L4121-1 des Code du travail). Die Gefährdungsbeurteilung muss außerdem die unterschiedliche Exposition von Frauen und Männern berücksichtigen (Artikel L4121-3).</p>\n<p><strong>Was ist ein geschlechtersensibles DUERP?</strong><br />\nEs ist ein einheitliches Dokument zur Beurteilung der beruflichen Risiken, das die unterschiedliche Exposition von Frauen und Männern gegenüber den Risiken berücksichtigt, gemäß Artikel L4121-3 des Code du travail.</p>\n<p><strong>Welche Signale sollten eine Führungskraft alarmieren?</strong><br />\nEine ungewöhnliche und anhaltende Verhaltensänderung: Rückzug, Müdigkeit, Schlafstörungen, Leistungsabfall, wiederholte Verspätungen. Der richtige Reflex besteht darin, das Gespräch wohlwollend zu eröffnen und an die zuständigen Stellen zu verweisen (Arbeitsmedizin, HR, Ansprechperson).</p>\n<p><em>Artikel veröffentlicht am 16. November 2026.</em></p>"
+          }
+        },
+        "diagnostic-tardif-femmes-travail": {
+          "tag": "Gesundheit & Lebensqualität am Arbeitsplatz",
+          "title": "Autismus, ADHS, Endometriose: die späte Diagnose bei Frauen, ein blinder Fleck der Arbeitswelt",
+          "desc": "Frauen erhalten die Diagnose ADHS, Autismus oder Endometriose Jahre später. Folgen bei der Arbeit und konkrete Maßnahmen für den Arbeitgeber.",
+          "alt": "Konzentrierte Frau an ihrem Arbeitsplatz mit Noise-Cancelling-Kopfhörern",
+          "read": "5 Min. · 6. Juli 2026",
+          "page": {
+            "lead": "Frauen erhalten die Diagnose ADHS, Autismus oder Endometriose Jahre später. Folgen bei der Arbeit und konkrete Maßnahmen für den Arbeitgeber.",
+            "meta": "5 Min. Lesezeit · 6. Juli 2026 · aktualisiert am 16. November 2026",
+            "body": "<blockquote>\n<p>Erweiterte Fassung eines Artikels, der am 6. Juli 2026 auf der Website des <a href=\"https://www.manifesteinclusion.org\" target=\"_blank\" rel=\"noopener\">#ManifesteInclusion</a> veröffentlicht wurde, unter Mitwirkung von Eugénie Druart, CEO von WEL – Women Equity Label.</p>\n</blockquote>\n<p>Die Politiken zu Behinderung und zu beruflicher Gleichstellung werden noch oft getrennt behandelt. Dabei befinden sich manche Frauen genau an der Schnittstelle dieser beiden Themen.</p>\n<p>Autismus, ADHS, Endometriose, Autoimmunerkrankungen … Zahlreiche Studien zeigen, dass Frauen später diagnostiziert werden als Männer, mit direkten Folgen für ihre Gesundheit, ihre berufliche Laufbahn und ihren Zugang zu Anpassungen.</p>\n<h2>Jahre Verspätung, bei gleichen Symptomen</h2>\n<p>Für ADHS hat eine 2025 in <em>European Psychiatry</em> veröffentlichte und im Oktober 2025 auf dem Kongress des European College of Neuropsychopharmacology (ECNP) vorgestellte Studie dies an 900 Erwachsenen gemessen: Die Frauen waren im Durchschnitt mit 29 Jahren diagnostiziert worden, die Männer mit 24 Jahren, obwohl ihre Symptome im gleichen Alter aufgetreten waren. Zum Zeitpunkt der Diagnose wiesen sie schwerere Symptome sowie mehr Depressionen und Angststörungen auf.</p>\n<p>Über die Unterschiede bei den Symptomen hinaus betonen mehrere Forschende die Rolle geschlechtsbezogener Verzerrungen bei Erkennung und Diagnose. Manche Warnzeichen werden bei Jungen leichter erkannt als bei Mädchen. So können Aufmerksamkeits- oder Organisationsschwierigkeiten einem Mangel an Sorgfalt oder Selbstvertrauen zugeschrieben werden statt einer Störung, die Begleitung erfordert.</p>\n<p>Das Phänomen wird auch beim Autismus beobachtet. Autistische Frauen entwickeln häufig Kompensationsstrategien, die ihre Schwierigkeiten verdecken.</p>\n<blockquote>\n<p>„Mir wurde oft gesagt: ‚Wir können deinen Arbeitsplatz nicht anpassen, weil deine Kollegen neidisch auf dich sein werden.‘“, berichtet Justine Langlois, Autorin von <em>Jungle : Une traversée de l'autisme au féminin</em>, diagnostiziert mit 23 Jahren.</p>\n</blockquote>\n<p>Auch chronische Krankheiten, die überwiegend Frauen betreffen, werden mit erheblicher Verzögerung diagnostiziert. Das gilt insbesondere für die Endometriose, von der etwa jede zehnte Frau betroffen ist: In Frankreich wird die durchschnittliche Zeit bis zur Diagnose auf sieben Jahre geschätzt. In dieser Zeit setzen viele Frauen ihre Berufstätigkeit fort, während sie mit chronischen Schmerzen und starker Müdigkeit zurechtkommen müssen, deren Ursache oft unverstanden bleibt.</p>\n<h2>Was das bei der Arbeit verändert</h2>\n<p>Eine späte Diagnose bedeutet zunächst einen späten Zugang zu Rechten und Anpassungen. Ohne Diagnose gibt es keine Anerkennung als Arbeitnehmer mit Behinderung (RQTH, reconnaissance de la qualité de travailleur handicapé, offizieller französischer Status) und oft auch keinen Antrag auf Anpassung. Die Schwierigkeiten werden dann als Mangel an Organisation, Engagement oder Belastbarkeit gelesen, mit sehr realen Auswirkungen auf Beurteilungen, Beförderungen und manchmal den Erhalt des Arbeitsplatzes.</p>\n<blockquote>\n<p>„Für Unternehmen geht es nicht darum, Diagnosen zu stellen, sondern ein Umfeld zu schaffen, in dem alle ihre Bedürfnisse ohne Angst vor Verurteilung äußern können.“, betont Eugénie Druart, CEO von Women Equity Label (WEL).</p>\n</blockquote>\n<p>Drei Orientierungspunkte für den Arbeitgeber:</p>\n<ul>\n<li><strong>Die Diagnose unterliegt der ärztlichen Schweigepflicht.</strong> Der Arbeitgeber muss sie nicht kennen; seine Aufgabe ist es, den Antrag auf Anpassung zu ermöglichen.</li>\n<li><strong>Eine Anpassung setzt nicht zwingend eine RQTH voraus.</strong> Die Arbeitsmedizin kann Anpassungen des Arbeitsplatzes oder der Arbeitszeit vorschlagen, die durch den körperlichen oder psychischen Gesundheitszustand der beschäftigten Person begründet sind (Artikel L4624-3 des Code du travail, des französischen Arbeitsgesetzbuchs).</li>\n<li><strong>Es gibt Finanzierungen.</strong> Bestimmte Ausgaben zugunsten der Beschäftigung und des Arbeitsplatzerhalts von Menschen mit Behinderung können von der Abgabe abgezogen werden, die im Rahmen der Beschäftigungspflicht (OETH, obligation d'emploi des travailleurs handicapés) geschuldet wird, unter den im Code du travail vorgesehenen Bedingungen.</li>\n</ul>\n<h2>Einige Maßnahmen, die den Unterschied machen können</h2>\n<ul>\n<li><strong>Eine nach Frauen und Männern differenzierte Analyse</strong> in das DUERP (das in Frankreich vorgeschriebene Dokument zur Gefährdungsbeurteilung) und in die Beurteilung der psychosozialen Risiken aufnehmen, wie es Artikel L4121-3 des Code du travail vorsieht;</li>\n<li><strong>die Indikatoren zu Behinderung nach Geschlecht analysieren</strong>: RQTH, Fehlzeiten, Fluktuation, Beförderungen;</li>\n<li><strong>Führungskräfte</strong> für die oft unsichtbaren Erscheinungsformen von Behinderungen und chronischen Krankheiten sensibilisieren, die Frauen betreffen;</li>\n<li><strong>Anpassungen erleichtern</strong>, wenn es nötig ist: Arbeitszeiten, Homeoffice, ruhigere Arbeitsumgebung, Pausen;</li>\n<li><strong>das Empfinden der Teams messen</strong>, zum Beispiel mit dem <a href=\"/ressources#ipep\">IPEP® WEL</a>, um zu erkennen, was die Indikatoren nicht zeigen.</li>\n</ul>\n<blockquote>\n<p>„Die Realitäten von Frauen, die von Behinderung betroffen sind, besser zu verstehen, ist heute ein konkreter Hebel, um Inklusion und Gesundheit am Arbeitsplatz zu stärken.“, ergänzt Eugénie Druart.</p>\n</blockquote>\n<p><strong>Zur Vertiefung:</strong> Lesen Sie unseren <a href=\"/ressources/sante-mentale-femmes-travail\">Rückblick auf das Webinar „Psychische Gesundheit von Frauen bei der Arbeit“</a>, gemeinsam moderiert mit der Agentur Ça fait sens, und unsere Methode, um diese Themen in Ihrer <a href=\"/ressources/accord-egalite-professionnelle\">Vereinbarung zur beruflichen Gleichstellung</a> zu verankern.</p>\n<p><strong>Ihre Teams sensibilisieren?</strong> WEL hält den Vortrag „Unsichtbare Behinderungen &amp; psychische Gesundheit: Frauen unter dem Radar“, ein interaktives Format, das sich ganz natürlich in die SEEPH (Europäische Woche für die Beschäftigung von Menschen mit Behinderung) oder rund um den 8. März einfügt.</p>\n<p><strong><a href=\"/formations\">Unsere Schulungen und Vorträge entdecken →</a></strong> · <strong><a href=\"/contact\">Kontakt aufnehmen →</a></strong></p>\n<h2>Häufige Fragen</h2>\n<p><strong>Warum werden Frauen später diagnostiziert?</strong><br />\nDie Symptome äußern sich bei Frauen oft anders (zum Beispiel Unaufmerksamkeit statt Unruhe), die Forschung hat sich lange auf männliche Probanden gestützt, und viele Frauen entwickeln Kompensationsstrategien, die ihre Schwierigkeiten verdecken.</p>\n<p><strong>Darf ein Arbeitgeber von Beschäftigten eine Diagnose verlangen?</strong><br />\nNein. Medizinische Informationen unterliegen der ärztlichen Schweigepflicht. Die Arbeitsmedizin beurteilt die Situation und kann Anpassungen empfehlen.</p>\n<p><strong>Ist die RQTH nötig, um eine Arbeitsplatzanpassung zu erhalten?</strong><br />\nNein. Die Arbeitsmedizin kann Anpassungen vorschlagen, die durch den Gesundheitszustand der beschäftigten Person begründet sind. Die RQTH eröffnet dagegen zusätzliche Rechte und Hilfen.</p>\n<p><em>Artikel aktualisiert am 16. November 2026. Quellen: Mestres et al., European Psychiatry, 2025; Inserm; Code du travail (Artikel L4121-3 und L4624-3).</em></p>"
+          }
+        }
+      }
+    },
+    "formationPages": {
+      "common": {
+        "crumb": "Schulungen",
+        "presentation": "Vorstellung",
+        "objectives": "Ziele",
+        "objIntro": "Nach der Schulung können die Teilnehmenden:",
+        "program": "Programm",
+        "participate": "Schulungen, die zum Mitmachen einladen",
+        "participateItems": [
+          "Interaktive Quiz, um die eigene Wahrnehmung zu testen und manche Vorurteile abzubauen",
+          "Spiele und Rollenspiele, inspiriert von tatsächlich in Unternehmen erlebten Ereignissen",
+          "Diskussionskarten, um die Debatte ohne Schuldzuweisung zu eröffnen",
+          "Live-Umfragen und Austausch mit den Teilnehmenden",
+          "Herausforderungen und Handlungshebel, die sich direkt in den Alltag übertragen lassen",
+          "Fallstudien und gemeinsame Entscheidungen"
+        ],
+        "label": "Das Label entdecken",
+        "brief": "Kurz gefasst",
+        "publics": "Zielgruppen:",
+        "alsoConf": "Auch als Vortrag verfügbar:",
+        "place": "<b>Ort:</b> vor Ort oder remote",
+        "price": "<b>Preis:</b> auf Anfrage",
+        "custom": "Format und Inhalt lassen sich an Ihre Themen und Zielgruppen anpassen.",
+        "ask": "Diese Schulung anfragen",
+        "book": "30 Min. Austausch buchen",
+        "related": "Das könnte Sie auch interessieren",
+        "questionH2": "Eine Frage zu dieser Schulung?",
+        "questionP": "Wir melden uns mit einem auf Ihre Teams zugeschnittenen Vorschlag bei Ihnen."
+      },
+      "cards": {
+        "sexisme-ordinaire": {
+          "tag": "Schulung · Alltagssexismus",
+          "title": "Alltagssexismus: was wir nicht mehr sehen",
+          "meta": "Alle Mitarbeitenden · Ab ½ Tag"
+        },
+        "referent-harcelement": {
+          "tag": "Schulung · Ansprechpersonen",
+          "title": "Ansprechperson bei Belästigung: erkennen können, handeln können",
+          "meta": "Ansprechpersonen bei Belästigung · Ab ½ Tag"
+        },
+        "handicaps-invisibles-sante-mentale": {
+          "tag": "Schulung",
+          "title": "Unsichtbare Behinderungen & psychische Gesundheit: Frauen unter dem Radar",
+          "meta": "Alle Mitarbeitenden · Ab ½ Tag"
+        },
+        "place-des-hommes": {
+          "tag": "Schulung",
+          "title": "Gleichstellung von Frauen und Männern: Welcher Platz für die Männer?",
+          "meta": "Alle Mitarbeitenden · Ab ½ Tag"
+        },
+        "biais-inconscients": {
+          "tag": "Schulung · Führungskräfte",
+          "title": "Unbewusste Vorurteile: Entscheiden wir wirklich objektiv?",
+          "meta": "Führungskräfte · Ab ½ Tag"
+        },
+        "leadership-au-feminin": {
+          "tag": "Schulung",
+          "title": "Weibliche Führung: den eigenen Platz einnehmen",
+          "meta": "Weibliche Führungskräfte und Talente · Ab ½ Tag"
+        },
+        "escape-game": {
+          "tag": "Spiel · Im Team",
+          "title": "Escape Game: raus aus dem Alltagssexismus",
+          "meta": "Alle Beschäftigten · 1 Std."
+        },
+        "oser-ou-ne-pas-oser": {
+          "tag": "Spiel",
+          "title": "Quiz „Wagen oder nicht wagen?“",
+          "meta": "Alle Beschäftigten · Ab 30 Min."
+        },
+        "cartes-sur-table": {
+          "tag": "Spiel",
+          "title": "Karten auf den Tisch: Reden wir über Sexismus!",
+          "meta": "Alle Beschäftigten · 30 Min."
+        },
+        "cartes-a-gratter": {
+          "tag": "Spiel",
+          "title": "Die Rubbelkarten",
+          "meta": "Alle Beschäftigten · 30 Min."
+        },
+        "quiz-buzzer": {
+          "tag": "Spiel",
+          "title": "Das Buzzer-Quiz",
+          "meta": "Alle Beschäftigten · 30 Min."
+        },
+        "sante-des-femmes": {
+          "tag": "Schulung",
+          "title": "Tabus rund um die Frauengesundheit abbauen",
+          "meta": "Beschäftigte, Führungskräfte · Ab 1 Std."
+        },
+        "jeu-handicaps-invisibles": {
+          "tag": "Spiel · Mit Ça fait sens",
+          "title": "Das Spiel der unsichtbaren Behinderungen",
+          "meta": "Alle Beschäftigten · Ab 30 Min."
+        },
+        "duerp-genre": {
+          "tag": "Prävention · Maßgeschneidert",
+          "title": "Ihr geschlechtersensibles DUERP",
+          "meta": "HR, Fachkräfte für Prävention, CSE · Maßgeschneidert"
+        },
+        "equilibre-des-temps-de-vie": {
+          "tag": "Schulung",
+          "title": "Work-Life-Balance",
+          "meta": "Alle Beschäftigten · Ab 1 Std."
+        },
+        "parentalite": {
+          "tag": "Schulung · WEL-Leitfaden",
+          "title": "Elternschaft in ihrer Vielfalt",
+          "meta": "Beschäftigte, Führungskräfte, HR · Ab 1 Std."
+        },
+        "autonomie-financiere": {
+          "tag": "Schulung",
+          "title": "Finanzielle Unabhängigkeit: was sich schon heute entscheidet",
+          "meta": "Alle Beschäftigten · Ab 1 Std."
+        }
+      },
+      "items": {
+        "sexisme-ordinaire": {
+          "crumb": "Alltagssexismus",
+          "tag": "Schulung · Alltagssexismus",
+          "h1": "Alltagssexismus: <span class='it v'>was wir nicht mehr sehen</span>",
+          "lead": "Normalisierte Verhaltensweisen erkennen, ihre Auswirkungen verstehen und reagieren können.",
+          "formats": [
+            {
+              "b": "Workshop für Führungskräfte / HR",
+              "d": "½ Tag"
+            },
+            {
+              "b": "Schulung",
+              "d": "½ Tag"
+            }
+          ],
+          "presentation": "Alltagssexismus macht keinen Lärm: ein Witz in der Besprechung, eine Unterbrechung, ein „war doch nur Spaß“. Einzeln betrachtet wirken diese Bemerkungen harmlos; zusammengenommen belasten sie Vertrauen, Engagement und Laufbahnen. Seit 2015 verbietet der Code du travail (das französische Arbeitsgesetzbuch) jedes sexistische Verhalten. Und doch bemerken wir es meistens nicht.",
+          "objectives": [
+            "Feindseligen, wohlwollenden und verdeckten Sexismus unterscheiden.",
+            "Die Fähigkeit entwickeln, alltäglich gewordene Bemerkungen und Verhaltensweisen zu erkennen.",
+            "Üben, als Zeugin oder Zeuge, als Führungskraft oder als betroffene Person einzugreifen."
+          ],
+          "program": [
+            {
+              "t": "Wo beginnt Sexismus?",
+              "d": "Quiz und Alltagssituationen."
+            },
+            {
+              "t": "Die normalisierten Formen",
+              "d": "Humor, Unterbrechungen, Aussehen, Mutterschaft, Kompetenzen."
+            },
+            {
+              "t": "Spiel „Karten auf den Tisch“",
+              "d": "Situationen erkennen und einordnen."
+            },
+            {
+              "t": "Konkret reagieren",
+              "d": "Nachfragen, Grenzen aufzeigen, unterstützen, dokumentieren und weiterleiten."
+            }
+          ],
+          "pillar": "Diese Schulung bereitet <b>Säule 3 des WEL-Labels vor: Prävention von Sexismus und Belästigung</b>.",
+          "publics": "Alle Mitarbeitenden · Führungskräfte · HR",
+          "conf": "1 Std. bis 1 Std. 30 Min.",
+          "note": "Kartenspiel gegen Sexismus: 30-minütige Session in der Mittagspause."
+        },
+        "referent-harcelement": {
+          "crumb": "Alltagssexismus",
+          "tag": "Schulung · Ansprechpersonen",
+          "h1": "Ansprechperson bei Belästigung: <span class='it v'>erkennen können</span>, handeln können",
+          "lead": "Die eigene Rolle beherrschen und bei einer Meldung die richtigen Reflexe haben.",
+          "formats": [
+            {
+              "b": "Schulung",
+              "d": "½ Tag"
+            },
+            {
+              "b": "Vertiefende Schulung",
+              "d": "1 Tag"
+            }
+          ],
+          "objectives": [
+            "Rolle, Zuständigkeitsbereich und Verantwortlichkeiten der Ansprechperson verstehen.",
+            "Konflikt, sexistisches Verhalten, sexuelle Belästigung und sexuellen Übergriff unterscheiden können.",
+            "Eine Meldung entgegennehmen, weiterleiten, dokumentieren und zur Bearbeitung der Situation beitragen können."
+          ],
+          "program": [
+            {
+              "t": "Der Rahmen",
+              "d": "Rechtlicher Rahmen, Pflichten des Arbeitgebers und Zusammenspiel von CSE (Comité social et économique, der französischen Arbeitnehmervertretung), HR und Management."
+            },
+            {
+              "t": "Schwache Signale und Einordnung",
+              "d": "Anhand von Praxisfällen."
+            },
+            {
+              "t": "Ein Zuhörgespräch führen",
+              "d": "Haltung, Fragen, Vertraulichkeit und Nachvollziehbarkeit."
+            },
+            {
+              "t": "Vom Hinweis zum Handeln",
+              "d": "Weiterleitung, interne Untersuchung, Prävention und Kommunikation."
+            }
+          ],
+          "pillar": "Diese Schulung bereitet <b>Säule 3 des WEL-Labels vor: Prävention von Sexismus und Belästigung</b>.",
+          "publics": "Ansprechpersonen bei Belästigung · CSE · HR · Prävention",
+          "note": "Anpassung an die internen Verfahren des Unternehmens möglich."
+        },
+        "handicaps-invisibles-sante-mentale": {
+          "crumb": "Frauengesundheit, Behinderung & Lebensqualität am Arbeitsplatz",
+          "tag": "Schulung",
+          "h1": "Unsichtbare Behinderungen &amp; psychische Gesundheit: <span class='it v'>Frauen unter dem Radar</span>",
+          "lead": "Verstehen, warum manche Schwierigkeiten bei Frauen seltener erkannt werden, und welche Folgen das bei der Arbeit hat.",
+          "formats": [
+            {
+              "b": "Partizipativer Workshop",
+              "d": "½ Tag"
+            },
+            {
+              "b": "Vertiefende Schulung",
+              "d": "½ Tag"
+            }
+          ],
+          "objectives": [
+            "Unsichtbare Behinderungen und die Themen der psychischen Gesundheit bei der Arbeit besser verstehen.",
+            "Geschlechtsbezogene Verzerrungen erkennen, die Erkennung, Diagnose und Versorgung beeinflussen können.",
+            "Teams und Führungskräften Orientierung geben, um den Dialog zu eröffnen und Inklusion zu fördern."
+          ],
+          "program": [
+            {
+              "t": "Unsichtbare Behinderungen und psychische Gesundheit",
+              "d": "Worum geht es?"
+            },
+            {
+              "t": "Frauen unter dem Radar",
+              "d": "Weniger anerkannte Erscheinungsformen, Kompensationsstrategien und Verzerrungen."
+            },
+            {
+              "t": "Berufliche Auswirkungen",
+              "d": "Kognitive Belastung, Erschöpfung, Gefühl mangelnder Legitimität und Laufbahnen."
+            },
+            {
+              "t": "Haltung und Lösungen",
+              "d": "Zuhören, Anpassungen, interne Ressourcen, RQTH (die offizielle französische Anerkennung als Arbeitnehmer mit Behinderung) und Prävention."
+            }
+          ],
+          "pillar": "Diese Schulung bereitet <b>Säule 4 des WEL-Labels vor: Work-Life-Balance</b>.",
+          "publics": "Alle Mitarbeitenden · Führungskräfte · HR · Lebensqualität am Arbeitsplatz · Behindertenbeauftragte",
+          "conf": "1 Std. bis 1 Std. 30 Min.",
+          "note": "In Zusammenarbeit mit Ça fait sens, der Agentur von Carole Sens, spezialisiert auf unsichtbare Behinderung, psychische Gesundheit und Lebensqualität am Arbeitsplatz."
+        },
+        "leadership-au-feminin": {
+          "crumb": "Karrieren & Führung",
+          "tag": "Schulung",
+          "h1": "Weibliche Führung: den eigenen Platz <span class='it v'>einnehmen</span>",
+          "lead": "Die eigene Führungsrolle behaupten und die Hindernisse überwinden, die Sichtbarkeit und berufliche Entwicklung einschränken.",
+          "formats": [
+            {
+              "b": "Partizipativer Workshop",
+              "d": "½ Tag"
+            },
+            {
+              "b": "Vertiefende Schulung",
+              "d": "1 Tag"
+            }
+          ],
+          "objectives": [
+            "Die Hindernisse für die Selbstbehauptung erkennen und verstehen: Selbstzensur, Hochstapler-Syndrom, Stereotype.",
+            "Eine selbstbewusste und authentische Führungshaltung entwickeln.",
+            "Sich trauen, das Wort zu ergreifen, die eigenen Erfolge sichtbar zu machen und Chancen zu nutzen.",
+            "Die eigene Sichtbarkeit und das berufliche Netzwerk stärken."
+          ],
+          "program": [
+            {
+              "t": "Die Hindernisse für die Selbstbehauptung abbauen",
+              "d": "Die Mechanismen der Selbstzensur, einschränkende Überzeugungen und den Einfluss von Stereotypen auf die eigene Laufbahn erkennen."
+            },
+            {
+              "t": "Die eigene Führungsrolle und Legitimität behaupten",
+              "d": "Die eigenen Stärken erkennen, die eigenen Erfolge sichtbar machen und eine selbstbewusste berufliche Haltung entwickeln."
+            },
+            {
+              "t": "Sich trauen, im Austausch den eigenen Platz einzunehmen",
+              "d": "Mit Sicherheit das Wort ergreifen, die eigenen Ambitionen äußern, Grenzen setzen und mit Meinungsverschiedenheiten umgehen."
+            },
+            {
+              "t": "Sichtbarkeit gewinnen und Chancen nutzen",
+              "d": "Das eigene Netzwerk ausbauen, Verbündete mobilisieren und sich trauen, sich für neue Verantwortung zu positionieren."
+            }
+          ],
+          "pillar": "Diese Schulung bereitet <b>Säule 1 des WEL-Labels vor: Governance</b>.",
+          "publics": "Weibliche Führungskräfte und Talente · Führungskräfte · Künftige Unternehmensleiterinnen · Projektleiterinnen",
+          "conf": "1 Std. bis 1 Std. 30 Min.",
+          "note": "Spiel „Wagen oder nicht wagen?“: interaktives, anonymes Quiz zu 5 beruflichen Situationen, gefolgt von einer gemeinsamen Nachbesprechung."
+        },
+        "biais-inconscients": {
+          "crumb": "Karrieren & Führung",
+          "tag": "Schulung · Führungskräfte",
+          "h1": "Unbewusste Vorurteile: Entscheiden wir <span class='it v'>wirklich</span> objektiv?",
+          "lead": "Die Automatismen sichtbar machen, die unsere beruflichen Entscheidungen beeinflussen.",
+          "formats": [
+            {
+              "b": "Partizipativer Workshop",
+              "d": "½ Tag"
+            },
+            {
+              "b": "Schulung für Führungskräfte",
+              "d": "½ Tag"
+            }
+          ],
+          "objectives": [
+            "Verstehen, wie Vorurteile entstehen und warum niemand völlig frei davon ist.",
+            "Ihren Einfluss auf Recruiting, Beurteilung, Beförderung und die Vergabe von Chancen erkennen.",
+            "Reflexe erwerben, die gerechtere Entscheidungen ermöglichen."
+          ],
+          "program": [
+            {
+              "t": "Kompetenz oder Potenzial",
+              "d": "Werden Frauen und Männer auf die gleiche Weise beurteilt?"
+            },
+            {
+              "t": "Sichtbarkeit, Netzwerke, Sponsoring",
+              "d": "Der Zugang zu strategischen Aufgaben."
+            },
+            {
+              "t": "Elternschaft, wahrgenommene Verfügbarkeit, Mobilität",
+              "d": "Was man annimmt und was das in den Laufbahnen verändert."
+            },
+            {
+              "t": "Gerechtere Kriterien",
+              "d": "Gerechtere Karrierekriterien und -prozesse entwickeln."
+            }
+          ],
+          "pillar": "Diese Schulung bereitet <b>Säule 2 des WEL-Labels vor: Entgeltgleichheit</b>.",
+          "publics": "Führungskräfte · HR · Recruiting · Geschäftsleitung/Vorstand · Alle Mitarbeitenden",
+          "conf": "1 Std. bis 1 Std. 30 Min."
+        },
+        "place-des-hommes": {
+          "crumb": "Karrieren & Führung",
+          "tag": "Schulung",
+          "h1": "Gleichstellung von Frauen und Männern: <span class='it v'>Welcher Platz</span> für die Männer?",
+          "lead": "Gleichstellung zu einem gemeinsamen Projekt machen, getragen von Frauen wie von Männern.",
+          "formats": [
+            {
+              "b": "Partizipativer Workshop",
+              "d": "½ Tag"
+            },
+            {
+              "b": "Schulung für Führungskräfte",
+              "d": "½ Tag"
+            }
+          ],
+          "objectives": [
+            "Verstehen, warum berufliche Gleichstellung alle Teams betrifft.",
+            "Die Mechanismen erkennen, die das Engagement von Männern bremsen können: Gefühl der Ausgrenzung, Angst vor positiver Diskriminierung, fehlende Orientierung.",
+            "Konkrete Hebel an die Hand geben, um Verbündeter und Akteur des Wandels zu werden."
+          ],
+          "program": [
+            {
+              "t": "Bestandsaufnahme",
+              "d": "Wo bestehen berufliche Ungleichheiten fort?"
+            },
+            {
+              "t": "Stereotype, Vorurteile und Abwehrreaktionen",
+              "d": "Wie lassen sie sich ohne Schuldzuweisung erkennen?"
+            },
+            {
+              "t": "Konkrete Situationen",
+              "d": "Besprechungen, Recruiting, Elternschaft, Karriere, Sexismus."
+            },
+            {
+              "t": "Ins Handeln kommen",
+              "d": "Fördern, Chancen teilen, eingreifen und gerechte Praktiken sichtbar machen."
+            }
+          ],
+          "pillar": "Diese Schulung bereitet <b>Säule 1 des WEL-Labels vor: Governance</b>.",
+          "publics": "Alle Mitarbeitenden · Führungskräfte · Geschäftsleitung/Vorstand · HR",
+          "conf": "1 Std. bis 1 Std. 30 Min."
+        },
+        "cartes-sur-table": {
+          "crumb": "Alltagssexismus",
+          "tag": "Spiel · Alltagssexismus",
+          "h1": "Karten auf den Tisch: <span class='it v'>Reden wir über Sexismus!</span>",
+          "lead": "Unser wichtigstes Spiel: Alltagssituationen einordnen und die richtigen Reflexe finden, in 30 Minuten.",
+          "formats": [
+            {
+              "b": "Spiel",
+              "d": "30 Min."
+            },
+            {
+              "b": "Mittagspause",
+              "d": "aufeinanderfolgende Sessions"
+            }
+          ],
+          "ask": "Dieses Spiel anfragen",
+          "presentation": "An Sechsertischen ziehen die Teilnehmenden einen Satz oder eine Situation, die tatsächlich bei der Arbeit gehört wurde. Ist das Sexismus? Wenn ja, in welcher Form: verdeckt, wohlwollend oder feindselig? Ein kurzes, geselliges Format, das das Sprechen ohne Wertung erleichtert und auch diejenigen erreicht, die nicht zu einer Schulung kommen würden.",
+          "objIntro": "Nach dem Spiel können die Teilnehmenden:",
+          "objectives": [
+            "Sexistische Bemerkungen im Alltag erkennen, auch unbeabsichtigte.",
+            "Die drei Formen des Sexismus unterscheiden: verdeckt, wohlwollend und feindselig.",
+            "Einige einfache Reflexe kennen, um zu reagieren."
+          ],
+          "programTitle": "Ablauf",
+          "program": [
+            {
+              "t": "Aufbau",
+              "d": "Sechsertische, ein Kartenspiel pro Tisch."
+            },
+            {
+              "t": "Das Ziehen",
+              "d": "Eine reale Situation, die gemeinsam gelesen und eingeordnet wird."
+            },
+            {
+              "t": "Die Debatte",
+              "d": "Sexismus oder nicht? Welche Form? Jeder Tisch argumentiert."
+            },
+            {
+              "t": "Die Nachbesprechung",
+              "d": "Die drei Formen des Sexismus und die richtigen Reflexe, in 10 Minuten."
+            }
+          ],
+          "extraTitle": "Warum es funktioniert",
+          "extraItems": [
+            "Situationen aus dem Berufsalltag, von WEL entwickelt",
+            "Ein Format, das auch Männer und die größten Skeptiker mitnimmt",
+            "Kein Terminplan muss umgeworfen werden: in der Mittagspause",
+            "Mehrere Standorte parallel am selben Tag moderiert",
+            "Interne Ansprechpersonen können geschult werden, um das Spiel das ganze Jahr über zu moderieren"
+          ],
+          "pillar": "Dieses Spiel bereitet <b>Säule 3 des WEL-Labels vor: Prävention von Sexismus und Belästigung</b>.",
+          "publics": "Alle Beschäftigten",
+          "brief": [
+            {
+              "b": "Dauer:",
+              "d": "30 Min. (20 Min. Spiel, 10 Min. Nachbesprechung)"
+            },
+            {
+              "b": "Gruppe:",
+              "d": "Sechsertische, aufeinanderfolgende Sessions"
+            },
+            {
+              "b": "Ort:",
+              "d": "vor Ort"
+            }
+          ],
+          "note": "Geschenkt ab 3 Einsätzen in der Woche des 8. März: Ihre Teams behalten das Spiel.",
+          "questionH2": "Eine Frage zu diesem Spiel?",
+          "relatedTags": {
+            "sexisme-ordinaire": "Schulung · Führungskräfte"
+          }
+        },
+        "quiz-buzzer": {
+          "ask": "Dieses Spiel anfragen",
+          "objIntro": "Nach dem Spiel können die Teilnehmenden:",
+          "programTitle": "Ablauf",
+          "questionH2": "Eine Frage zu diesem Spiel?",
+          "publics": "Alle Beschäftigten",
+          "crumb": "Alltagssexismus",
+          "tag": "Spiel · Thema nach Wahl",
+          "h1": "Das <span class='it v'>Buzzer</span>-Quiz",
+          "lead": "In Teams, den Buzzer in der Hand: Vorurteile fallen in guter Stimmung.",
+          "formats": [
+            {
+              "b": "Spiel",
+              "d": "30 Min."
+            },
+            {
+              "b": "Thema",
+              "d": "nach Wahl"
+            }
+          ],
+          "presentation": "Teams treten bei Aussagen und Sätzen gegeneinander an, die bei der Arbeit gehört wurden. Auf jede Antwort folgt eine kurze Erklärung, mit Zahlen belegt. Das Thema passt sich Ihren Prioritäten an: Alltagssexismus („Sexistisch oder nicht?“), Frauengesundheit, Elternschaft oder Karrieren und Gehaltsunterschiede.",
+          "objectives": [
+            "Das eigene Wissen testen und Vorurteile zum gewählten Thema abbauen.",
+            "Die wichtigsten Zahlen und den rechtlichen Rahmen entdecken, ohne Frontalvortrag.",
+            "Die Diskussion in entspannter Atmosphäre eröffnen."
+          ],
+          "program": [
+            {
+              "t": "Die Teams",
+              "d": "Bildung der Teams und Spielregeln."
+            },
+            {
+              "t": "Die Runden",
+              "d": "Fragen, Buzzer und erklärte Antworten."
+            },
+            {
+              "t": "Die Finalrunde",
+              "d": "Die Fragen, die am meisten Diskussion auslösen."
+            },
+            {
+              "t": "Die Nachbesprechung",
+              "d": "Was man sich merken sollte, und nützliche Ressourcen."
+            }
+          ],
+          "extraTitle": "Themen nach Wahl",
+          "extraItems": [
+            "Alltagssexismus: „Sexistisch oder nicht?“",
+            "Frauengesundheit: wenig bekannte Symptome, Rechte, mögliche Anpassungen",
+            "Elternschaft: Auszeiten, Regelungen und Vorurteile",
+            "Karrieren: Gehaltsunterschiede, Zugang zu Führungspositionen",
+            "Remote möglich, mit einem Online-Buzzer"
+          ],
+          "pillar": "Das gewählte Thema bereitet eine der <b>4 Säulen des WEL-Labels</b> vor.",
+          "brief": [
+            {
+              "b": "Dauer:",
+              "d": "30 Min."
+            },
+            {
+              "b": "Gruppe:",
+              "d": "2 bis 6 Teams"
+            },
+            {
+              "b": "Ort:",
+              "d": "vor Ort oder remote"
+            }
+          ],
+          "note": "Das Thema wird mit Ihnen gewählt, und die Fragen werden an Ihre Branche angepasst."
+        },
+        "cartes-a-gratter": {
+          "ask": "Dieses Spiel anfragen",
+          "objIntro": "Nach dem Spiel können die Teilnehmenden:",
+          "programTitle": "Ablauf",
+          "questionH2": "Eine Frage zu diesem Spiel?",
+          "publics": "Alle Beschäftigten",
+          "crumb": "Alltagssexismus",
+          "tag": "Spiel · Thema nach Wahl",
+          "h1": "Die <span class='it v'>Rubbelkarten</span>",
+          "lead": "Rubbelkarten, um Vorurteile abzubauen, zum Thema Ihrer Wahl.",
+          "formats": [
+            {
+              "b": "Spiel",
+              "d": "30 Min."
+            },
+            {
+              "b": "Thema",
+              "d": "nach Wahl"
+            },
+            {
+              "b": "Format",
+              "d": "moderiert oder zur Selbstbedienung"
+            }
+          ],
+          "presentation": "Alle Teilnehmenden erhalten Karten mit einer Aussage: richtig oder falsch? Man rubbelt, um die Antwort und die Erklärung zu entdecken. Ein einfaches, überraschendes Format, ideal für einen Stand, einen Begrüßungskaffee oder eine Mittagspause, das Reaktionen auslöst und Gespräche in Gang bringt. Zwei Varianten: eine Moderation durch WEL oder Karten, die einfach zur Selbstbedienung ausgelegt werden (Empfang, Cafeteria, Pausenraum), mit einem Aufsteller, ohne Moderatorin.",
+          "objectives": [
+            "In wenigen Minuten einige Vorurteile ins Wanken bringen.",
+            "Verlässliche, mit Quellen belegte Orientierung zum gewählten Thema geben.",
+            "Einen Anlass für den Austausch unter Kolleginnen und Kollegen schaffen."
+          ],
+          "program": [
+            {
+              "t": "Die Verteilung",
+              "d": "Karten zum gewählten Thema, allein oder zu zweit zu rubbeln."
+            },
+            {
+              "t": "Das Rubbeln",
+              "d": "Richtig oder falsch? Die Antwort und ihre Erklärung erscheinen."
+            },
+            {
+              "t": "Der Austausch",
+              "d": "Die Überraschungen des Tages, mit der Moderatorin besprochen."
+            },
+            {
+              "t": "Das Schlusswort",
+              "d": "Interne und externe Ressourcen zur Vertiefung."
+            }
+          ],
+          "extraTitle": "Themen nach Wahl",
+          "extraItems": [
+            "Alltagssexismus",
+            "Frauengesundheit: Endometriose, Wechseljahre, Andropause, ohne ins Intime zu gehen",
+            "Elternschaft: Vaterschaftsurlaub, pflegende Angehörige, Adoption, perinatale Trauer",
+            "Karrieren und finanzielle Unabhängigkeit",
+            "Ein Standformat, leicht in einer Eingangshalle oder Cafeteria aufzubauen",
+            "Oder zur Selbstbedienung: Die Karten liegen aus, alle bedienen sich, wann sie möchten"
+          ],
+          "pillar": "Das gewählte Thema bereitet eine der <b>4 Säulen des WEL-Labels</b> vor.",
+          "brief": [
+            {
+              "b": "Dauer:",
+              "d": "30 Min. oder durchgehend an einem Stand"
+            },
+            {
+              "b": "Format:",
+              "d": "von WEL moderiert oder Karten zur Selbstbedienung ausgelegt"
+            },
+            {
+              "b": "Ort:",
+              "d": "vor Ort"
+            }
+          ],
+          "note": "Die Karten können Ihr Logo tragen und nach dem Einsatz im Unternehmen bleiben."
+        },
+        "oser-ou-ne-pas-oser": {
+          "ask": "Dieses Spiel anfragen",
+          "objIntro": "Nach dem Spiel können die Teilnehmenden:",
+          "programTitle": "Ablauf",
+          "questionH2": "Eine Frage zu diesem Spiel?",
+          "publics": "Alle Beschäftigten",
+          "crumb": "Alltagssexismus",
+          "tag": "Spiel · Anonyme Antworten",
+          "h1": "Quiz <span class='it v'>„Wagen oder nicht wagen?“</span>",
+          "lead": "5 berufliche Situationen, anonyme Antworten und eine gemeinsame Nachbesprechung, um ganz offen zu sprechen.",
+          "formats": [
+            {
+              "b": "Spiel",
+              "d": "ab 30 Min."
+            },
+            {
+              "b": "Format",
+              "d": "vor Ort oder remote"
+            }
+          ],
+          "presentation": "In einer Besprechung das Wort ergreifen, um eine Gehaltserhöhung bitten, sich für eine Stelle vorschlagen … Zu fünf Alltagssituationen antworten alle anonym über ihr Telefon. Die Ergebnisse werden live angezeigt und dienen als Ausgangspunkt für eine gemeinsame Nachbesprechung, ohne dass sich jemand rechtfertigen muss.",
+          "objectives": [
+            "Sich der Hindernisse bewusst werden, die auf der Selbstbehauptung lasten.",
+            "Die eigenen Reaktionen mit denen der Gruppe vergleichen, ohne sich zu exponieren.",
+            "Mit konkreten Hebeln nach Hause gehen, um selbst etwas zu wagen und andere zu ermutigen."
+          ],
+          "program": [
+            {
+              "t": "Die Regeln",
+              "d": "Anmeldung zum Quiz über das eigene Telefon, anonyme Antworten."
+            },
+            {
+              "t": "Die 5 Situationen",
+              "d": "Wortmeldung, Verhandlung, Sichtbarkeit, Bewerbung, Ablehnung."
+            },
+            {
+              "t": "Die Ergebnisse live",
+              "d": "Was die Gruppe geantwortet hat, und die Unterschiede zwischen Frauen und Männern."
+            },
+            {
+              "t": "Die Nachbesprechung",
+              "d": "Selbstzensur, Stereotype und Hebel, um etwas zu wagen."
+            }
+          ],
+          "extraTitle": "Warum es funktioniert",
+          "extraItems": [
+            "Anonyme Antworten, für offenere Worte",
+            "Ergebnisse, die der ganze Saal live sieht",
+            "Ein kurzes Format, das sich als Workshop oder Schulung fortsetzen lässt",
+            "Remote möglich, per Videokonferenz"
+          ],
+          "pillar": "Dieses Spiel bereitet <b>Säule 1 des WEL-Labels vor: Governance</b>.",
+          "brief": [
+            {
+              "b": "Dauer:",
+              "d": "ab 30 Min."
+            },
+            {
+              "b": "Ort:",
+              "d": "vor Ort oder remote"
+            }
+          ],
+          "note": "Dieses Quiz ist auch in die Schulung „Weibliche Führung“ integriert."
+        },
+        "escape-game": {
+          "ask": "Dieses Spiel anfragen",
+          "objIntro": "Nach dem Spiel können die Teilnehmenden:",
+          "programTitle": "Ablauf",
+          "questionH2": "Eine Frage zu diesem Spiel?",
+          "publics": "Alle Beschäftigten",
+          "crumb": "Alltagssexismus",
+          "tag": "Spiel · Im Team",
+          "h1": "Escape Game: <span class='it v'>raus aus dem Alltagssexismus</span>",
+          "lead": "Ein Teamerlebnis, um sexistische Alltagssituationen zu entschlüsseln.",
+          "formats": [
+            {
+              "b": "Spiel",
+              "d": "1 Std."
+            },
+            {
+              "b": "Teams",
+              "d": "zu 5 bis 6"
+            }
+          ],
+          "presentation": "In Teams von fünf bis sechs Personen haben die Teilnehmenden 45 Minuten Zeit, um einem gewöhnlichen Arbeitstag zu entkommen. Jedes Rätsel verbirgt eine Situation von Sexismus: Um den Code zu erhalten, muss man die problematische Bemerkung erkennen und die Form von Sexismus benennen, die sie veranschaulicht.",
+          "objectives": [
+            "Alltagssexismus in alltäglichen Dokumenten und Gesprächen erkennen.",
+            "Seine drei Formen benennen: verdeckt, wohlwollend und feindselig.",
+            "Zusammenarbeiten, um herauszufinden, wie man reagiert."
+          ],
+          "program": [
+            {
+              "t": "Das Briefing",
+              "d": "Die Regeln, die Teams und die Stoppuhr."
+            },
+            {
+              "t": "Die Rätsel",
+              "d": "E-Mails, Besprechungsprotokolle, Stellenbeschreibungen, die zu entschlüsseln sind."
+            },
+            {
+              "t": "Die Flucht",
+              "d": "Der letzte Code, der im Wettlauf gegen die Zeit zu finden ist."
+            },
+            {
+              "t": "Die Nachbesprechung",
+              "d": "15 Minuten, um die Situationen und die richtigen Reflexe noch einmal durchzugehen."
+            }
+          ],
+          "extraTitle": "Warum es funktioniert",
+          "extraItems": [
+            "Gemeinsam gegen die Zeit zu arbeiten schafft einen echten Teammoment",
+            "Wir behalten besser, was wir selbst entdecken",
+            "Mehrere Teams parallel, mit einer gemeinsamen Rangliste",
+            "Mehrere Standorte können gleichzeitig spielen"
+          ],
+          "pillar": "Dieses Spiel bereitet <b>Säule 3 des WEL-Labels vor: Prävention von Sexismus und Belästigung</b>.",
+          "brief": [
+            {
+              "b": "Dauer:",
+              "d": "1 Std. (45 Min. Spiel, 15 Min. Nachbesprechung)"
+            },
+            {
+              "b": "Gruppe:",
+              "d": "Teams von 5 bis 6, mehrere parallel"
+            },
+            {
+              "b": "Ort:",
+              "d": "vor Ort"
+            }
+          ],
+          "note": "Lässt sich mit dem Vortrag am Vormittag zu einem Thementag kombinieren.",
+          "relatedTags": {
+            "sexisme-ordinaire": "Schulung · Führungskräfte"
+          }
+        },
+        "theatre-forum": {
+          "crumb": "Alltagssexismus",
+          "tag": "Workshop · Theater · Mit Ça fait sens",
+          "h1": "Das <span class='it v'>Forumtheater</span>",
+          "lead": "Eine Szene von Alltagssexismus wird gespielt und dann vom Publikum erneut gespielt, um das Ende zu ändern.",
+          "formats": [
+            {
+              "b": "Workshop",
+              "d": "1 Std. 30 Min."
+            },
+            {
+              "b": "Schauspielende",
+              "d": "professionell"
+            }
+          ],
+          "ask": "Diesen Workshop anfragen",
+          "presentation": "Konzipiert und moderiert mit Ça fait sens, der Agentur von Carole Sens, spezialisiert auf unsichtbare Behinderung, psychische Gesundheit und Lebensqualität am Arbeitsplatz, bringt das Forumtheater eine Situation aus dem Arbeitsleben auf die Bühne, inspiriert von wahren Begebenheiten und mit Ihnen entwickelt. Dann wird die Szene erneut gespielt: Das Publikum kann sie jederzeit anhalten, den Platz einer Figur einnehmen und eine andere Reaktion ausprobieren. Alle sehen live, was den weiteren Verlauf der Geschichte verändert.",
+          "objectives": [
+            "Die Mechanismen des Alltagssexismus in einer lebendigen Situation erkennen.",
+            "Reaktionsweisen ausprobieren, als Zeugin oder Zeuge wie als betroffene Person.",
+            "Eine gemeinsame Diskussion eröffnen, ohne Schuldige zu benennen."
+          ],
+          "programTitle": "Ablauf",
+          "program": [
+            {
+              "t": "Die Szene",
+              "d": "Eine Situation, die ein erstes Mal ohne Unterbrechung gespielt wird."
+            },
+            {
+              "t": "Das Forum",
+              "d": "Die Szene wird erneut gespielt: Das Publikum hält sie an und schlägt andere Reaktionen vor."
+            },
+            {
+              "t": "Die Versuche",
+              "d": "Freiwillige kommen auf die Bühne und ändern das Ende."
+            },
+            {
+              "t": "Die Nachbesprechung",
+              "d": "Input, rechtlicher Rahmen und Handlungshebel."
+            }
+          ],
+          "extraTitle": "Warum es funktioniert",
+          "extraItems": [
+            "Ein gemeinsam entwickeltes Szenario auf Grundlage von Situationen aus Ihrer Branche",
+            "Das Publikum wird zum Akteur: Man behält, was man ausprobiert hat",
+            "Niemand ist verpflichtet, auf die Bühne zu kommen",
+            "Zwei Themen: Alltagssexismus oder psychische Gesundheit, Mental Load und unsichtbare Behinderung"
+          ],
+          "pillar": "Dieser Einsatz bereitet <b>Säule 3 des WEL-Labels vor: Prävention von Sexismus und Belästigung</b>.",
+          "publics": "Alle Beschäftigten",
+          "brief": [
+            {
+              "b": "Dauer:",
+              "d": "1 Std. 30 Min."
+            },
+            {
+              "b": "Gruppe:",
+              "d": "bis zu rund hundert Personen"
+            },
+            {
+              "b": "Ort:",
+              "d": "vor Ort"
+            }
+          ],
+          "note": "Gemeinsam moderiert mit Ça fait sens, der Agentur von Carole Sens, spezialisiert auf unsichtbare Behinderung, psychische Gesundheit und Lebensqualität am Arbeitsplatz.",
+          "questionH2": "Eine Frage zu diesem Einsatz?"
+        },
+        "sante-des-femmes": {
+          "crumb": "Frauengesundheit, Behinderung & Lebensqualität am Arbeitsplatz",
+          "tag": "Schulung · Frauengesundheit",
+          "h1": "Tabus rund um <span class='it v'>die Frauengesundheit</span> abbauen",
+          "lead": "Endometriose, Wechseljahre, Andropause, unsichtbare Behinderungen: Orientierung, um darüber zu sprechen und Unterstützung zu finden, unter Wahrung der Privatsphäre.",
+          "formats": [
+            {
+              "b": "Schulung",
+              "d": "ab 1 Std."
+            },
+            {
+              "b": "Vortrag",
+              "d": "1 Std., Austausch inbegriffen"
+            }
+          ],
+          "presentation": "Endometriose, hormonelle Umstellungen, Wechseljahre, Andropause: Realitäten, die die Energie und die Laufbahnen vieler Beschäftigter belasten, oft im Stillen und nicht immer diagnostiziert. Diese Schulung gibt Orientierung, um unbefangen darüber zu sprechen, die möglichen Anpassungen zu kennen und zu wissen, an wen man sich wenden kann, ohne je ins Intime zu gehen.",
+          "objectives": [
+            "Die wichtigsten Themen der Frauengesundheit bei der Arbeit verstehen.",
+            "Die Rechte, Anpassungen und verfügbaren Ressourcen kennen.",
+            "Respektvoll darüber sprechen können, als Kollegin oder Kollege wie als Führungskraft."
+          ],
+          "programTitle": "Ablauf",
+          "program": [
+            {
+              "t": "Worum geht es?",
+              "d": "Endometriose, Wechseljahre, Andropause, unsichtbare Behinderungen."
+            },
+            {
+              "t": "Die Auswirkungen bei der Arbeit",
+              "d": "Müdigkeit, Präsentismus, Gefühl mangelnder Legitimität, Laufbahnen."
+            },
+            {
+              "t": "Was es gibt",
+              "d": "Arbeitsplatzanpassungen, Arbeitsmedizin, RQTH (die offizielle französische Anerkennung als Arbeitnehmer mit Behinderung), interne Regelungen."
+            },
+            {
+              "t": "Darüber sprechen",
+              "d": "Die richtigen Worte und die Reflexe der Führungskraft, unter Wahrung der Privatsphäre."
+            }
+          ],
+          "extraItems": [
+            "Quiz, um das eigene Wissen zu testen und Vorurteile abzubauen",
+            "Erfahrungsberichte und reale Situationen",
+            "Zeit für freien Austausch, ohne Wertung",
+            "Konkrete Orientierung, die nach der Sitzung bleibt"
+          ],
+          "pillar": "Dieser Einsatz bereitet <b>Säule 4 des WEL-Labels vor: Work-Life-Balance, Elternschaft und pflegende Angehörige</b>.",
+          "publics": "Alle Beschäftigten · Führungskräfte",
+          "brief": [
+            {
+              "b": "Schulung:",
+              "d": "ab 1 Std."
+            },
+            {
+              "b": "Auch als Vortrag verfügbar:",
+              "d": "1 Std., Austausch inbegriffen"
+            },
+            {
+              "b": "Ort:",
+              "d": "vor Ort oder remote"
+            }
+          ],
+          "note": "In Zusammenarbeit mit Ça fait sens, der Agentur von Carole Sens, spezialisiert auf unsichtbare Behinderung, psychische Gesundheit und Lebensqualität am Arbeitsplatz.",
+          "questionH2": "Eine Frage zu diesem Einsatz?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Beschäftigte, Führungskräfte · Ab 1 Std."
+          }
+        },
+        "jeu-handicaps-invisibles": {
+          "crumb": "Frauengesundheit, Behinderung & Lebensqualität am Arbeitsplatz",
+          "tag": "Spiel · Mit Ça fait sens",
+          "h1": "Das Spiel der <span class='it v'>unsichtbaren Behinderungen</span>",
+          "lead": "Ein kooperatives Spiel, um zu verstehen, warum diese Schwierigkeiten bei Frauen häufiger unbemerkt bleiben.",
+          "formats": [
+            {
+              "b": "Spiel",
+              "d": "ab 30 Min."
+            },
+            {
+              "b": "Spielbrett",
+              "d": "6 Spielende"
+            }
+          ],
+          "ask": "Dieses Spiel anfragen",
+          "presentation": "Rund um ein Spielbrett verkörpern sechs Spielende Kolleginnen und Kollegen, von denen einige mit einer unsichtbaren Behinderung leben. Nur die Hälfte offenbart zu Beginn der Partie die Behinderung ihrer Figur. Alle steuern ihre Anzeige der psychischen Gesundheit angesichts der Herausforderungen des Alltags, und der Sieg ist gemeinschaftlich: Alle müssen die Partie „im grünen Bereich“ beenden.",
+          "objIntro": "Nach dem Spiel können die Teilnehmenden:",
+          "objectives": [
+            "Verstehen, was unsichtbare Behinderungen bei der Arbeit umfassen.",
+            "Die Auswirkungen der Behinderung auf die psychische Gesundheit ermessen, individuell und kollektiv.",
+            "Die Diagnoseunterschiede zwischen Frauen und Männern erkennen.",
+            "Die Anpassungen und Gesten erkennen, die helfen."
+          ],
+          "programTitle": "Ablauf",
+          "program": [
+            {
+              "t": "Die Figuren",
+              "d": "Alle ziehen eine Figur, manche Behinderungen bleiben verborgen."
+            },
+            {
+              "t": "Die Herausforderungen",
+              "d": "Herausforderungs- und Ereigniskarten: Jede Anzeige wird auf die Probe gestellt."
+            },
+            {
+              "t": "Die Ressourcen",
+              "d": "Arbeitsplatzanpassungen, Zuhören, gegenseitige Hilfe, um Punkte zurückzugewinnen."
+            },
+            {
+              "t": "Die Nachbesprechung",
+              "d": "Was das Spiel offenbart, wichtige Zahlen und bestehende Regelungen."
+            }
+          ],
+          "extraTitle": "Warum es funktioniert",
+          "extraItems": [
+            "Ein gemeinschaftlicher Sieg, der gegenseitige Hilfe wertschätzt",
+            "Verborgene Figuren, so nah wie möglich an der Realität",
+            "Ressourcenkarten aus echten bewährten Praktiken",
+            "Zwei Gruppen parallel möglich"
+          ],
+          "pillar": "Dieses Spiel bereitet <b>Säule 4 des WEL-Labels vor: Work-Life-Balance, Elternschaft und pflegende Angehörige</b>.",
+          "publics": "Alle Beschäftigten",
+          "brief": [
+            {
+              "b": "Dauer:",
+              "d": "20 Min. Spiel, gefolgt von einer Nachbesprechung"
+            },
+            {
+              "b": "Gruppe:",
+              "d": "6 Spielende pro Spielbrett, 2 Spielbretter parallel"
+            },
+            {
+              "b": "Ort:",
+              "d": "vor Ort"
+            }
+          ],
+          "note": "Konzipiert mit Ça fait sens, der Agentur von Carole Sens, spezialisiert auf unsichtbare Behinderung, psychische Gesundheit und Lebensqualität am Arbeitsplatz. Die Leistungen von Carole Sens können unter bestimmten Voraussetzungen von Ihrer Behindertenabgabe abzugsfähig sein.",
+          "questionH2": "Eine Frage zu diesem Spiel?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Beschäftigte, Führungskräfte · Ab 1 Std."
+          }
+        },
+        "duerp-genre": {
+          "crumb": "Frauengesundheit, Behinderung & Lebensqualität am Arbeitsplatz",
+          "tag": "Prävention · Maßgeschneidert",
+          "h1": "Ihr <span class='it v'>geschlechtersensibles DUERP</span>",
+          "lead": "Die spezifischen Risiken für Frauen und für Männer in Ihr DUERP (das in Frankreich vorgeschriebene Dokument zur Gefährdungsbeurteilung) integrieren.",
+          "formats": [
+            {
+              "b": "Begleitung",
+              "d": "maßgeschneidert"
+            },
+            {
+              "b": "Mit",
+              "d": "Ça fait sens"
+            }
+          ],
+          "ask": "Begleitung anfragen",
+          "presentation": "Frauen und Männer sind nicht denselben beruflichen Risiken ausgesetzt, und nicht auf dieselbe Weise: Körperhaltungen, für männliche Körpermaße konzipierte Ausrüstung, psychosoziale Risiken, sexistische und sexuelle Gewalt, reproduktive Gesundheit. Wir helfen Ihnen, diese Unterschiede in Ihrem DUERP sichtbar zu machen und daraus einen passenden Präventionsplan abzuleiten.",
+          "objIntro": "Was Sie erhalten:",
+          "objectives": [
+            "Die beruflichen Risiken erkennen, die sich je nach Geschlecht unterscheiden.",
+            "Sexistische und sexuelle Gewalt in die Gefährdungsbeurteilung integrieren.",
+            "Gezielte und nachverfolgte Präventionsmaßnahmen entwickeln."
+          ],
+          "programTitle": "Die Schritte",
+          "program": [
+            {
+              "t": "Die Abgrenzung",
+              "d": "Umfang, Arbeitseinheiten und verfügbare Daten."
+            },
+            {
+              "t": "Die Analyse",
+              "d": "Nach Geschlecht aufgeschlüsselte Daten, Unfälle, Krankschreibungen, Arbeitssituationen."
+            },
+            {
+              "t": "Die Aktualisierung",
+              "d": "Die geschlechtsspezifischen Risiken, in Ihr DUERP integriert."
+            },
+            {
+              "t": "Der Präventionsplan",
+              "d": "Priorisierte Maßnahmen, Verantwortliche und Indikatoren zur Nachverfolgung."
+            }
+          ],
+          "extraTitle": "Unser Ansatz",
+          "extraItems": [
+            "Eine Arbeit, die gemeinsam mit Ihrer HR-Abteilung, Ihren Fachkräften für Prävention und dem CSE (Comité social et économique, der französischen Arbeitnehmervertretung) geleistet wird",
+            "Nach Geschlecht aufgeschlüsselte Daten, um die Abweichungen zu objektivieren",
+            "Ein operatives Dokument, kein weiterer Bericht",
+            "Verbundene Expertise in beruflicher Gleichstellung und Gesundheit am Arbeitsplatz"
+          ],
+          "pillar": "Dieser Einsatz bereitet <b>Säule 3 des WEL-Labels vor: Prävention von Sexismus und Belästigung</b>.",
+          "publics": "HR · Fachkräfte für Prävention · CSE",
+          "brief": [
+            {
+              "b": "Dauer:",
+              "d": "maßgeschneidert, je nach Ihrem Umfang"
+            },
+            {
+              "b": "Ort:",
+              "d": "vor Ort und remote"
+            }
+          ],
+          "note": "In Zusammenarbeit mit Ça fait sens, der Agentur von Carole Sens, spezialisiert auf unsichtbare Behinderung, psychische Gesundheit und Lebensqualität am Arbeitsplatz.",
+          "questionH2": "Eine Frage zu diesem Einsatz?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Beschäftigte, Führungskräfte · Ab 1 Std."
+          }
+        },
+        "parentalite": {
+          "crumb": "Elternschaft & Work-Life-Balance",
+          "tag": "Schulung · WEL-Leitfaden",
+          "h1": "Elternschaft <span class='it v'>in ihrer Vielfalt</span>",
+          "lead": "Kinderwunschbehandlung, Adoption, Co-Elternschaft, Patchworkfamilien, perinatale Trauer, Rolle der Väter: die Vielfalt der Lebenswege und die richtigen Reflexe.",
+          "formats": [
+            {
+              "b": "Schulung",
+              "d": "ab 1 Std."
+            },
+            {
+              "b": "Vortrag",
+              "d": "1 Std., Austausch inbegriffen"
+            }
+          ],
+          "presentation": "Hinter dem Wort „Elternteil“ stehen sehr unterschiedliche Realitäten: Kinderwunschbehandlung, Adoption, Co-Elternschaft, Patchworkfamilien, perinatale Trauer, Väter, die ihre Rolle voll einnehmen wollen. Diese Schulung hilft, diese Lebenswege zu verstehen, und gibt Teams und Führungskräften die richtigen Reflexe für den Alltag. Sie stützt sich auf den WEL-Leitfaden zur Elternschaft, der den Teilnehmenden ausgehändigt wird.",
+          "objectives": [
+            "Die Vielfalt der Wege in die Elternschaft verstehen.",
+            "Die Rechte, Auszeiten und bestehenden Regelungen kennen.",
+            "Als Führungskraft die richtigen Reflexe haben, vor, während und nach einer Auszeit."
+          ],
+          "programTitle": "Ablauf",
+          "program": [
+            {
+              "t": "Die Lebenswege",
+              "d": "Kinderwunschbehandlung, Adoption, Co-Elternschaft, Patchworkfamilien."
+            },
+            {
+              "t": "Die sensiblen Momente",
+              "d": "Ankündigung, Abwesenheiten, perinatale Trauer, Rückkehr aus der Auszeit."
+            },
+            {
+              "t": "Die Rolle der Väter",
+              "d": "Vaterschaftsurlaub, Aufgabenteilung, Stereotype."
+            },
+            {
+              "t": "Die richtigen Reflexe",
+              "d": "Was die Führungskraft tun kann, und der WEL-Leitfaden zur Elternschaft."
+            }
+          ],
+          "extraItems": [
+            "Quiz zu Auszeiten und Regelungen",
+            "Reale Situationen und Austausch unter den Teilnehmenden",
+            "Der WEL-Leitfaden zur Elternschaft für alle Teilnehmenden",
+            "Ein an Ihre Vereinbarungen und internen Regelungen angepasster Inhalt"
+          ],
+          "pillar": "Dieser Einsatz bereitet <b>Säule 4 des WEL-Labels vor: Work-Life-Balance, Elternschaft und pflegende Angehörige</b>.",
+          "publics": "Alle Beschäftigten · Führungskräfte · HR",
+          "brief": [
+            {
+              "b": "Schulung:",
+              "d": "ab 1 Std."
+            },
+            {
+              "b": "Auch als Vortrag verfügbar:",
+              "d": "1 Std., Austausch inbegriffen"
+            },
+            {
+              "b": "Ort:",
+              "d": "vor Ort oder remote"
+            }
+          ],
+          "note": "Der WEL-Leitfaden zur Elternschaft kann in Ihren Farben gestaltet werden.",
+          "questionH2": "Eine Frage zu diesem Einsatz?"
+        },
+        "equilibre-des-temps-de-vie": {
+          "crumb": "Elternschaft & Work-Life-Balance",
+          "tag": "Schulung",
+          "h1": "Work-<span class='it v'>Life-Balance</span>",
+          "lead": "Homeoffice, Rückkehr aus dem Mutterschaftsurlaub, Rolle als pflegende Angehörige, Mental Load: Grenzen setzen und die eigenen Rechte kennen.",
+          "formats": [
+            {
+              "b": "Schulung",
+              "d": "ab 1 Std."
+            },
+            {
+              "b": "Vortrag",
+              "d": "1 Std."
+            }
+          ],
+          "presentation": "Homeoffice, ausgedehnte Arbeitszeiten, Rückkehr aus dem Mutterschaftsurlaub, ein kranker Angehöriger, der zu begleiten ist: Die Grenze zwischen Berufs- und Privatleben verschwimmt zunehmend, und der Mental Load lastet noch immer stärker auf den Frauen. Diese Schulung hilft allen, Grenzen zu setzen, die eigenen Rechte und die Regelungen zu kennen und mit der eigenen Führungskraft darüber zu sprechen.",
+          "objectives": [
+            "Verstehen, was Mental Load umfasst und welche Auswirkungen er hat.",
+            "Die Rechte und Regelungen kennen: Homeoffice, Recht auf Nichterreichbarkeit, Auszeiten, pflegende Angehörige.",
+            "Grenzen setzen und den Dialog mit der eigenen Führungskraft eröffnen können."
+          ],
+          "programTitle": "Ablauf",
+          "program": [
+            {
+              "t": "Wo stehen wir?",
+              "d": "Quiz zu Work-Life-Balance und Mental Load."
+            },
+            {
+              "t": "Die Schlüsselmomente",
+              "d": "Rückkehr aus der Auszeit, Pflege von Angehörigen, Homeoffice, Arbeitszeiten."
+            },
+            {
+              "t": "Die Rechte und Regelungen",
+              "d": "Nichterreichbarkeit, Auszeiten, Anpassungen, interne Vereinbarungen."
+            },
+            {
+              "t": "Ins Handeln kommen",
+              "d": "Grenzen setzen, darüber sprechen, und die Rolle der Führungskraft."
+            }
+          ],
+          "extraItems": [
+            "Quiz, um die eigene Situation einzuschätzen",
+            "Reale Situationen und Austausch in Kleingruppen",
+            "Konkrete Hebel, individuell und kollektiv",
+            "Ein an Ihre internen Vereinbarungen angepasster Inhalt"
+          ],
+          "pillar": "Dieser Einsatz bereitet <b>Säule 4 des WEL-Labels vor: Work-Life-Balance, Elternschaft und pflegende Angehörige</b>.",
+          "publics": "Alle Beschäftigten",
+          "brief": [
+            {
+              "b": "Schulung:",
+              "d": "ab 1 Std."
+            },
+            {
+              "b": "Auch als Vortrag verfügbar:",
+              "d": "1 Std."
+            },
+            {
+              "b": "Ort:",
+              "d": "vor Ort oder remote"
+            }
+          ],
+          "note": "Eine Version für Führungskräfte ist möglich, mit Schwerpunkt auf der Arbeitsorganisation im Team.",
+          "questionH2": "Eine Frage zu diesem Einsatz?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Beschäftigte, Führungskräfte · Ab 1 Std."
+          }
+        },
+        "autonomie-financiere": {
+          "crumb": "Karrieren & Führung",
+          "tag": "Schulung",
+          "h1": "Finanzielle Unabhängigkeit: <span class='it v'>was sich schon heute entscheidet</span>",
+          "lead": "Teilzeit, Auszeiten, Trennung: was die eigene Laufbahn und die künftige Rente belastet und an wen man sich wenden kann.",
+          "formats": [
+            {
+              "b": "Schulung",
+              "d": "ab 1 Std."
+            },
+            {
+              "b": "Vortrag",
+              "d": "1 Std."
+            }
+          ],
+          "presentation": "Teilzeit, Elternzeit, Trennung, eine unterbrochene Karriere, um einen Angehörigen zu begleiten: Entscheidungen, die im Laufe des Lebens getroffen werden und Jahre später Gehalt und Rente belasten. Frauen sind davon am stärksten betroffen. Diese Schulung gibt einfache Orientierung, um diese Auswirkungen zu verstehen und zu wissen, an wen man sich wenden kann, ohne je eine individuelle Finanzberatung zu geben.",
+          "objectives": [
+            "Verstehen, was die eigene Einkommensentwicklung und die künftige Rente beeinflusst.",
+            "Die Rechte und Regelungen kennen: Rente, Teilzeit, Auszeiten.",
+            "Wissen, wo man verlässliche Informationen findet und an wen man sich wenden kann."
+          ],
+          "programTitle": "Ablauf",
+          "program": [
+            {
+              "t": "Die Vorurteile",
+              "d": "Quiz zu Gehalts- und Rentenunterschieden."
+            },
+            {
+              "t": "Die Momente, die zählen",
+              "d": "Teilzeit, Auszeiten, Trennung, Pflege von Angehörigen."
+            },
+            {
+              "t": "Die Rechte und Regelungen",
+              "d": "Rente, Zusatzbeiträge, betriebliches Sparen, interne Vereinbarungen."
+            },
+            {
+              "t": "Die Ressourcen",
+              "d": "Wo man sich informiert und an wen man sich wenden kann."
+            }
+          ],
+          "extraItems": [
+            "Quiz und konkrete Fälle",
+            "Einfache Simulationen, ohne personenbezogene Daten",
+            "Verlässliche Orientierung und offizielle Ressourcen",
+            "Ein an die Regelungen Ihres Unternehmens angepasster Inhalt"
+          ],
+          "pillar": "Dieser Einsatz bereitet <b>Säule 2 des WEL-Labels vor: Entgeltgleichheit</b>.",
+          "publics": "Alle Beschäftigten",
+          "brief": [
+            {
+              "b": "Schulung:",
+              "d": "ab 1 Std."
+            },
+            {
+              "b": "Auch als Vortrag verfügbar:",
+              "d": "1 Std."
+            },
+            {
+              "b": "Ort:",
+              "d": "vor Ort oder remote"
+            }
+          ],
+          "note": "Diese Schulung ersetzt keine individuelle Finanzberatung.",
+          "questionH2": "Eine Frage zu diesem Einsatz?"
+        }
+      }
+    },
+    "notFound": {
+      "title": "Seite <span class='it v'>nicht gefunden</span>",
+      "text": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+      "home": "Zurück zur Startseite",
+      "formations": "Unsere Schulungen ansehen"
+    }
   }
 }

@@ -18,19 +18,20 @@ export interface RouteDefinition {
   meta: Record<Language, RouteMeta>;
 }
 
-/** Pages translated into English and Spanish so far: the other languages fall back to the French meta. */
+/** Pages translated into English, Spanish and German so far: the other languages fall back to the French meta. */
 const frOnly = (
   path: string,
   title: string,
   description: string,
   en: RouteMeta,
-  es: RouteMeta
+  es: RouteMeta,
+  de: RouteMeta
 ): RouteDefinition => ({
   path,
   meta: Object.fromEntries(
     LANGUAGES.map((lang) => [
       lang,
-      lang === "en" ? en : lang === "es" ? es : { title, description },
+      lang === "en" ? en : lang === "es" ? es : lang === "de" ? de : { title, description },
     ])
   ) as Record<Language, RouteMeta>,
 });
@@ -283,7 +284,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Gender equality benchmark: see where you stand | WEL",
       description: "Position your company against its sector or measure practices across your network: a gender equality benchmark to target your actions." },
     { title: "Benchmark de igualdad entre mujeres y hombres | WEL",
-      description: "Sitúe su empresa frente a su sector o mida las prácticas de su red: un benchmark de igualdad entre mujeres y hombres para orientar sus acciones." }
+      description: "Sitúe su empresa frente a su sector o mida las prácticas de su red: un benchmark de igualdad entre mujeres y hombres para orientar sus acciones." },
+    { title: "Benchmark zur Gleichstellung von Frauen und Männern | WEL",
+      description: "Verorten Sie Ihr Unternehmen gegenüber seiner Branche oder messen Sie die Praktiken Ihres Netzwerks: ein Gleichstellungs-Benchmark für gezielte Maßnahmen." }
   ),
   frOnly(
     "/conseil",
@@ -292,7 +295,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Workplace gender equality consulting | WEL",
       description: "Equality agreement, pay transparency, gender balance in senior leadership, prevention of sexism: consulting engagements focused on your issues." },
     { title: "Consultoría en igualdad profesional | WEL",
-      description: "Acuerdo de igualdad, transparencia salarial, mujeres en puestos de dirección, prevención del sexismo: misiones de consultoría centradas en sus retos." }
+      description: "Acuerdo de igualdad, transparencia salarial, mujeres en puestos de dirección, prevención del sexismo: misiones de consultoría centradas en sus retos." },
+    { title: "Beratung zur beruflichen Gleichstellung | WEL",
+      description: "Gleichstellungsvereinbarung, Entgelttransparenz, Frauen in Führungspositionen, Prävention von Sexismus: Beratungsprojekte zu Ihren Themen." }
   ),
   frOnly(
     "/formations",
@@ -301,7 +306,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Gender equality and sexism training | WEL",
       description: "Training, workshops and games to raise awareness among your teams: everyday sexism, harassment officers, bias, women's health, parenthood." },
     { title: "Formaciones en igualdad y sexismo | WEL",
-      description: "Formaciones, talleres y juegos para sensibilizar a sus equipos: sexismo cotidiano, referente de acoso, sesgos, salud de las mujeres, parentalidad." }
+      description: "Formaciones, talleres y juegos para sensibilizar a sus equipos: sexismo cotidiano, referente de acoso, sesgos, salud de las mujeres, parentalidad." },
+    { title: "Schulungen zu Gleichstellung und Sexismus | WEL",
+      description: "Schulungen, Workshops und Spiele zur Sensibilisierung Ihrer Teams: Alltagssexismus, Belästigung, Vorurteile, Frauengesundheit, Elternschaft." }
   ),
   frOnly(
     "/formations/sexisme-ordinaire",
@@ -310,7 +317,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Everyday sexism training for companies | WEL",
       description: "Spot normalised sexist behaviours, understand their effects and know how to react: everyday sexism training for your teams." },
     { title: "Formación sobre sexismo cotidiano en la empresa | WEL",
-      description: "Detectar los comportamientos sexistas normalizados, comprender sus efectos y saber reaccionar: una formación sobre el sexismo cotidiano para sus equipos." }
+      description: "Detectar los comportamientos sexistas normalizados, comprender sus efectos y saber reaccionar: una formación sobre el sexismo cotidiano para sus equipos." },
+    { title: "Schulung Alltagssexismus im Unternehmen | WEL",
+      description: "Normalisierte sexistische Verhaltensweisen erkennen, ihre Auswirkungen verstehen und reagieren können: eine Schulung zum Alltagssexismus für Ihre Teams." }
   ),
   frOnly(
     "/formations/referent-harcelement",
@@ -319,7 +328,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Sexual harassment officer training | WEL",
       description: "Master your role as officer for sexual harassment and sexist behaviour, and adopt the right reflexes when a report is made." },
     { title: "Formación para referentes de acoso sexual | WEL",
-      description: "Dominar la función de referente de acoso sexual y conductas sexistas, y adoptar los reflejos adecuados ante una denuncia." }
+      description: "Dominar la función de referente de acoso sexual y conductas sexistas, y adoptar los reflejos adecuados ante una denuncia." },
+    { title: "Schulung Ansprechperson bei sexueller Belästigung | WEL",
+      description: "Die Rolle als Ansprechperson bei sexueller Belästigung und sexistischem Verhalten beherrschen und bei einer Meldung richtig reagieren." }
   ),
   frOnly(
     "/formations/handicaps-invisibles-sante-mentale",
@@ -328,7 +339,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Invisible disabilities and mental health training | WEL",
       description: "Understand why invisible disabilities and mental health disorders remain less often identified in women, and their effects at work." },
     { title: "Formación: discapacidades invisibles y salud mental | WEL",
-      description: "Comprender por qué las discapacidades invisibles y los trastornos de salud mental se detectan menos en las mujeres, y sus efectos en el trabajo." }
+      description: "Comprender por qué las discapacidades invisibles y los trastornos de salud mental se detectan menos en las mujeres, y sus efectos en el trabajo." },
+    { title: "Unsichtbare Behinderungen & psychische Gesundheit | WEL",
+      description: "Verstehen, warum unsichtbare Behinderungen und psychische Störungen bei Frauen seltener erkannt werden, und welche Folgen das bei der Arbeit hat." }
   ),
   frOnly(
     "/formations/leadership-au-feminin",
@@ -337,7 +350,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Women's leadership training | WEL",
       description: "Assert your leadership, gain visibility and overcome the obstacles to career development: training for women in work." },
     { title: "Formación en liderazgo femenino | WEL",
-      description: "Afirmar su liderazgo, ganar visibilidad y superar los frenos a la evolución profesional: una formación para mujeres en activo." }
+      description: "Afirmar su liderazgo, ganar visibilidad y superar los frenos a la evolución profesional: una formación para mujeres en activo." },
+    { title: "Schulung Weibliche Führung | WEL",
+      description: "Die eigene Führungsrolle behaupten, Sichtbarkeit gewinnen und Hindernisse für die berufliche Entwicklung überwinden: eine Schulung für berufstätige Frauen." }
   ),
   frOnly(
     "/formations/biais-inconscients",
@@ -346,7 +361,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Unconscious bias training for managers | WEL",
       description: "Recruitment, appraisal, promotion: training to spot the unconscious biases that influence managers' decisions." },
     { title: "Formación en sesgos inconscientes para managers | WEL",
-      description: "Contratación, evaluación, promoción: una formación para detectar los sesgos inconscientes que influyen en las decisiones de los managers." }
+      description: "Contratación, evaluación, promoción: una formación para detectar los sesgos inconscientes que influyen en las decisiones de los managers." },
+    { title: "Schulung Unbewusste Vorurteile für Führungskräfte | WEL",
+      description: "Recruiting, Beurteilung, Beförderung: eine Schulung, um die unbewussten Vorurteile zu erkennen, die Entscheidungen von Führungskräften beeinflussen." }
   ),
   frOnly(
     "/formations/place-des-hommes",
@@ -355,7 +372,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Gender equality: what place for men? | WEL",
       description: "Training to make workplace equality a collective project, driven by the women and the men of the company alike." },
     { title: "Igualdad: ¿qué lugar para los hombres? | WEL",
-      description: "Una formación para hacer de la igualdad profesional un proyecto colectivo, impulsado tanto por las mujeres como por los hombres de la empresa." }
+      description: "Una formación para hacer de la igualdad profesional un proyecto colectivo, impulsado tanto por las mujeres como por los hombres de la empresa." },
+    { title: "Gleichstellung: Welcher Platz für die Männer? | WEL",
+      description: "Eine Schulung, um berufliche Gleichstellung zu einem gemeinsamen Projekt zu machen, getragen von Frauen wie von Männern im Unternehmen." }
   ),
   frOnly(
     "/formations/cartes-sur-table",
@@ -364,7 +383,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Cards on the table game: let's talk about sexism! | WEL",
       description: "Our flagship game in 30 minutes: characterise everyday sexist situations and find the right reflexes, as a team." },
     { title: "Juego Cartas sobre la mesa: ¡hablemos de sexismo! | WEL",
-      description: "Nuestro juego estrella en 30 minutos: calificar situaciones sexistas cotidianas y encontrar los reflejos adecuados, en equipo." }
+      description: "Nuestro juego estrella en 30 minutos: calificar situaciones sexistas cotidianas y encontrar los reflejos adecuados, en equipo." },
+    { title: "Spiel Karten auf den Tisch: Reden wir über Sexismus! | WEL",
+      description: "Unser wichtigstes Spiel in 30 Minuten: sexistische Alltagssituationen einordnen und im Team die richtigen Reflexe finden." }
   ),
   frOnly(
     "/formations/quiz-buzzer",
@@ -373,7 +394,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Gender equality buzzer quiz | WEL",
       description: "In teams, buzzer in hand: a quiz to dispel preconceived ideas about gender equality, in good spirits." },
     { title: "Quiz con pulsador sobre igualdad | WEL",
-      description: "Por equipos, pulsador en mano: un quiz para derribar las ideas preconcebidas sobre la igualdad entre mujeres y hombres, con buen humor." }
+      description: "Por equipos, pulsador en mano: un quiz para derribar las ideas preconcebidas sobre la igualdad entre mujeres y hombres, con buen humor." },
+    { title: "Buzzer-Quiz zur Gleichstellung | WEL",
+      description: "In Teams, den Buzzer in der Hand: ein Quiz, das Vorurteile zur Gleichstellung von Frauen und Männern in guter Stimmung abbaut." }
   ),
   frOnly(
     "/formations/cartes-a-gratter",
@@ -382,7 +405,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Gender equality scratch cards | WEL",
       description: "Scratch cards to deconstruct preconceived ideas, on the theme of your choice: facilitated by WEL or self-service." },
     { title: "Tarjetas rasca sobre igualdad | WEL",
-      description: "Tarjetas rasca para desmontar las ideas preconcebidas, sobre el tema que usted elija: dinamizadas por WEL o en autoservicio." }
+      description: "Tarjetas rasca para desmontar las ideas preconcebidas, sobre el tema que usted elija: dinamizadas por WEL o en autoservicio." },
+    { title: "Rubbelkarten zur Gleichstellung | WEL",
+      description: "Rubbelkarten, um Vorurteile abzubauen, zum Thema Ihrer Wahl: von WEL moderiert oder zur Selbstbedienung." }
   ),
   frOnly(
     "/formations/oser-ou-ne-pas-oser",
@@ -391,7 +416,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "“To dare or not to dare?” quiz | WEL",
       description: "5 professional situations, anonymous answers and a group debrief to talk about equality with complete frankness." },
     { title: "Quiz «¿Atreverse o no atreverse?» | WEL",
-      description: "5 situaciones profesionales, respuestas anónimas y una puesta en común colectiva para hablar de igualdad con total franqueza." }
+      description: "5 situaciones profesionales, respuestas anónimas y una puesta en común colectiva para hablar de igualdad con total franqueza." },
+    { title: "Quiz „Wagen oder nicht wagen?“ | WEL",
+      description: "5 berufliche Situationen, anonyme Antworten und eine gemeinsame Nachbesprechung, um ganz offen über Gleichstellung zu sprechen." }
   ),
   frOnly(
     "/formations/escape-game",
@@ -400,7 +427,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Everyday sexism escape game for companies | WEL",
       description: "A team escape game to decode situations of everyday sexism and find the right responses together." },
     { title: "Escape game sobre sexismo cotidiano en la empresa | WEL",
-      description: "Un escape game en equipo para descifrar las situaciones de sexismo cotidiano y encontrar juntos las respuestas adecuadas." }
+      description: "Un escape game en equipo para descifrar las situaciones de sexismo cotidiano y encontrar juntos las respuestas adecuadas." },
+    { title: "Escape Game Alltagssexismus im Unternehmen | WEL",
+      description: "Ein Escape Game im Team, um Situationen von Alltagssexismus zu entschlüsseln und gemeinsam die richtigen Antworten zu finden." }
   ),
   frOnly(
     "/formations/theatre-forum",
@@ -409,7 +438,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Forum theatre on everyday sexism | WEL",
       description: "A scene of everyday sexism is performed, then replayed by the audience to change its ending. With the agency Ça fait sens." },
     { title: "Teatro foro sobre sexismo cotidiano | WEL",
-      description: "Una escena de sexismo cotidiano representada y, después, representada de nuevo por el público para cambiar su final. Con la agencia Ça fait sens." }
+      description: "Una escena de sexismo cotidiano representada y, después, representada de nuevo por el público para cambiar su final. Con la agencia Ça fait sens." },
+    { title: "Forumtheater zum Alltagssexismus | WEL",
+      description: "Eine Szene von Alltagssexismus wird gespielt und dann vom Publikum erneut gespielt, um ihr Ende zu ändern. Mit der Agentur Ça fait sens." }
   ),
   frOnly(
     "/formations/sante-des-femmes",
@@ -418,7 +449,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Women's health at work workshop | WEL",
       description: "Endometriosis, menopause, andropause: reference points for talking about them at work and finding support, while respecting privacy." },
     { title: "Taller de salud de las mujeres en el trabajo | WEL",
-      description: "Endometriosis, menopausia, andropausia: referencias para hablar de ello en el trabajo y encontrar apoyos, respetando la vida privada." }
+      description: "Endometriosis, menopausia, andropausia: referencias para hablar de ello en el trabajo y encontrar apoyos, respetando la vida privada." },
+    { title: "Workshop Frauengesundheit bei der Arbeit | WEL",
+      description: "Endometriose, Wechseljahre, Andropause: Orientierung, um bei der Arbeit darüber zu sprechen und Unterstützung zu finden, unter Wahrung der Privatsphäre." }
   ),
   frOnly(
     "/formations/jeu-handicaps-invisibles",
@@ -427,7 +460,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "The invisible disabilities game | WEL",
       description: "A cooperative game, designed with Ça fait sens, to understand why invisible disabilities go unnoticed more often in women." },
     { title: "Juego de las discapacidades invisibles | WEL",
-      description: "Un juego cooperativo, diseñado con Ça fait sens, para comprender por qué las discapacidades invisibles pasan más desapercibidas en las mujeres." }
+      description: "Un juego cooperativo, diseñado con Ça fait sens, para comprender por qué las discapacidades invisibles pasan más desapercibidas en las mujeres." },
+    { title: "Spiel der unsichtbaren Behinderungen | WEL",
+      description: "Ein kooperatives Spiel, konzipiert mit Ça fait sens, um zu verstehen, warum unsichtbare Behinderungen bei Frauen häufiger unbemerkt bleiben." }
   ),
   frOnly(
     "/formations/duerp-genre",
@@ -436,7 +471,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Gender-sensitive DUERP: gender in risk assessment | WEL",
       description: "Integrate the risks specific to women and to men into your DUERP, the mandatory French occupational risk assessment document." },
     { title: "DUERP con perspectiva de género | WEL",
-      description: "Integrar los riesgos propios de las mujeres y de los hombres en su DUERP, el documento único francés de evaluación de riesgos laborales." }
+      description: "Integrar los riesgos propios de las mujeres y de los hombres en su DUERP, el documento único francés de evaluación de riesgos laborales." },
+    { title: "Geschlechtersensibles DUERP | WEL",
+      description: "Die spezifischen Risiken für Frauen und Männer in Ihr DUERP integrieren, das in Frankreich vorgeschriebene Dokument zur Gefährdungsbeurteilung." }
   ),
   frOnly(
     "/formations/parentalite",
@@ -445,7 +482,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Parenthood in the workplace training | WEL",
       description: "Assisted reproduction, adoption, co-parenting, perinatal bereavement, the place of fathers: the diversity of paths to parenthood and the right reflexes at work." },
     { title: "Formación sobre parentalidad en la empresa | WEL",
-      description: "Reproducción asistida, adopción, coparentalidad, duelo perinatal, lugar de los padres: la diversidad de las trayectorias y los reflejos adecuados." }
+      description: "Reproducción asistida, adopción, coparentalidad, duelo perinatal, lugar de los padres: la diversidad de las trayectorias y los reflejos adecuados." },
+    { title: "Schulung Elternschaft im Unternehmen | WEL",
+      description: "Kinderwunschbehandlung, Adoption, Co-Elternschaft, perinatale Trauer, Rolle der Väter: die Vielfalt der Wege in die Elternschaft und die richtigen Reflexe." }
   ),
   frOnly(
     "/formations/equilibre-des-temps-de-vie",
@@ -454,7 +493,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Work-life balance training | WEL",
       description: "Remote working, return from leave, the role of carer, mental load: set your limits and know your rights to balance work and personal life." },
     { title: "Formación en equilibrio de los tiempos de vida | WEL",
-      description: "Teletrabajo, regreso del permiso, papel de persona cuidadora, carga mental: poner límites y conocer sus derechos para conciliar vida profesional y personal." }
+      description: "Teletrabajo, regreso del permiso, papel de persona cuidadora, carga mental: poner límites y conocer sus derechos para conciliar vida profesional y personal." },
+    { title: "Schulung Work-Life-Balance | WEL",
+      description: "Homeoffice, Rückkehr aus der Auszeit, Pflege von Angehörigen, Mental Load: Grenzen setzen und die eigenen Rechte kennen, um Beruf und Privates zu vereinbaren." }
   ),
   frOnly(
     "/formations/autonomie-financiere",
@@ -463,7 +504,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Women's financial independence training | WEL",
       description: "Part-time work, leave, separation: what weighs on female employees' financial trajectory and future pension, and who to turn to." },
     { title: "Formación en autonomía financiera de las mujeres | WEL",
-      description: "Tiempo parcial, permisos, separación: lo que pesa sobre la trayectoria financiera y la futura pensión de las trabajadoras, y a quién dirigirse." }
+      description: "Tiempo parcial, permisos, separación: lo que pesa sobre la trayectoria financiera y la futura pensión de las trabajadoras, y a quién dirigirse." },
+    { title: "Schulung Finanzielle Unabhängigkeit von Frauen | WEL",
+      description: "Teilzeit, Auszeiten, Trennung: was die finanzielle Laufbahn und die künftige Rente von Arbeitnehmerinnen belastet und an wen man sich wenden kann." }
   ),
   frOnly(
     "/conferences",
@@ -472,7 +515,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Workplace equality talks for companies | WEL",
       description: "Tailor-made interactive talks, from 1h to 1h30, led by Eugénie Druart and experts in gender equality." },
     { title: "Conferencias de igualdad profesional en la empresa | WEL",
-      description: "Conferencias interactivas a medida, de 1 h a 1 h 30, impartidas por Eugénie Druart y por ponentes expertos en igualdad entre mujeres y hombres." }
+      description: "Conferencias interactivas a medida, de 1 h a 1 h 30, impartidas por Eugénie Druart y por ponentes expertos en igualdad entre mujeres y hombres." },
+    { title: "Vorträge zur beruflichen Gleichstellung | WEL",
+      description: "Maßgeschneiderte interaktive Vorträge von 1 Std. bis 1 Std. 30 Min., gehalten von Eugénie Druart und Fachleuten für die Gleichstellung von Frauen und Männern." }
   ),
   frOnly(
     "/ressources",
@@ -481,7 +526,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Workplace gender equality resources | WEL",
       description: "Articles, analysis, Parenthood guide and IPEP®: resources to advance gender equality in your organisation." },
     { title: "Recursos sobre igualdad profesional | WEL",
-      description: "Artículos, análisis, Guía de la parentalidad e IPEP®: recursos para hacer progresar la igualdad entre mujeres y hombres en su organización." }
+      description: "Artículos, análisis, Guía de la parentalidad e IPEP®: recursos para hacer progresar la igualdad entre mujeres y hombres en su organización." },
+    { title: "Ressourcen zur beruflichen Gleichstellung | WEL",
+      description: "Artikel, Analysen, Leitfaden zur Elternschaft und IPEP®: Ressourcen, um die Gleichstellung von Frauen und Männern in Ihrer Organisation voranzubringen." }
   ),
   frOnly(
     "/ressources/directive-transparence-salariale",
@@ -490,7 +537,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Pay transparency directive: where does France stand? | WEL",
       description: "Bill no. 944, the end of the Index égalité, seven indicators, right to information: an update on pay transparency and the work to get under way." },
     { title: "Directiva de transparencia salarial: Francia | WEL",
-      description: "Proyecto de ley n.º 944, fin del Index égalité, siete indicadores, derecho a la información: balance de la transparencia salarial en Francia." }
+      description: "Proyecto de ley n.º 944, fin del Index égalité, siete indicadores, derecho a la información: balance de la transparencia salarial en Francia." },
+    { title: "Entgelttransparenzrichtlinie: Wo steht Frankreich? | WEL",
+      description: "Gesetzentwurf Nr. 944, Ende des Index égalité, sieben Indikatoren, Auskunftsrecht: der Stand der Entgelttransparenz in Frankreich." }
   ),
   frOnly(
     "/ressources/accord-egalite-professionnelle",
@@ -499,7 +548,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Workplace equality agreement: negotiate and renew | WEL",
       description: "Obligations, areas of action, duration, action plan, 1% penalty: the method for negotiating a first equality agreement or renewing one successfully." },
     { title: "Acuerdo de igualdad: negociar y renovar | WEL",
-      description: "Obligaciones, ámbitos de acción, duración, plan de acción, penalización del 1 %: el método para negociar o renovar un acuerdo de igualdad." }
+      description: "Obligaciones, ámbitos de acción, duración, plan de acción, penalización del 1 %: el método para negociar o renovar un acuerdo de igualdad." },
+    { title: "Gleichstellungsvereinbarung: verhandeln und erneuern | WEL",
+      description: "Pflichten, Handlungsfelder, Laufzeit, Aktionsplan, Strafzahlung von 1 %: die Methode, um eine Gleichstellungsvereinbarung zu verhandeln oder zu erneuern." }
   ),
   frOnly(
     "/ressources/label-egalite-femmes-hommes",
@@ -508,7 +559,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Workplace equality label: how to choose? | WEL",
       description: "WEL, AFNOR Égalité label, GEEIS, EDGE: scope, requirements, duration, deliverables. The criteria for choosing the right gender equality label." },
     { title: "Sello de igualdad profesional: ¿cómo elegirlo? | WEL",
-      description: "WEL, sello Égalité AFNOR, GEEIS, EDGE: perímetro, exigencias, duración, entregables. Los criterios para elegir el sello de igualdad adecuado." }
+      description: "WEL, sello Égalité AFNOR, GEEIS, EDGE: perímetro, exigencias, duración, entregables. Los criterios para elegir el sello de igualdad adecuado." },
+    { title: "Gleichstellungslabel: Wie wählt man es aus? | WEL",
+      description: "WEL, Label Égalité AFNOR, GEEIS, EDGE: Geltungsbereich, Anforderungen, Laufzeit, Ergebnisse. Die Kriterien für die Wahl des passenden Gleichstellungslabels." }
   ),
   frOnly(
     "/ressources/sante-mentale-femmes-travail",
@@ -517,7 +570,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Women's mental health at work: levers for action | WEL",
       description: "73% of women have experienced a work-related mental health disorder. Causes, costs and six levers for action: lessons from the WEL x Ça fait sens webinar." },
     { title: "Salud mental de las mujeres en el trabajo | WEL",
-      description: "El 73 % de las mujeres ha sufrido un trastorno de salud mental ligado al trabajo. Causas, costes y seis palancas: el webinar WEL x Ça fait sens." }
+      description: "El 73 % de las mujeres ha sufrido un trastorno de salud mental ligado al trabajo. Causas, costes y seis palancas: el webinar WEL x Ça fait sens." },
+    { title: "Psychische Gesundheit von Frauen bei der Arbeit | WEL",
+      description: "73 % der Frauen haben eine arbeitsbedingte psychische Störung erlebt. Ursachen, Kosten und sechs Hebel: das Webinar WEL x Ça fait sens." }
   ),
   frOnly(
     "/ressources/diagnostic-tardif-femmes-travail",
@@ -526,7 +581,9 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "ADHD, autism, endometriosis: late diagnosis | WEL",
       description: "Women are diagnosed years later for ADHD, autism or endometriosis. Consequences at work and concrete actions for the employer." },
     { title: "TDAH, autismo, endometriosis: diagnóstico tardío | WEL",
-      description: "Las mujeres son diagnosticadas años más tarde de TDAH, autismo o endometriosis. Consecuencias en el trabajo y acciones concretas para el empleador." }
+      description: "Las mujeres son diagnosticadas años más tarde de TDAH, autismo o endometriosis. Consecuencias en el trabajo y acciones concretas para el empleador." },
+    { title: "ADHS, Autismus, Endometriose: die späte Diagnose | WEL",
+      description: "Frauen erhalten die Diagnose ADHS, Autismus oder Endometriose Jahre später. Folgen bei der Arbeit und konkrete Maßnahmen für den Arbeitgeber." }
   ),
 ];
 
