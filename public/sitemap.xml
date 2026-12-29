@@ -276,6 +276,171 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.womenequitylabel.fr/formations/sexisme-ordinaire</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/sexisme-ordinaire" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/en/formations/sexisme-ordinaire</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/sexisme-ordinaire" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/es/formations/sexisme-ordinaire</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/sexisme-ordinaire" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/de/formations/sexisme-ordinaire</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/sexisme-ordinaire" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/sv/formations/sexisme-ordinaire</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/sexisme-ordinaire" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/sexisme-ordinaire" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/formations/referent-harcelement</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/referent-harcelement" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/en/formations/referent-harcelement</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/referent-harcelement" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/es/formations/referent-harcelement</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/referent-harcelement" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/de/formations/referent-harcelement</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/referent-harcelement" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/sv/formations/referent-harcelement</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/referent-harcelement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/referent-harcelement" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/formations/handicaps-invisibles-sante-mentale</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/handicaps-invisibles-sante-mentale" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/en/formations/handicaps-invisibles-sante-mentale</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/handicaps-invisibles-sante-mentale" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/es/formations/handicaps-invisibles-sante-mentale</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/handicaps-invisibles-sante-mentale" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/de/formations/handicaps-invisibles-sante-mentale</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/handicaps-invisibles-sante-mentale" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.womenequitylabel.fr/sv/formations/handicaps-invisibles-sante-mentale</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.womenequitylabel.fr/es/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.womenequitylabel.fr/de/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.womenequitylabel.fr/sv/formations/handicaps-invisibles-sante-mentale" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.womenequitylabel.fr/formations/handicaps-invisibles-sante-mentale" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.womenequitylabel.fr/conferences</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.womenequitylabel.fr/conferences" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.womenequitylabel.fr/en/conferences" />

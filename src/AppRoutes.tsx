@@ -15,6 +15,7 @@ import Formations from "./pages/Formations.tsx";
 import Conferences from "./pages/Conferences.tsx";
 import Ressources from "./pages/Ressources.tsx";
 import Article from "./pages/Article.tsx";
+import FormationDetail from "./pages/FormationDetail.tsx";
 
 const AppRoutes = () => (
   <Routes>
@@ -30,6 +31,7 @@ const AppRoutes = () => (
     <Route path="/benchmark" element={<Benchmark />} />
     <Route path="/conseil" element={<Conseil />} />
     <Route path="/formations" element={<Formations />} />
+    <Route path="/formations/:slug" element={<FormationDetail />} />
     <Route path="/conferences" element={<Conferences />} />
     <Route path="/ressources" element={<Ressources />} />
     <Route path="/ressources/:slug" element={<Article />} />

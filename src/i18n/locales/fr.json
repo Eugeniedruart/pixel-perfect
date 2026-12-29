@@ -1937,6 +1937,194 @@
           }
         }
       }
+    },
+    "formationPages": {
+      "common": {
+        "crumb": "Formations",
+        "presentation": "Présentation",
+        "objectives": "Objectifs",
+        "objIntro": "À l'issue de la formation, les participant·es sauront :",
+        "program": "Programme",
+        "participate": "Des formations qui font participer",
+        "participateItems": [
+          "Quiz interactifs pour tester ses perceptions et déconstruire certaines idées reçues",
+          "Jeux et mises en situation inspirés d'événements réellement vécus en entreprise",
+          "Cartes de discussion pour ouvrir le débat sans culpabiliser",
+          "Sondages en direct et échanges avec les participant·es",
+          "Défis et leviers d'action directement transposables au quotidien",
+          "Études de cas et décisions collectives"
+        ],
+        "label": "Découvrir le label",
+        "brief": "En bref",
+        "publics": "Publics :",
+        "alsoConf": "Aussi disponible en conférence :",
+        "place": "<b>Lieu :</b> sur place ou à distance",
+        "price": "<b>Tarif :</b> sur devis",
+        "custom": "Format et contenu personnalisables selon vos enjeux et vos publics.",
+        "ask": "Demander cette formation",
+        "book": "Réserver 30 min d'échange",
+        "related": "Vous aimerez aussi",
+        "questionH2": "Une question sur cette formation ?",
+        "questionP": "Nous revenons vers vous avec une proposition adaptée à vos équipes."
+      },
+      "cards": {
+        "sexisme-ordinaire": {
+          "tag": "Formation · Sexisme ordinaire",
+          "title": "Le sexisme ordinaire : ce que nous ne voyons plus",
+          "meta": "Tous collaborateurs · Dès ½ journée"
+        },
+        "referent-harcelement": {
+          "tag": "Formation · Référent·es",
+          "title": "Référent·e harcèlement : savoir repérer, savoir agir",
+          "meta": "Référent·es harcèlement · Dès ½ journée"
+        },
+        "handicaps-invisibles-sante-mentale": {
+          "tag": "Formation",
+          "title": "Handicaps invisibles & santé mentale : les femmes sous les radars",
+          "meta": "Tous collaborateurs · Dès ½ journée"
+        },
+        "place-des-hommes": {
+          "tag": "Formation",
+          "title": "Égalité femmes-hommes : quelle place pour les hommes ?",
+          "meta": "Tous collaborateurs · Dès ½ journée"
+        },
+        "biais-inconscients": {
+          "tag": "Formation · Managers",
+          "title": "Biais inconscients : décidons-nous vraiment objectivement ?",
+          "meta": "Managers · Dès ½ journée"
+        }
+      },
+      "items": {
+        "sexisme-ordinaire": {
+          "crumb": "Sexisme ordinaire",
+          "tag": "Formation · Sexisme ordinaire",
+          "h1": "Le sexisme ordinaire : <span class='it v'>ce que nous ne voyons plus</span>",
+          "lead": "Repérer les comportements banalisés, comprendre leurs effets et savoir réagir.",
+          "formats": [
+            {
+              "b": "Atelier managers / RH",
+              "d": "½ journée"
+            },
+            {
+              "b": "Formation",
+              "d": "½ journée"
+            }
+          ],
+          "presentation": "Le sexisme ordinaire ne fait pas de bruit : une blague en réunion, une interruption, un « c'était pour rire ». Prises une à une, ces remarques semblent anodines ; mises bout à bout, elles pèsent sur la confiance, l'engagement et les parcours. Depuis 2015, le Code du travail interdit tout agissement sexiste. Et pourtant, la plupart du temps, nous ne le remarquons pas.",
+          "objectives": [
+            "Distinguer sexisme hostile, bienveillant et masqué.",
+            "Développer la capacité à repérer les remarques et comportements devenus ordinaires.",
+            "S'entraîner à intervenir comme témoin, manager ou personne concernée."
+          ],
+          "program": [
+            {
+              "t": "Où commence le sexisme ?",
+              "d": "Quiz et situations du quotidien."
+            },
+            {
+              "t": "Les formes banalisées",
+              "d": "Humour, interruptions, apparence, maternité, compétences."
+            },
+            {
+              "t": "Jeu « Cartes sur table »",
+              "d": "Identifier et qualifier des situations."
+            },
+            {
+              "t": "Réagir concrètement",
+              "d": "Questionner, recadrer, soutenir, documenter et orienter."
+            }
+          ],
+          "pillar": "Cette formation prépare le <b>pilier 3 du label WEL : prévention du sexisme et du harcèlement</b>.",
+          "publics": "Tous collaborateurs · Managers · RH",
+          "conf": "1h à 1h30",
+          "note": "Jeu de cartes anti-sexisme : session de 30 minutes sur l'heure du déjeuner."
+        },
+        "referent-harcelement": {
+          "crumb": "Sexisme ordinaire",
+          "tag": "Formation · Référent·es",
+          "h1": "Référent·e harcèlement : <span class='it v'>savoir repérer</span>, savoir agir",
+          "lead": "Maîtriser son rôle et adopter les bons réflexes face à un signalement.",
+          "formats": [
+            {
+              "b": "Formation",
+              "d": "½ journée"
+            },
+            {
+              "b": "Formation approfondie",
+              "d": "1 journée"
+            }
+          ],
+          "objectives": [
+            "Comprendre le rôle, le périmètre et les responsabilités du ou de la référent·e.",
+            "Savoir distinguer conflit, agissement sexiste, harcèlement sexuel et agression sexuelle.",
+            "Savoir accueillir un signalement, orienter, tracer et contribuer au traitement de la situation."
+          ],
+          "program": [
+            {
+              "t": "Le cadre",
+              "d": "Cadre légal, obligations de l'employeur et articulation CSE / RH / management."
+            },
+            {
+              "t": "Signaux faibles et qualification",
+              "d": "À partir de cas pratiques."
+            },
+            {
+              "t": "Conduite d'un entretien d'écoute",
+              "d": "Posture, questions, confidentialité et traçabilité."
+            },
+            {
+              "t": "De l'alerte à l'action",
+              "d": "Orientation, enquête interne, prévention et communication."
+            }
+          ],
+          "pillar": "Cette formation prépare le <b>pilier 3 du label WEL : prévention du sexisme et du harcèlement</b>.",
+          "publics": "Référent·es harcèlement · CSE · RH · Prévention",
+          "note": "Adaptation possible aux procédures internes de l'entreprise."
+        },
+        "handicaps-invisibles-sante-mentale": {
+          "crumb": "Santé des femmes, handicap & QVCT",
+          "tag": "Formation",
+          "h1": "Handicaps invisibles &amp; santé mentale : <span class='it v'>les femmes sous les radars</span>",
+          "lead": "Comprendre pourquoi certaines difficultés restent moins repérées chez les femmes, et leurs conséquences au travail.",
+          "formats": [
+            {
+              "b": "Atelier participatif",
+              "d": "½ journée"
+            },
+            {
+              "b": "Formation approfondie",
+              "d": "½ journée"
+            }
+          ],
+          "objectives": [
+            "Mieux comprendre les handicaps invisibles et les enjeux de santé mentale au travail.",
+            "Identifier les biais de genre pouvant influencer le repérage, le diagnostic et la prise en charge.",
+            "Donner aux équipes et aux managers des repères pour ouvrir le dialogue et favoriser l'inclusion."
+          ],
+          "program": [
+            {
+              "t": "Handicaps invisibles et santé mentale",
+              "d": "De quoi parle-t-on ?"
+            },
+            {
+              "t": "Femmes sous les radars",
+              "d": "Manifestations moins reconnues, stratégies de compensation et biais."
+            },
+            {
+              "t": "Impacts professionnels",
+              "d": "Charge cognitive, épuisement, sentiment d'illégitimité et parcours."
+            },
+            {
+              "t": "Posture et solutions",
+              "d": "Écoute, aménagements, ressources internes, RQTH et prévention."
+            }
+          ],
+          "pillar": "Cette formation prépare le <b>pilier 4 du label WEL : équilibre des temps de vie</b>.",
+          "publics": "Tous collaborateurs · Managers · RH · QVCT · Mission handicap",
+          "conf": "1h à 1h30",
+          "note": "En collaboration avec Ça fait sens, l'agence de Carole Sens spécialisée dans le handicap invisible, la santé mentale et la qualité de vie au travail."
+        }
+      }
     }
   }
 }

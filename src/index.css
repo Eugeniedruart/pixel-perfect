@@ -505,3 +505,11 @@
 .w2 .art table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .w2 .art th,.w2 .art td{min-width:120px}
 }
+
+/* ===== WEL v2 – pages détail des formations ===== */
+.w2 .fbox{background:#fff;border-radius:24px;padding:32px;box-shadow:0 6px 20px rgba(54,50,50,.12);display:flex;flex-direction:column;gap:14px}
+.w2 .fbox h2{margin:0;font-size:26px;font-weight:500}
+.w2 .fbox p{margin:0;font-size:16.5px;line-height:1.55}
+.w2 .chk{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:16.5px}
+.w2 .chk li{display:flex;gap:10px}
+.w2 .chk li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:#6666D9}

@@ -314,6 +314,21 @@ export const routeDefinitions: RouteDefinition[] = [
     "Formations, ateliers et jeux pour sensibiliser vos équipes : sexisme ordinaire, référent·e harcèlement, biais, santé des femmes, parentalité."
   ),
   frOnly(
+    "/formations/sexisme-ordinaire",
+    "Formation sexisme ordinaire en entreprise | WEL",
+    "Repérer les comportements sexistes banalisés, comprendre leurs effets et savoir réagir : une formation sur le sexisme ordinaire pour vos équipes."
+  ),
+  frOnly(
+    "/formations/referent-harcelement",
+    "Formation référent·e harcèlement sexuel | WEL",
+    "Maîtriser son rôle de référent·e harcèlement sexuel et agissements sexistes, et adopter les bons réflexes face à un signalement."
+  ),
+  frOnly(
+    "/formations/handicaps-invisibles-sante-mentale",
+    "Formation handicaps invisibles et santé mentale | WEL",
+    "Comprendre pourquoi handicaps invisibles et troubles de santé mentale restent moins repérés chez les femmes, et leurs effets au travail."
+  ),
+  frOnly(
     "/conferences",
     "Conférences égalité professionnelle en entreprise | WEL",
     "Des conférences interactives sur mesure, de 1 h à 1 h 30, animées par Eugénie Druart et des expert·es de l'égalité femmes-hommes."
