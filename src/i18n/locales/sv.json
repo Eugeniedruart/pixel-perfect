@@ -714,5 +714,2435 @@
         "labelDate": "2026"
       }
     ]
+  },
+  "v2": {
+    "header": {
+      "navLabel": "Huvudmeny",
+      "openMenu": "Öppna menyn",
+      "closeMenu": "Stäng menyn",
+      "nav": {
+        "label": "Märkningen",
+        "benchmark": "Benchmark",
+        "conseil": "Rådgivning",
+        "formations": "Utbildningar",
+        "conferences": "Föreläsningar",
+        "ressources": "Resurser"
+      },
+      "cta": "Testa min behörighet"
+    },
+    "footer": {
+      "tagline": "WEL – Women Equity Label · Referensen för jämställdhet i arbetslivet mellan kvinnor och män",
+      "linkedin": "LinkedIn",
+      "mentions": "Juridisk information",
+      "privacy": "Sekretess",
+      "cookies": "Cookies"
+    },
+    "home": {
+      "eyebrow": "WEL (Women Equity Label)",
+      "h1": "WEL, referensmärkningen <br>för jämställdhet i arbetslivet <br><span class=\"it\">mellan kvinnor och män</span>",
+      "ctaTest": "Testa min behörighet",
+      "ctaLabel": "Jag vill bli Welbelliserad",
+      "tagline": "Första europeiska märkningen som certifierar och stödjer företag",
+      "trust": {
+        "title": "De litar på oss",
+        "sub": "Certifierade företag, stödda organisationer och partner i WEL-ekosystemet",
+        "seenIn": "Sedd i"
+      },
+      "why": {
+        "st": "Varför WEL-märkningen",
+        "h2": "Vad märkningen <span class=\"it v\">förändrar för dig</span>",
+        "intro": "WEL i siffror, hos de företag vi stödjer:",
+        "stats": [
+          {
+            "n": "−2 punkter",
+            "l": "i löneskillnad mellan kvinnor och män"
+          },
+          {
+            "n": "+20 %",
+            "l": "jämnare könsfördelning vid rekrytering"
+          },
+          {
+            "n": "+14 %",
+            "l": "fler kvinnor befordrade till chefspositioner"
+          }
+        ],
+        "note": "Genomsnitt uppmätta hos de företag som WEL stödde mellan 2025 och 2026.",
+        "passedH2": "De har gått <span class=\"it v\">via WEL</span>",
+        "seeLabeled": "Se de certifierade företagen →"
+      },
+      "testimonials": [
+        {
+          "alt": "Clémentine Chevrier",
+          "q": "”WEL-märkningen var för oss ett tillfälle att lyfta fram vårt engagemang, både internt och externt.”",
+          "name": "Clémentine Chevrier",
+          "role": "HR-ansvarig, Valeuriad"
+        },
+        {
+          "alt": "Xavier Maire",
+          "q": "”Tanken är inte bara att få en stämpel som säger att vi har en märkning, utan att kunna utvecklas tillsammans med hjälp av ett utifrånperspektiv.”",
+          "name": "Xavier Maire",
+          "role": "Grundare, Kanoma"
+        },
+        {
+          "alt": "Cassandre Guillet",
+          "q": "”Vi uppskattade verkligen det stöd som ingår i märkningen: hos WEL finns ett genuint engagemang.”",
+          "name": "Cassandre Guillet",
+          "role": "HR-ansvarig, inkludering och mångfald, Kanoma"
+        },
+        {
+          "alt": "Stéphane Maisonneuve",
+          "q": "”Att driva ett initiativ med WEL gör att vi inte vilar på våra lagrar och att vi får en spegel av våra insatser.”",
+          "name": "Stéphane Maisonneuve",
+          "role": "Vice vd, Valeuriad"
+        },
+        {
+          "alt": "Nabila Hocquard",
+          "q": "”Jag tyckte att insatsen var särskilt intressant och dynamisk, inte minst tack vare de olika spelen och rollspelen som erbjöds.”",
+          "name": "Nabila Hocquard",
+          "role": "Kommunikations- och marknadsansvarig, CSR-ansvarig, Mobiapps"
+        },
+        {
+          "alt": "Prolasers team",
+          "q": "”WEL förenar expertis, pedagogik och lyhördhet för att effektivt driva vårt projekt framåt. Ett samarbete av hög kvalitet som vi rekommenderar.”",
+          "name": "Jean-Marc Aubineau",
+          "role": "Vd och grundare, Prolaser"
+        },
+        {
+          "alt": "Annabelle Sadet",
+          "q": "”Den här märkningen var inte bara en handlingsplan: det var också ett helt ekosystem, ett stöd från A till Ö.”",
+          "name": "Annabelle Sadet",
+          "role": "HR-ansvarig, Mobiapps"
+        },
+        {
+          "alt": "Arnaud Guibret",
+          "q": "”Stödet från WEL-märkningens team gjorde att vi på rekordtid fick en diagnos och en handlingsplan som var helt anpassade till vår organisation.”",
+          "name": "Arnaud Guibret",
+          "role": "HR-ansvarig, La Cité des Congrès de Nantes"
+        }
+      ],
+      "label": {
+        "st": "WEL-märkningen",
+        "h2": "Mycket mer än en poäng: en diagnos, en handlingsplan och ett <span class=\"it v\">erkännande</span>",
+        "svgAria": "WEL:s referensram och dess 4 pelare: 1 Styrning, 2 Lika lön, 3 Förebyggande av sexism och trakasserier, 4 Balans mellan arbete och privatliv",
+        "pillarWord": "PELARE",
+        "center": "referensram",
+        "pillars": [
+          {
+            "name": "Styrning",
+            "lines": [
+              "Styrning"
+            ]
+          },
+          {
+            "name": "Lika lön",
+            "lines": [
+              "Lika lön"
+            ]
+          },
+          {
+            "name": "Förebyggande av sexism och trakasserier",
+            "lines": [
+              "Förebyggande",
+              "av sexism och",
+              "trakasserier"
+            ]
+          },
+          {
+            "name": "Balans mellan arbete och privatliv",
+            "lines": [
+              "Balans arbete",
+              "och privatliv"
+            ]
+          }
+        ],
+        "intro": "Märkningen bygger på <b>WEL:s referensram</b>: 4 pelare som täcker alla frågor om jämställdhet i arbetslivet, långt utöver indikatorerna i Index de l'égalité (Frankrikes obligatoriska jämställdhetsindex).",
+        "checks": [
+          {
+            "t": "Mätbara kriterier, inte egna försäkringar",
+            "d": "Varje svar bygger på dokumenterade belägg."
+          },
+          {
+            "t": "En oberoende etikkommitté",
+            "d": "Den värnar om referensramens stringens och integritet."
+          },
+          {
+            "t": "En referensram i linje med regelverket",
+            "d": "Index de l'égalité, loi Rixain (fransk lag om könskvotering i ledande befattningar), CSRD, EU-direktivet."
+          }
+        ],
+        "cta": "Jag vill bli Welbelliserad"
+      },
+      "offers": {
+        "st": "Våra erbjudanden",
+        "h2": "Mäta, agera, <span class=\"it v\">få erkännande</span>",
+        "badge": "★ Huvuderbjudande",
+        "items": [
+          {
+            "title": "Märkning",
+            "text": "Den första europeiska märkningen för jämställdhet i arbetslivet. Få erkännande för ditt engagemang och gå från mätning till handling, med en prioriterad plan och 3 års stöd.",
+            "cta": "Upptäck märkningen",
+            "alt": "Teamet på Valeuriad, ett WEL-certifierat företag"
+          },
+          {
+            "title": "Benchmark",
+            "text": "Se var du står i förhållande till din bransch, eller mät praxis i hela ditt nätverk, för att rikta in dig på de åtgärder som gör skillnad.",
+            "cta": "Läs mer +",
+            "alt": "Instrumentpanel för WEL-benchmarken"
+          },
+          {
+            "title": "Rådgivning",
+            "text": "Lönetransparens, kvinnors tillgång till ledande befattningar, förebyggande av sexism: ett uppdrag inriktat på din fråga.",
+            "cta": "Läs mer +",
+            "alt": "Två kollegor går igenom ett dokument"
+          },
+          {
+            "title": "Utbildningar och föreläsningar",
+            "text": "Interaktiva och lekfulla format för att öka medvetenheten i dina team och utveckla arbetssätten.",
+            "cta": "Läs mer +",
+            "alt": "En WEL-föreläsning inför en fullsatt sal"
+          }
+        ]
+      },
+      "video": {
+        "st": "Kundröst",
+        "h2": "De berättar om det <span class=\"it v\">bättre än vi</span>",
+        "intro": "Annabelle Sadet, HR-ansvarig på Mobiapps, berättar vad WEL-märkningen har gett hennes företag. <b class=\"nw\">Video · 45 s</b>",
+        "quote": "”Det var verkligen ett tillfälle för oss att komma igång och få konkreta åtgärder på plats.”",
+        "author": "<b>Annabelle Sadet</b>, HR-ansvarig, Mobiapps"
+      },
+      "faq": {
+        "st": "Vanliga frågor",
+        "items": [
+          {
+            "q": "Hur lång tid tar det att få märkningen?",
+            "a": "Från 6 veckor, från frågeformuläret till att certifikatet överlämnas."
+          },
+          {
+            "q": "Hur mycket tid kräver det av HR-teamen?",
+            "a": "Från två halvdagar: WEL är utformat för att ta så lite som möjligt av dina teams tid i anspråk."
+          },
+          {
+            "q": "Vad kostar märkningen?",
+            "a": "Från 4 900 € HT (exkl. moms). Priset beror sedan på antalet anställda och omfattningen: vi tar fram ett skräddarsytt förslag till dig."
+          },
+          {
+            "q": "Hur länge gäller märkningen?",
+            "a": "3 år, med stöd under hela perioden."
+          },
+          {
+            "q": "Kan vi börja utan att sikta på märkningen direkt?",
+            "a": "Ja: utbildning, benchmark eller enbart diagnos. Varje steg tillgodoräknas sedan i märkningen."
+          }
+        ]
+      },
+      "cta": {
+        "h2": "Tänk om ditt företag blev nästa <span class=\"it\">WEL-certifierade</span>?",
+        "btn1": "Testa min behörighet",
+        "btn2": "Boka 30 min samtal"
+      }
+    },
+    "benchmark": {
+      "st": "Jämställdhetsbenchmark",
+      "h1": "Vet var du står, <span class='it v'>för att agera bättre</span>",
+      "lead": "Två benchmarkar för att styra ditt jämställdhetsarbete: se var ditt företag står i sin bransch, eller mät praxis i hela ditt nätverk. Med riktade åtgärder som resultat.",
+      "cards": [
+        {
+          "tag": "Ditt företag",
+          "title": "Branschbenchmark",
+          "quote": "”Var står vi i förhållande till vår bransch?”",
+          "items": [
+            "Dina indikatorer jämförda med din bransch och dina konkurrenter",
+            "Data med angiven källa och datum",
+            "En grund för att sätta dina mål"
+          ],
+          "cta": "Se branschbenchmarken ↓"
+        },
+        {
+          "tag": "Ditt nätverk",
+          "title": "Nätverksbenchmark",
+          "quote": "”Hur långt har våra återförsäljare, dotterbolag och franchisetagare kommit?”",
+          "items": [
+            "Huvudkontorets vy: hela nätverket i en instrumentpanel",
+            "Enheternas vy: en poäng, ett märke och en handlingsplan för var och en",
+            "De enheter som kommit längst, redo för märkningen",
+            "En årlig upplaga för att mäta framstegen"
+          ],
+          "cta": "Se nätverksbenchmarken ↓"
+        }
+      ],
+      "sect": {
+        "kicker": "Branschbenchmark · ditt företag",
+        "h2": "Din position i förhållande till <span class='it v'>din bransch</span>",
+        "p": "En plattform som visar exakt var ditt företag står i förhållande till sin bransch och sina konkurrenter, innan du går vidare. Data med angiven källa och datum, anonymiserade.",
+        "videoAria": "Film: branschbenchmarken på 21 sekunder",
+        "steps": [
+          {
+            "n": "01",
+            "t": "Din position",
+            "d": "Dina indikatorer jämförda med medianen och bästa praxis i din bransch."
+          },
+          {
+            "n": "02",
+            "t": "Dina gap",
+            "d": "Din rankning, dina styrkor och dina prioriterade förbättringsområden."
+          },
+          {
+            "n": "03",
+            "t": "Dina åtgärdsförslag",
+            "d": "Konkreta åtgärdsförslag, inspirerade av arbetssätt som har visat sig fungera i din bransch."
+          }
+        ]
+      },
+      "net": {
+        "kicker": "Nätverksbenchmark · ditt nätverk",
+        "h2": "En plattform för att lyfta <span class='it lv'>hela ditt nätverk</span>",
+        "p": "Två vyer på samma plattform: huvudkontoret styr hela sitt nätverk, varje enhet ser sina egna resultat. En årlig upplaga gör det möjligt att mäta framstegen.",
+        "canInclude": "Ditt nätverk kan omfatta:",
+        "chips": [
+          "Återförsäljare",
+          "Dotterbolag",
+          "Franchisetagare",
+          "Leverantörer",
+          "Kontor och försäljningsställen"
+        ],
+        "imgAlt": "Instrumentpanel för WEL:s nätverksbenchmark",
+        "caption": "Illustrativt exempel, fiktiva data.",
+        "cols": [
+          {
+            "t": "Huvudkontorets vy",
+            "items": [
+              "Hela nätverkets deltagande, per region och per storlek",
+              "Nätverkets genomsnittliga poäng och dess fördelning per mognadsnivå",
+              "De enheter som är redo att ansöka om WEL-märkningen",
+              "Nätverkets styrkor och prioriteringar inom de 4 pelarna",
+              "Utvecklingen från en upplaga till nästa, och en årsrapport"
+            ]
+          },
+          {
+            "t": "Enheternas vy",
+            "items": [
+              "Sin poäng av 100 och sin nivå: Grund, Framsteg eller Excellens",
+              "Sin anonyma placering bland jämförbara enheter",
+              "Sina resultat inom var och en av de 4 pelarna",
+              "Sina nästa steg: en handlingsplan, därefter ansökan om WEL-märkningen"
+            ]
+          },
+          {
+            "t": "Konfidentialitet",
+            "items": [
+              "WEL genomför benchmarken i egenskap av oberoende tredje part",
+              "Huvudkontoret får endast tillgång till konsoliderade data; varje enhet väljer vad den delar",
+              "Jämförelserna visas bara för tillräckligt representativa grupper"
+            ]
+          }
+        ],
+        "videoAria": "Film: nätverksbenchmarken på 23 sekunder"
+      },
+      "table": {
+        "st": "Sammanfattning",
+        "h2": "Bransch eller nätverk: <span class='it v'>skillnaderna</span>",
+        "colA": "Branschbenchmark",
+        "colB": "Nätverksbenchmark",
+        "rows": [
+          {
+            "h": "Frågan",
+            "a": "Var står mitt företag i förhållande till sin bransch och sina konkurrenter?",
+            "b": "Hur långt har mitt nätverk kommit, enhet för enhet?"
+          },
+          {
+            "h": "För vem",
+            "a": "Ett företag, ett dotterbolag, en anläggning",
+            "b": "En nätverksledning: återförsäljare, dotterbolag, franchisetagare, leverantörer"
+          },
+          {
+            "h": "Data",
+            "a": "Data från din bransch och dina konkurrenter, med angiven källa och anonymiserade",
+            "b": "Onlineformulär som fylls i av varje enhet"
+          },
+          {
+            "h": "Leverans",
+            "a": "Din position i siffror i förhållande till branschen",
+            "b": "Instrumentpanel för huvudkontoret; poäng, märke och handlingsplan för varje enhet"
+          },
+          {
+            "h": "Takt",
+            "a": "En upplaga per år för att mäta framstegen",
+            "b": "En upplaga per år för att mäta framstegen"
+          }
+        ]
+      },
+      "pillars": {
+        "st": "Den gemensamma ramen",
+        "h2": "De 4 pelarna <span class='it v'>i WEL-märkningen</span>",
+        "p": "Båda benchmarkarna bygger på WEL-märkningens referensram: deras resultat ingår fullt ut i arbetet mot märkningen.",
+        "word": "PELARE",
+        "names": [
+          "Styrning",
+          "Lika lön",
+          "Förebyggande av sexism och trakasserier",
+          "Balans mellan arbete och privatliv"
+        ]
+      },
+      "practical": {
+        "title": "I praktiken",
+        "rows": [
+          "<b>Demo:</b> 45 min, efter bokning",
+          "<b>Data:</b> med angiven källa och datum, anonymiserade",
+          "<b>Pris:</b> offert, beroende på omfattning"
+        ],
+        "cta": "Boka en demo"
+      },
+      "cta": {
+        "h2": "Benchmarken, <span class='it'>första steget</span> mot märkningen",
+        "p": "Benchmarken fastställer var du står inom de 4 pelarna. De företag och enheter som kommit längst kan sedan ansöka direkt om WEL-märkningen.",
+        "btn1": "Boka 30 min samtal",
+        "btn2": "Upptäck märkningen"
+      }
+    },
+    "conseil": {
+      "st": "Rådgivningsuppdrag",
+      "h1": "Uppdrag inriktade <span class='it v'>på dina frågor</span>",
+      "lead": "Lönetransparens, kvinnors tillgång till ledande befattningar, förebyggande av sexism … Vi arbetar med en specifik fråga, eller som löpande stöd i ditt jämställdhetsarbete.",
+      "btn1": "Boka 30 min samtal",
+      "btn2": "Upptäck märkningen",
+      "situations": {
+        "st": "När du kan anlita oss",
+        "h2": "Befinner du dig i någon av <span class='it v'>dessa situationer?</span>",
+        "items": [
+          "Ditt jämställdhetsavtal eller din handlingsplan för jämställdhet löper ut",
+          "Ditt Index de l'égalité professionnelle (Frankrikes obligatoriska jämställdhetsindex) sjunker eller planar ut",
+          "EU-direktivet om lönetransparens närmar sig",
+          "Din ledningsgrupp och dina chefspositioner har fortfarande få kvinnor",
+          "Vissa yrken har svårt att attrahera och behålla kvinnor",
+          "En anmälan om sexism eller trakasserier har väckt din uppmärksamhet",
+          "Dina kontaktpersoner för trakasserier behöver utbildas och få verktyg",
+          "Du vill förbereda en märkning"
+        ],
+        "note": "Var och en kräver ett eget svar: vi bygger uppdraget utifrån din situation, inte utifrån ett standarderbjudande."
+      },
+      "missions": {
+        "imgAlt": "Två kollegor går igenom ett dokument tillsammans",
+        "starsAria": "5 stjärnor av 5",
+        "quote": "”WEL förenar expertis, pedagogik och lyhördhet för att effektivt driva vårt projekt framåt. Ett samarbete av hög kvalitet som vi rekommenderar.”",
+        "author": "<b>Jean-Marc Aubineau</b>, vd och grundare, Prolaser",
+        "st": "Riktade uppdrag",
+        "h2": "Ett uppdrag, <span class='it v'>din fråga</span>",
+        "p": "Varje uppdrag svarar på en specifik problemställning. Några exempel på frågor vi arbetar med:",
+        "eg": "Till exempel",
+        "items": [
+          "Lönetransparens",
+          "Kvinnors tillgång till ledande befattningar",
+          "Förebyggande av sexism och trakasserier",
+          "Jämn könsfördelning i yrkena",
+          "Jämställdhetsavtal och regelefterlevnad"
+        ],
+        "more": "… och alla andra jämställdhetsfrågor som är specifika för din organisation."
+      },
+      "method": {
+        "st": "Vår metod",
+        "h2": "Fyra steg, <span class='it dv'>en enda kontaktperson</span>",
+        "p": "Från det första samtalet till uppföljningen av resultaten följer samma kontaktperson dig i varje steg.",
+        "steps": [
+          {
+            "t": "Avgränsa uppdraget",
+            "d": "Vi fastställer tillsammans uppdragets omfattning. För stora organisationer börjar vi med en första testomfattning."
+          },
+          {
+            "t": "Analysera",
+            "d": "En riktad nulägesanalys av din problemställning: dina data, dina arbetssätt, dina processer."
+          },
+          {
+            "t": "Prioritera",
+            "d": "En konkret och prioriterad handlingsplan, anpassad till din bransch."
+          },
+          {
+            "t": "Stödja över tid",
+            "d": "Genomförande, utbildning av teamen och uppföljning av framstegen, även efter uppdraget."
+          }
+        ]
+      },
+      "deliver": {
+        "st": "Vad du får",
+        "h2": "Leveranser som är <span class='it v'>konkreta och användbara</span>",
+        "items": [
+          {
+            "t": "En riktad nulägesanalys",
+            "d": "Dina styrkor, dina gap och dina risker i den aktuella frågan, med stöd i dina data."
+          },
+          {
+            "t": "Konkreta rekommendationer",
+            "d": "Åtgärder inriktade på uppdragets fråga, prioriterade, med en ansvarig och en tidsplan för var och en."
+          },
+          {
+            "badge": "HR · CSRD",
+            "t": "Indikatorer som är klara för din HR- och CSRD-rapportering",
+            "d": "En instrumentpanel som kan användas direkt i din personalredovisning, din hållbarhetsrapport och din dialog med investerare."
+          },
+          {
+            "t": "Presentationsunderlag",
+            "d": "Presentationer anpassade till din företagsledning, din ledningsgrupp och ditt CSE (Comité social et économique, den franska personalrepresentationen)."
+          },
+          {
+            "t": "Färdiga verktyg",
+            "d": "Mallar, anmälningsrutin, praktiska guider för chefer: allt som behövs för att gå till handling utan dröjsmål."
+          },
+          {
+            "t": "Uppföljning över tid",
+            "d": "Regelbundna avstämningar för att mäta framstegen, justera planen och förbereda dina kommande deadlines."
+          }
+        ],
+        "deco": {
+          "c1": {
+            "k": "Nulägesanalys",
+            "title": "Lönetransparens: dina gap per kategori",
+            "rows": [
+              "Högre tjänstemän",
+              "Arbetsledare",
+              "Tjänstemän",
+              "Arbetare"
+            ]
+          },
+          "c2": {
+            "title": "Handlingsplan 2027",
+            "count": "12 åtgärder",
+            "head": [
+              "Åtgärd",
+              "Ansvarig",
+              "Nivå"
+            ],
+            "rows": [
+              [
+                "Lönestruktur",
+                "HR · Kv1",
+                "Prioritet 1"
+              ],
+              [
+                "Talangpool för ledningen",
+                "Vd · Kv2",
+                "Prioritet 1"
+              ],
+              [
+                "Utbildning av chefer",
+                "HR · Kv2",
+                "Prioritet 2"
+              ],
+              [
+                "Policy för livsbalans",
+                "CSE · Kv3",
+                "Prioritet 2"
+              ]
+            ]
+          },
+          "c3": {
+            "title": "Instrumentpanel för uppföljning",
+            "badge": "CSRD-export",
+            "kpis": [
+              {
+                "v": "38 %",
+                "l": "kvinnor i ledningsgruppen"
+              },
+              {
+                "v": "-4 p.e.",
+                "l": "lönegap"
+              },
+              {
+                "v": "9/12",
+                "l": "påbörjade åtgärder"
+              }
+            ],
+            "note": "Illustrativa data"
+          }
+        }
+      },
+      "done": {
+        "st": "De har gett oss sitt förtroende",
+        "h2": "Exempel på <span class='it v'>genomförda uppdrag</span>",
+        "items": [
+          {
+            "tag": "Styrning",
+            "t": "Kvinnors tillgång till ledande befattningar",
+            "d": "Identifiera hindren i karriärvägarna och stärka kvinnors närvaro i ledningsgruppen och koncernledningen."
+          },
+          {
+            "tag": "Finans",
+            "t": "Investeringsfonder och jämställdhet",
+            "d": "Integrera jämställdhet i investeringspraxis och i uppföljningen av portföljen."
+          },
+          {
+            "tag": "Livsmedel · Transport",
+            "t": "Jämn könsfördelning i yrkena",
+            "d": "Undanröja hindren för att attrahera och rekrytera kvinnor där de är underrepresenterade."
+          },
+          {
+            "tag": "Regelefterlevnad",
+            "t": "Stöd i regelfrågor",
+            "d": "Utformning och genomförande av jämställdhetsavtalet, regelefterlevnad, utbildning av kontaktpersoner för trakasserier."
+          }
+        ]
+      },
+      "ext": {
+        "kicker": "En annan lösning · Extern jämställdhetsansvarig",
+        "h2": "Jämställdhetsexpertis <span class='it lv'>vid din sida</span>, utan rekrytering",
+        "p": "En expert från WEL blir din kontaktperson för jämställdhet i arbetslivet: hen driver arbetet över tid, i samverkan med din HR-chef, din ledning och ditt CSE.",
+        "forWho": "<b>För vem:</b> små och medelstora företag och midcap-företag som saknar en särskild funktion, och stora koncerner som behöver tillfällig förstärkning.",
+        "missionsTitle": "Uppdragen",
+        "missions": [
+          "Styrning och uppföljning av handlingsplanen för jämställdhet",
+          "Förberedelse av Index och jämställdhetsavtalet",
+          "Regelbevakning, bland annat lönetransparens",
+          "Samordning av kontaktpersonerna för trakasserier och kontakt med CSE",
+          "Stöd till ledningen vid en anmälan",
+          "Medvetandehöjande insatser och internkommunikation"
+        ],
+        "formats": [
+          {
+            "tag": "Bas",
+            "t": "1 dag per månad",
+            "d": "Uppföljning av handlingsplanen, regelbevakning och månatlig avstämning med HR-chefen."
+          },
+          {
+            "tag": "Styrning",
+            "t": "2 till 3 dagar per månad",
+            "d": "Fullständig styrning av arbetet, samordning av organen och internkommunikation."
+          },
+          {
+            "tag": "Förstärkning",
+            "t": "Under en bestämd period",
+            "d": "Ett avtal att förhandla, lönetransparens att förbereda, en omorganisation att stödja."
+          }
+        ],
+        "note": "Vägledande upplägg, anpassade till din organisation.",
+        "cta": "Prata om dina behov"
+      },
+      "quote": {
+        "starsAria": "5 stjärnor av 5",
+        "q": "”WEL gjorde att vi på rekordtid fick en diagnos och en handlingsplan som var helt anpassade till vår organisation.”",
+        "author": "<b>Arnaud Guibret</b>, HR-ansvarig, La Cité des Congrès de Nantes"
+      },
+      "practical": {
+        "title": "I praktiken",
+        "rows": [
+          "<b>Längd:</b> enligt den omfattning vi fastställer tillsammans",
+          "<b>Plats:</b> på plats eller på distans",
+          "<b>Kontaktpersoner:</b> HR, CSR, företagsledning, CSE",
+          "<b>Pris:</b> offert"
+        ],
+        "cta": "Boka 30 min samtal"
+      },
+      "cta": {
+        "h2": "Rådgivningen, <span class='it'>en språngbräda</span> mot märkningen",
+        "p": "Varje uppdrag kan genomföras fristående. Om du sedan vill få erkännande för ditt arbete tillgodoräknas det utförda arbetet fullt ut i WEL-märkningen.",
+        "btn1": "Boka 30 min samtal",
+        "btn2": "Upptäck märkningen"
+      }
+    },
+    "shared": {
+      "tested": "De har testat",
+      "starsAria": "5 stjärnor av 5",
+      "testimonials": [
+        {
+          "q": "”Ett särskilt intressant och dynamiskt format, tack vare spelen och rollspelen som erbjöds. Man går därifrån med en tydlig bild av ämnet.”",
+          "name": "Nabila Hocquard",
+          "role": "Kommunikations- och marknadsansvarig, Mobiapps"
+        },
+        {
+          "q": "”WEL förenar expertis, pedagogik och lyhördhet för att effektivt driva vårt projekt framåt. Ett samarbete av hög kvalitet som vi rekommenderar.”",
+          "name": "Jean-Marc Aubineau",
+          "role": "Vd, Prolaser"
+        },
+        {
+          "q": "”WEL gjorde att vi på rekordtid fick en diagnos och en handlingsplan som var helt anpassade till vår organisation.”",
+          "name": "Arnaud Guibret",
+          "role": "HR-ansvarig, La Cité des Congrès de Nantes"
+        }
+      ],
+      "budget": "Budgeten kan bäras av HR-, CSR-, kommunikations- eller affärsutvecklingsavdelningen.",
+      "program": "Upptäck programmet →",
+      "alsoConf": "Finns också som föreläsning"
+    },
+    "formations": {
+      "st": "Utbildningar och workshoppar",
+      "h1": "Förändra arbetssätten <span class='it v'>varaktigt</span>",
+      "lead": "Vår ambition är inte att skuldbelägga dina team, utan att få dem att ifrågasätta sina vanor. Spel, workshoppar och utbildningar om jämställdhet mellan kvinnor och män, skräddarsydda för dina team. På plats eller på distans, året runt och under veckan kring 8 mars.",
+      "formats": [
+        {
+          "b": "30 min",
+          "s": "Spel på lunchrasten",
+          "badge": "Spel"
+        },
+        {
+          "b": "½ dag",
+          "s": "Deltagarstyrd workshop"
+        },
+        {
+          "b": "1 dag",
+          "s": "Fördjupad utbildning"
+        },
+        {
+          "b": "Skräddarsytt",
+          "s": "Anpassat tema och format"
+        }
+      ],
+      "phares": {
+        "h2": "Våra <span class='it v'>främsta</span> utbildningar",
+        "pil": "Var och en förbereder en pelare i WEL-märkningen",
+        "p": "Sex utbildningar som bygger på våra uppdrag i företag, med ett detaljerat program och tydliga mål.",
+        "cards": [
+          {
+            "tag": "Utbildning · Chefer",
+            "title": "Vardagssexism: det vi inte längre ser",
+            "desc": "Upptäcka normaliserade beteenden, förstå deras effekter och kunna reagera.",
+            "dur": "1 tim till ½ dag",
+            "aud": "Chefer, HR",
+            "place": "På plats eller på distans"
+          },
+          {
+            "tag": "Utbildning · Kontaktpersoner",
+            "title": "Kontaktperson för trakasserier: kunna upptäcka, kunna agera",
+            "desc": "Utbildningen för kontaktpersoner för sexuella trakasserier och sexistiska handlingar, både inom CSE och hos arbetsgivaren.",
+            "dur": "1 dag",
+            "aud": "Kontaktpersoner inom CSE och HR",
+            "place": "På plats eller på distans"
+          },
+          {
+            "tag": "Utbildning",
+            "title": "Osynliga funktionsnedsättningar & psykisk hälsa: kvinnor under radarn",
+            "desc": "Förstå varför vissa svårigheter upptäcks mer sällan hos kvinnor, och vilka följder det får i arbetet.",
+            "dur": "Från 1 tim",
+            "aud": "Anställda, chefer",
+            "place": "På plats eller på distans"
+          },
+          {
+            "tag": "Utbildning",
+            "title": "Kvinnligt ledarskap: våga ta plats",
+            "desc": "Vad som bromsar kvinnors tillgång till ansvarsfulla befattningar, och hur hindren kan undanröjas.",
+            "dur": "Från 1 tim",
+            "aud": "Alla anställda",
+            "place": "På plats eller på distans"
+          },
+          {
+            "tag": "Utbildning · Chefer",
+            "title": "Omedvetna fördomar: fattar vi verkligen objektiva beslut?",
+            "desc": "Rekrytering, medarbetarsamtal, befordringar, fördelning av uppdrag: upptäcka de fördomar som snedvrider besluten, och rätta till dem.",
+            "dur": "1 tim till ½ dag",
+            "aud": "Chefer",
+            "place": "På plats eller på distans"
+          },
+          {
+            "tag": "Utbildning",
+            "title": "Jämställdhet mellan kvinnor och män: vilken plats har männen?",
+            "desc": "Involvera männen i arbetet, utan att skuldbelägga: vad de vinner på det och vad de kan förändra redan i morgon.",
+            "dur": "Från 1 tim",
+            "aud": "Anställda, chefer",
+            "place": "På plats eller på distans"
+          }
+        ]
+      },
+      "all": {
+        "title": "Och <span class='it lv'>12 andra</span> utbildningar och workshoppar",
+        "sub": "Spel om vardagssexism, kvinnors hälsa, föräldraskap, karriärer …",
+        "btn": "Se alla våra utbildningar ▾"
+      },
+      "groups": [
+        {
+          "h2": "Vardagssexism",
+          "pil": "Förbereder pelare 3 i märkningen: förebyggande av sexism och trakasserier",
+          "p": "Upptäcka sexistiska kommentarer och beteenden, även oavsiktliga, och kunna bemöta dem.",
+          "cards": [
+            {
+              "tag": "Spel · Mest efterfrågat",
+              "title": "Korten på bordet: låt oss prata sexism!",
+              "desc": "Vårt främsta spel: bedöma vardagssituationer och hitta rätt reflexer. Kan genomföras under lunchen.",
+              "dur": "30 min",
+              "aud": "Alla anställda",
+              "place": "På plats"
+            },
+            {
+              "tag": "Spel · Valfritt tema",
+              "title": "Buzzerquizet",
+              "desc": "I lag, med buzzern i handen: fördomarna faller under glada former. Sexism, kvinnors hälsa, föräldraskap eller karriärer.",
+              "dur": "30 min",
+              "aud": "Alla anställda",
+              "place": "På plats eller på distans"
+            },
+            {
+              "tag": "Spel · Valfritt tema",
+              "title": "Skraplotterna",
+              "desc": "Skraplotter för att bryta ner fördomar, om det ämne du väljer. Ledda av WEL eller helt enkelt utlagda för självbetjäning.",
+              "dur": "30 min",
+              "aud": "Alla anställda",
+              "place": "På plats"
+            },
+            {
+              "tag": "Spel · Anonyma svar",
+              "title": "Quiz ”Våga eller inte våga?”",
+              "desc": "5 situationer, anonyma svar och en gemensam genomgång för att samtala helt öppet.",
+              "dur": "Från 30 min",
+              "aud": "Alla anställda",
+              "place": "På plats eller på distans"
+            },
+            {
+              "tag": "Spel · I lag",
+              "title": "Escape game: ta sig ur vardagssexismen",
+              "desc": "Lösa gåtor i lag kring fördomar och skillnader mellan kvinnor och män.",
+              "dur": "1 tim",
+              "aud": "Alla anställda",
+              "place": "På plats"
+            },
+            {
+              "tag": "Workshop · Teater · Med Ça fait sens",
+              "title": "Forumteatern",
+              "desc": "En scen med vardagssexism spelas upp, och spelas sedan om av publiken för att ändra slutet. Med Ça fait sens.",
+              "dur": "1 tim 30 min",
+              "aud": "Alla anställda",
+              "place": "På plats"
+            }
+          ]
+        },
+        {
+          "h2": "Kvinnors hälsa, funktionsnedsättning & livskvalitet i arbetet",
+          "pil": "Förbereder pelare 4 i märkningen: balans mellan arbete och privatliv",
+          "p": "Endometrios, hormonella övergångar, klimakteriet, psykisk hälsa: ämnen som fortfarande är tabu i arbetet. I samarbete med Ça fait sens, Carole Sens byrå som är specialiserad på osynliga funktionsnedsättningar, psykisk hälsa och livskvalitet i arbetet.",
+          "cards": [
+            {
+              "tag": "Utbildning · Mest efterfrågad",
+              "title": "Bryta tabun kring kvinnors hälsa",
+              "desc": "Endometrios, klimakteriet, andropaus, osynliga funktionsnedsättningar: vägledning för att tala om det och hitta stöd, med respekt för privatlivet.",
+              "dur": "Från 1 tim",
+              "aud": "Anställda, chefer",
+              "place": "På plats eller på distans"
+            },
+            {
+              "tag": "Spel · Med Ça fait sens",
+              "title": "Spelet om osynliga funktionsnedsättningar",
+              "desc": "Förstå varför dessa svårigheter oftare går obemärkta förbi hos kvinnor.",
+              "dur": "Från 30 min",
+              "aud": "Alla anställda",
+              "place": "På plats"
+            },
+            {
+              "tag": "Förebyggande · Skräddarsytt",
+              "title": "Ditt könsmedvetna DUERP",
+              "desc": "Integrera de risker som är specifika för kvinnor och för män i ditt DUERP (det i Frankrike obligatoriska dokumentet för riskbedömning i arbetet).",
+              "dur": "Skräddarsytt",
+              "aud": "HR, arbetsmiljöansvariga, CSE"
+            }
+          ]
+        },
+        {
+          "h2": "Föräldraskap & livsbalans",
+          "pil": "Förbereder pelare 4 i märkningen: föräldraskap och anhörigvårdare",
+          "cards": [
+            {
+              "tag": "Utbildning · WEL-guide",
+              "title": "Föräldraskap i plural",
+              "desc": "Assisterad befruktning, adoption, delat föräldraskap, bonusfamiljer, perinatal sorg, pappornas plats: mångfalden av vägar och de rätta reflexerna. Åtföljd av WEL:s föräldraskapsguide.",
+              "dur": "Från 1 tim",
+              "aud": "Anställda, chefer, HR",
+              "place": "På plats eller på distans"
+            },
+            {
+              "tag": "Utbildning",
+              "title": "Balans mellan arbete och privatliv",
+              "desc": "Distansarbete, återgång efter mammaledighet, rollen som anhörigvårdare, mental belastning: sätta sina gränser och känna till sina rättigheter.",
+              "dur": "Från 1 tim",
+              "aud": "Alla anställda",
+              "place": "På plats eller på distans"
+            }
+          ]
+        },
+        {
+          "h2": "Karriärer & ledarskap",
+          "pil": "Förbereder pelare 1 och 2 i märkningen: styrning och lika lön",
+          "p": "Förhandling, tillgång till ansvarsfulla befattningar, männens och chefernas roll, ekonomisk självständighet: där karriärvägarna smalnar av, och hur de kan öppnas igen.",
+          "cards": [
+            {
+              "tag": "Utbildning",
+              "title": "Ekonomisk självständighet: det som avgörs redan i dag",
+              "desc": "Deltid, ledigheter, separation: det som tynger den egna banan och den framtida pensionen, och vart man kan vända sig.",
+              "dur": "Från 1 tim",
+              "aud": "Alla anställda",
+              "place": "På plats eller på distans"
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "h2": "En utbildning är <span class='it'>ett första steg</span> mot märkningen",
+        "p": "Varje insats förbereder en av de 4 pelarna i WEL-märkningen. Låt oss tillsammans sätta ihop ditt program, som en enstaka insats eller över året.",
+        "btn1": "Boka 30 min samtal",
+        "btn2": "Upptäck märkningen"
+      }
+    },
+    "conferences": {
+      "st": "Föreläsningar",
+      "h1": "Föreläsningar som driver <span class='it v'>jämställdheten</span> i arbetslivet framåt",
+      "lead": "Interaktiva föreläsningar på 1 tim till 1 tim 30 min, skräddarsydda för din organisation, på en eller flera orter. Hålls av Eugénie Druart, vd för WEL, och av vårt nätverk av föreläsare med expertis inom jämställdhet i arbetslivet, hälsa i arbetet och förebyggande av sexistiskt våld.",
+      "btn1": "Boka en föreläsning",
+      "btn2": "Boka 30 min samtal",
+      "seenIn": "Sedd i",
+      "heroAlt": "En WEL-föreläsning",
+      "feats": [
+        {
+          "b": "Skräddarsytt",
+          "s": "Varje föreläsning byggs utifrån din bransch, dina frågor och din publik."
+        },
+        {
+          "b": "Interaktiv",
+          "s": "Quiz, omröstningar i realtid och tid för samtal: publiken blir delaktig."
+        },
+        {
+          "b": "Flera orter",
+          "s": "På plats, på distans eller hybrid, följd i realtid från flera orter."
+        },
+        {
+          "b": "För alla",
+          "s": "Samma budskap till alla medarbetare, från koncernledningen till teamen på fältet."
+        }
+      ],
+      "ex": {
+        "st": "De har gett oss sitt förtroende",
+        "h2": "Exempel på <span class='it v'>föreläsningar</span>",
+        "imgAlt": "En WEL-föreläsning inför en fullsatt sal",
+        "items": [
+          {
+            "alt": "Audencia",
+            "org": "Audencia",
+            "title": "Jämställdhet mellan kvinnor och män i arbetet: vi ses 2167",
+            "meta": "Oktober 2026 · 150 personer"
+          },
+          {
+            "alt": "CCI",
+            "org": "CCI Nantes",
+            "title": "Kvinnors ställning i arbetslivet",
+            "meta": "Juni 2026 · 150 personer"
+          },
+          {
+            "alt": "Glion Institute of Higher Education",
+            "org": "Glion Institute of Higher Education (GIHE), Schweiz",
+            "title": "Kvinnor & entreprenörskap",
+            "meta": "Juni 2026 · 400 personer"
+          },
+          {
+            "alt": "La French Tech",
+            "org": "La French Tech",
+            "title": "Kvinnors plats inom tech",
+            "meta": "September 2026 · 400 personer"
+          }
+        ]
+      },
+      "themes": {
+        "st": "Våra teman",
+        "h2": "Föreläsningsteman som kan <span class='it v'>anpassas</span> till din publik",
+        "p": "Varje tema kan också följas upp med en utbildning eller en workshop för dina chefer och dina team.",
+        "ask": "Boka den här föreläsningen →",
+        "more": "Läs mer →",
+        "cards": [
+          {
+            "tag": "Vardagssexism",
+            "title": "Vardagssexism: förstå för att agera",
+            "desc": "Vad vardagssexism är och varför den går obemärkt förbi, dess tre former (dold, välvillig, fientlig), den rättsliga ramen och tid för samtal med publiken.",
+            "dur": "1 tim",
+            "aud": "Hela företaget"
+          },
+          {
+            "tag": "Kvinnors hälsa",
+            "title": "Bryta tabun kring kvinnors hälsa",
+            "desc": "Endometrios, hormonella övergångar, klimakteriet, osynliga funktionsnedsättningar: vägledning för att tala om det och hitta stöd, med respekt för privatlivet.",
+            "dur": "1 tim, inklusive samtal",
+            "aud": "Anställda, chefer"
+          },
+          {
+            "tag": "Psykisk hälsa · Funktionsnedsättning",
+            "title": "Osynliga funktionsnedsättningar & psykisk hälsa: kvinnor under radarn",
+            "desc": "Varför vissa svårigheter upptäcks mer sällan hos kvinnor, och vilka följder det får i arbetet.",
+            "dur": "1 tim till 1 tim 30 min",
+            "aud": "Anställda, chefer, HR"
+          },
+          {
+            "tag": "Föräldraskap",
+            "title": "Föräldraskap i plural",
+            "desc": "Assisterad befruktning, adoption, delat föräldraskap, bonusfamiljer, perinatal sorg, pappornas plats: mångfalden av vägar och de rätta reflexerna i vardagen.",
+            "dur": "1 tim, inklusive samtal",
+            "aud": "Anställda, chefer, HR"
+          },
+          {
+            "tag": "Livsbalans",
+            "title": "Balans mellan arbete och privatliv",
+            "desc": "Distansarbete, återgång efter mammaledighet, rollen som anhörigvårdare, mental belastning: sätta sina gränser och känna till sina rättigheter.",
+            "dur": "1 tim",
+            "aud": "Alla anställda"
+          },
+          {
+            "tag": "Karriärer & ledarskap",
+            "title": "Kvinnligt ledarskap: våga ta plats",
+            "desc": "Vad som bromsar kvinnors tillgång till ansvarsfulla befattningar, och hur hindren kan undanröjas.",
+            "dur": "1 tim till 1 tim 30 min",
+            "aud": "Alla anställda"
+          },
+          {
+            "tag": "Karriärer & ledarskap",
+            "title": "Jämställdhet mellan kvinnor och män: vilken plats har männen?",
+            "desc": "Göra jämställdhet till ett gemensamt projekt, som bärs av både kvinnor och män, utan att skuldbelägga.",
+            "dur": "1 tim till 1 tim 30 min",
+            "aud": "Anställda, chefer, ledningsgrupp"
+          },
+          {
+            "tag": "Karriärer & ledarskap",
+            "title": "Omedvetna fördomar: fattar vi verkligen objektiva beslut?",
+            "desc": "De automatiska mönster som påverkar rekrytering, bedömning, befordran och fördelningen av möjligheter.",
+            "dur": "1 tim till 1 tim 30 min",
+            "aud": "Chefer, HR, ledningsgrupp"
+          },
+          {
+            "tag": "Karriärer & ledarskap",
+            "title": "Ekonomisk självständighet: det som avgörs redan i dag",
+            "desc": "Deltid, ledigheter, separation: det som tynger den egna banan och den framtida pensionen, och vart man kan vända sig.",
+            "dur": "1 tim",
+            "aud": "Alla anställda"
+          }
+        ],
+        "custom": {
+          "tag": "Skräddarsytt",
+          "title": "Ditt ämne, ditt evenemang",
+          "desc": "Livskvalitet i arbetet, funktionsnedsättning och inkludering, kvinnors hälsa i arbetet, jämställdhet i din bransch: vi bygger föreläsningen kring dina frågor.",
+          "cta": "Prata med oss →"
+        }
+      },
+      "part": {
+        "h2": "En föreläsning som engagerar",
+        "items": [
+          "Interaktiva quiz för att testa sina uppfattningar och bryta ner vissa fördomar",
+          "Omröstningar i realtid och samtal med deltagarna",
+          "Situationer inspirerade av verkliga händelser i företag",
+          "Tid för samtal med publiken",
+          "Verktyg för handling som direkt kan överföras till vardagen"
+        ]
+      },
+      "practical": {
+        "h2": "I praktiken",
+        "rows": [
+          "<b>Längd:</b> 1 tim till 1 tim 30 min, inklusive samtal",
+          "<b>Format:</b> på plats, på distans, hybrid eller som webbinarium",
+          "<b>Flera orter:</b> följs i realtid från flera orter eller på distans",
+          "<b>Tillfällen:</b> 8 mars, 25 januari, SEEPH (Europeiska veckan för sysselsättning av personer med funktionsnedsättning), ledningsseminarium, konvent, nätverks- eller kundevenemang",
+          "<b>Pris:</b> offert"
+        ],
+        "lastLabel": "Temadag:",
+        "lastPre": " en föreläsning på förmiddagen, därefter spel eller en ",
+        "lastLink": "utbildning",
+        "lastPost": " på eftermiddagen."
+      },
+      "cta": {
+        "h2": "Låt oss tillsammans bygga <span class='it'>din föreläsning</span>",
+        "p": "Tema, format, antal orter: varje föreläsning anpassas till din organisation och ditt evenemang.",
+        "btn1": "Boka 30 min samtal",
+        "btn2": "Se utbildningarna"
+      }
+    },
+    "ressources": {
+      "st": "Resurser",
+      "h1": "Förstå, mäta, <span class='it v'>agera</span>",
+      "lead": "Analyser, metoder och verktyg för att främja jämställdhet i arbetslivet mellan kvinnor och män i din organisation.",
+      "navAria": "Sidans avsnitt",
+      "chips": [
+        "Press",
+        "Artiklar",
+        "Föräldraskapsguide",
+        "IPEP®"
+      ],
+      "press": {
+        "st": "Press och poddar",
+        "h2": "De talar <span class='it v'>om WEL</span>",
+        "items": [
+          {
+            "alt": "Ouest-France",
+            "tag": "Artikel",
+            "title": "”Från och med denna torsdag slutar fransyskorna att få betalt”: en märkning från Nantes för lika lön i företag",
+            "src": "Ouest-France · 19 november 2026",
+            "more": "Läs artikeln ↗"
+          },
+          {
+            "alt": "Le Parisien Étudiant",
+            "tag": "Föreläsning",
+            "title": "Föreläsning av Eugénie Druart: jämställdhet mellan könen i företag och Women Equity Label",
+            "src": "Le Parisien Étudiant · Audencia, Nantes",
+            "more": "Se annonsen ↗"
+          },
+          {
+            "alt": "Spotify",
+            "brand": "HeForShe Audencia",
+            "tag": "Podd",
+            "title": "Jämställdhet mellan könen i arbetet: vi ses 2167, med Eugénie Druart",
+            "src": "Podden HeForShe Audencia",
+            "more": "Lyssna på Spotify ↗",
+            "more2": "Andra plattformar ↗"
+          }
+        ]
+      },
+      "articles": {
+        "st": "Våra artiklar",
+        "h2": "Analyser och <span class='it v'>metoder</span>",
+        "featTag": "I fokus · Regelverk",
+        "banner": "Stödjer du blivande eller nyblivna föräldrar? Upptäck vår <span class='it'>Föräldraskapsguide</span> för företag.",
+        "bannerBtn": "Upptäck guiden"
+      },
+      "tools": {
+        "st": "Våra verktyg",
+        "h2": "Verktyg för att <span class='it v'>gå till handling</span>",
+        "items": [
+          {
+            "tag": "WEL-guide",
+            "title": "Föräldraskapsguide för företag",
+            "p": "Rättigheter, steg och god praxis för att stödja varje skede i föräldraskapet.",
+            "btn": "Upptäck guiden"
+          },
+          {
+            "tag": "WEL-verktyg",
+            "title": "IPEP® – Mäta upplevelsen av jämställdhet",
+            "p": "Upptäck hur dina team upplever jämställdheten i arbetslivet i vardagen.",
+            "btn": "Upptäck IPEP®"
+          }
+        ]
+      },
+      "guide": {
+        "tag": "WEL-guide",
+        "h2": "Föräldraskapsguide för företag",
+        "p": "Assisterad befruktning, graviditet, ledigheter, återgång till arbetet, den andra föräldern: rättigheter, steg och god praxis samlade i en tydlig guide, för anställda, chefer och HR.",
+        "pts": [
+          "Rättigheter och steg, skede för skede",
+          "De rätta reflexerna för chefer",
+          "Arbetssätten hos engagerade företag"
+        ],
+        "formTitle": "Beställ guiden",
+        "submit": "Beställ guiden"
+      },
+      "ipep": {
+        "tag": "WEL-verktyg",
+        "h2": "IPEP® – Indice de Perception de l'Égalité Professionnelle (index för upplevd jämställdhet i arbetslivet)",
+        "p": "HR-indikatorerna säger inte allt: med ett kort och anonymt frågeformulär mäter IPEP® hur dina team upplever jämställdheten i vardagen.",
+        "pts": [
+          "Kort och anonymt frågeformulär",
+          "Resultat redovisade per dimension",
+          "Uppföljning från år till år"
+        ],
+        "formTitle": "Införa IPEP® i min organisation",
+        "submit": "Boka en presentation"
+      },
+      "form": {
+        "firstName": "Förnamn",
+        "lastName": "Efternamn",
+        "company": "Företag",
+        "role": "Befattning",
+        "email": "E-post i tjänsten",
+        "headcount": "Antal anställda",
+        "optional": "(valfritt)",
+        "select": "Välj",
+        "headcounts": [
+          "Färre än 50",
+          "50 till 249",
+          "250 till 999",
+          "1 000 eller fler"
+        ],
+        "consentPre": "Jag godkänner att WEL använder mina kontaktuppgifter för att besvara min förfrågan, i enlighet med ",
+        "consentLink": "integritetspolicyn",
+        "consentPost": "."
+      },
+      "cta": {
+        "h2": "Är din organisation redo för <span class='it'>WEL-märkningen</span>?",
+        "p": "Några frågor räcker för att veta var du står inom märkningens 4 pelare.",
+        "btn1": "Testa min behörighet",
+        "btn2": "Kontakta oss"
+      }
+    },
+    "articles": {
+      "crumb1": "Resurser",
+      "crumb2": "Artiklar",
+      "readMore": "Läs artikeln →",
+      "also": "Läs också",
+      "aside": {
+        "ipep": {
+          "tag": "WEL-verktyg",
+          "title": "IPEP® – Mäta upplevelsen av jämställdhet",
+          "p": "Upptäck hur dina team upplever jämställdheten i arbetslivet i vardagen.",
+          "btn": "Upptäck IPEP®"
+        },
+        "guide": {
+          "tag": "WEL-guide",
+          "title": "Föräldraskapsguide för företag",
+          "p": "Rättigheter, steg och god praxis för att stödja varje skede i föräldraskapet.",
+          "btn": "Upptäck guiden"
+        },
+        "qTitle": "En fråga om det här ämnet?",
+        "qP": "Låt oss prata 30 minuter om din situation.",
+        "qBtn": "Boka 30 min samtal"
+      },
+      "items": {
+        "directive-transparence-salariale": {
+          "tag": "Regelverk",
+          "title": "Lönetransparens: vad EU-direktivet kommer att förändra för ditt företag",
+          "desc": "Lagförslag nr 944, slutet för Index égalité (Frankrikes obligatoriska jämställdhetsindex), sju indikatorer, rätt till information: läget för lönetransparensen och de arbeten som behöver inledas.",
+          "alt": "HR-ansvarig som analyserar en lönetabell",
+          "read": "6 min · 16 november 2026",
+          "page": {
+            "lead": "Lagförslag nr 944, slutet för Index égalité (Frankrikes obligatoriska jämställdhetsindex), sju indikatorer, rätt till information: läget för lönetransparensen och de arbeten som behöver inledas.",
+            "meta": "6 min läsning · 16 november 2026",
+            "body": "<p>EU-direktivet om lönetransparens skulle ha börjat tillämpas i Frankrike den 7 juni 2026. Så är ännu inte fallet: lagförslaget om införlivande väntar på att behandlas i parlamentet. Innehållet är ändå känt, och det förändrar i grunden hur företagen ska mäta, motivera och rätta till löneskillnaderna mellan kvinnor och män.</p>\n<p>Här är det viktigaste att känna till, och de arbeten som bör inledas redan nu.</p>\n<h2>Hur långt har införlivandet kommit?</h2>\n<ul>\n<li><strong>10 maj 2023</strong>: direktiv (EU) 2023/970 om lika lön genom transparens antas.</li>\n<li><strong>7 juni 2026</strong>: sista dag för införlivande, som Frankrike inte har hållit.</li>\n<li><strong>10 september 2026</strong>: lagförslag nr 944 läggs fram i ministerrådet och lämnas in till senaten, med påskyndat förfarande.</li>\n<li><strong>Mitten av november 2026</strong>: texten hänvisas till senatens socialutskott, utan fastställt datum för behandling. Regeringen talar om en omröstning i senaten i slutet av 2026 eller början av 2027, innan texten går vidare till nationalförsamlingen.</li>\n</ul>\n<p><strong>Ingen bestämmelse är alltså ännu tillämplig.</strong> Tidsplanen är ändå snäv, eftersom presidentvalet 2027 krymper det parlamentariska fönstret: det är bäst att förbereda sig utan dröjsmål.</p>\n<h2>Vad som skulle gälla så snart lagen har offentliggjorts</h2>\n<p>Flera åtgärder skulle träda i kraft redan dagen efter offentliggörandet i Journal officiel, oavsett företagets storlek:</p>\n<ul>\n<li><strong>Transparens vid rekrytering</strong>: lönen, eller löneintervallet, ska anges i platsannonsen eller meddelas skriftligen före intervjun.</li>\n<li><strong>Slut på frågor om lönehistorik</strong>: det kommer inte längre att vara möjligt att fråga en kandidat om tidigare lön.</li>\n<li><strong>Klausuler om lönesekretess avskaffas</strong>: de anställda kommer fritt att kunna tala om sin lön.</li>\n<li><strong>Omvänd bevisbörda</strong>: vid en tvist är det arbetsgivaren som ska visa att det inte föreligger någon lönediskriminering.</li>\n</ul>\n<p>De övriga skyldigheterna (indikatorer, rätt till information, korrigering av skillnader) skulle följa i ett andra skede, enligt en tidsplan som beror på datumet för omröstningen och på tillämpningsdekreten.</p>\n<h2>En rätt till information för varje anställd</h2>\n<p>Det är en av de mest konkreta nyheterna för HR-teamen. Varje anställd kommer skriftligen att kunna begära uppgift om sin lönenivå och om de genomsnittliga lönenivåerna, uppdelade efter kön, för de personer som utför samma arbete eller ett likvärdigt arbete. Arbetsgivaren ska svara inom en reglerad tidsfrist och varje år informera de anställda om denna rätt.</p>\n<p>Med andra ord kommer frågan ”får jag samma lön som mina kollegor?” inte längre att förbli obesvarad.</p>\n<h2>Slutet för Index égalité som vi känner det</h2>\n<p>Index de l'égalité professionnelle (Frankrikes obligatoriska jämställdhetsindex), som har funnits sedan 2019, och dess betyg av 100 skulle behållas för deklarationen 2027. <strong>Därefter skulle de ersättas av sju indikatorer</strong> som kommer direkt från direktivet och som aviseras från 2028:</p>\n<ol>\n<li>den genomsnittliga löneskillnaden mellan kvinnor och män;</li>\n<li>medianlöneskillnaden;</li>\n<li>den genomsnittliga skillnaden i rörliga eller kompletterande delar (premier, bonusar …);</li>\n<li>medianskillnaden i samma delar;</li>\n<li>andelen kvinnor och män som får sådana delar;</li>\n<li>fördelningen av kvinnor och män per lönekvartil;</li>\n<li><strong>löneskillnaden per kategori av anställda som utför lika eller likvärdigt arbete.</strong></li>\n</ol>\n<p>Tröskeln för vilka som omfattas är oförändrad: lagförslaget behåller skyldigheten från <strong>50 anställda</strong>, medan direktivet bara krävde den från 100. Över 100 anställda skulle CSE (Comité social et économique, den franska personalrepresentationen) rådfrågas i varje steg.</p>\n<p>Den sjunde indikatorn är den i särklass mest krävande. Den förutsätter att man <strong>klassificerar tjänsterna efter ”lika värde”</strong>, det vill säga jämför olika befattningar utifrån objektiva kriterier: kompetens, ansvar, ansträngning och arbetsförhållanden. En övning som de flesta företag ännu aldrig har genomfört.</p>\n<h2>Motivera, därefter rätta till</h2>\n<p>Den verkliga förändringen ligger inte i att siffrorna offentliggörs, utan i skyldigheten att <strong>motivera skillnaderna</strong> med objektiva och könsneutrala kriterier, och därefter <strong>rätta till</strong> dem. När en skillnad på minst 5 % inom samma kategori inte är motiverad (det är den tröskel som direktivet anger) skulle en gemensam bedömning med personalrepresentanterna inledas.</p>\n<p>Ett bra betyg i Index kommer alltså inte längre att räcka: man måste kunna förklara, befattning för befattning, varför två personer som utför arbete av lika värde inte får samma lön.</p>\n<h2>Sex arbeten att inleda redan nu</h2>\n<ol>\n<li><strong>Kartlägga tjänsterna</strong> och gruppera dem i kategorier av lika värde. Det är det mest tidskrävande arbetet: det vinner på att inledas innan lagen röstas igenom.</li>\n<li><strong>Kvalitetssäkra lönedata</strong> (DSN, HR-system): grundlön, rörlig del, förmåner, deltid.</li>\n<li><strong>Göra en provberäkning av de sju indikatorerna</strong> för att identifiera skillnaderna innan de blir offentliga.</li>\n<li><strong>Formalisera kriterierna</strong> för lönesättning, löneökningar och befordringar.</li>\n<li><strong>Förbereda chefer och rekryterare</strong> på att ange ett löneintervall och besvara de anställdas förfrågningar om information.</li>\n<li><strong>Se bortom lönerna.</strong> Löneskillnader är ofta ett symtom på andra ojämlikheter: tillgång till befordran, deltid, återgång efter mammaledighet, glastak. Det är där en handlingsplan gör skillnad, till exempel i ditt <a href=\"/ressources/accord-egalite-professionnelle\">jämställdhetsavtal</a>.</li>\n</ol>\n<h2>Hur WEL kan hjälpa dig</h2>\n<p>Att förbereda sig för lönetransparens kräver framför allt metod och pedagogik. WEL – Women Equity Label stödjer företagen i varje steg:</p>\n<ul>\n<li><strong>Rådgivningsuppdrag</strong>: förberedelse för regelefterlevnad, diagnos av löneskillnaderna och handlingsplan för att rätta till dem.</li>\n<li><strong>Utbildningar</strong>: förbereda chefer och rekryterare på att ange ett löneintervall och besvara de anställdas förfrågningar om information, till exempel med formaten ”Leda jämställdhet” eller ”Karriär: samma möjligheter vid lika kompetens?”.</li>\n<li><strong>Märkning</strong>, för de organisationer som vill gå längre än regelefterlevnad och få erkännande för sitt arbete: se vår guide för att <a href=\"/ressources/label-egalite-femmes-hommes\">välja en jämställdhetsmärkning</a>.</li>\n</ul>\n<p><strong><a href=\"/\">Upptäck våra erbjudanden →</a></strong> · <strong><a href=\"/contact\">Kontakta oss →</a></strong></p>\n<h2>Vanliga frågor</h2>\n<p><strong>Är lagen om lönetransparens redan tillämplig?</strong><br />\nNej. Lagförslag nr 944 lämnades in till senaten den 10 september 2026. Det ska fortfarande behandlas av båda kamrarna och kan komma att ändras.</p>\n<p><strong>När måste lönen anges i platsannonserna?</strong><br />\nEnligt lagförslaget redan dagen efter att lagen har offentliggjorts i Journal officiel, för alla arbetsgivare. Lönen eller löneintervallet kan också meddelas skriftligen före intervjun.</p>\n<p><strong>När försvinner Index égalité?</strong><br />\nEnligt regeringens förslag skulle Index behållas för deklarationen 2027 och därefter ersättas av sju nya indikatorer från 2028, under förutsättning att lagen röstas igenom.</p>\n<p><strong>Berörs ett företag med 60 anställda?</strong><br />\nJa. Lagförslaget behåller tröskeln på 50 anställda för indikatorerna. Reglerna för rekrytering (löneintervall, lönehistorik) skulle gälla samtliga arbetsgivare.</p>\n<p><strong>Vad menas med ”likvärdigt arbete”?</strong><br />\nTvå olika befattningar kan vara likvärdiga om de kräver en jämförbar nivå av kompetens, ansvar och ansträngning, under liknande arbetsförhållanden. Det gäller till exempel ett kvinnodominerat yrke och ett mansdominerat yrke på samma nivå.</p>\n<p><em>Artikeln uppdaterades den 16 november 2026. Källor: direktiv (EU) 2023/970; lagstiftningsärendet för lagförslag nr 944 (senaten); service-public.gouv.fr.</em></p>"
+          }
+        },
+        "accord-egalite-professionnelle": {
+          "tag": "Metod",
+          "title": "Jämställdhetsavtal: hur man förhandlar, förnyar och håller det levande",
+          "desc": "Skyldigheter, åtgärdsområden, löptid, handlingsplan, sanktionsavgift på 1 %: metoden för att förhandla ett första jämställdhetsavtal eller lyckas med förnyelsen.",
+          "alt": "Teammöte runt ett bord",
+          "read": "6 min · 16 november 2026",
+          "page": {
+            "lead": "Skyldigheter, åtgärdsområden, löptid, handlingsplan, sanktionsavgift på 1 %: metoden för att förhandla ett första jämställdhetsavtal eller lyckas med förnyelsen.",
+            "meta": "6 min läsning · 16 november 2026",
+            "body": "<p>För många företag är jämställdhetsavtalet inte mer än en juridisk deadline: en text som ska förnyas vart tredje eller fjärde år och som ofta tas över från en version till nästa. Då går man miste om dess potential. Väl utformat är avtalet det mest strukturerande verktyget i ett jämställdhetsarbete: det förpliktar ledningen, involverar arbetsmarknadens parter och sätter en mätbar kurs.</p>\n<p>Oavsett om du förhandlar ditt första avtal eller om det föregående löper ut, här är de regler du behöver känna till och metoden för att göra avtalet till en hävstång för framsteg.</p>\n<h2>Vem berörs?</h2>\n<p>Varje företag med minst <strong>50 anställda</strong> ska omfattas av ett avtal om jämställdhet i arbetslivet mellan kvinnor och män eller, om ett sådant saknas, av en handlingsplan som arbetsgivaren upprättar.</p>\n<ul>\n<li><strong>När det finns en facklig representant</strong> ska arbetsgivaren inleda förhandlingen. Lagen kräver att man förhandlar, inte att man kommer överens: om förhandlingen misslyckas fastställer arbetsgivaren en ensidig handlingsplan. I företag med minst 300 anställda ska misslyckandet intygas genom ett protokoll över oenigheten.</li>\n<li><strong>När det saknas en facklig representant</strong> upprättar arbetsgivaren direkt en handlingsplan.</li>\n</ul>\n<p>Om både avtal och handlingsplan saknas riskerar företaget en <strong>sanktionsavgift på upp till 1 % av lönesumman</strong> (artikel L2242-8 i Code du travail, den franska arbetslagen).</p>\n<h2>Vad avtalet ska innehålla</h2>\n<h3>En gemensam diagnos</h3>\n<p>Förhandlingen bygger på indikatorerna i databasen för ekonomiska, sociala och miljömässiga uppgifter (BDESE, base de données économiques, sociales et environnementales, obligatorisk i Frankrike): antal anställda, löner, befordringar, utbildning, deltid, arbetsvillkor, uppdelade efter kön. Resultaten från Index égalité (Frankrikes obligatoriska jämställdhetsindex) har självklart sin plats där.</p>\n<h3>Åtgärdsområden</h3>\n<p>Avtalet fastställer mål för framsteg och åtgärder inom flera områden, bland annat: anställning, utbildning, befordran, kvalifikation, klassificering, arbetsvillkor, hälsa och säkerhet i arbetet, faktisk lön och förenandet av arbetsliv och privatliv.</p>\n<ul>\n<li><strong>Färre än 300 anställda</strong>: minst <strong>tre</strong> åtgärdsområden.</li>\n<li><strong>300 anställda eller fler</strong>: minst <strong>fyra</strong> åtgärdsområden.</li>\n<li><strong>Den faktiska lönen måste obligatoriskt ingå</strong> bland de valda områdena.</li>\n</ul>\n<h3>Kvantifierade mål och indikatorer</h3>\n<p>Varje område bryts ner i mål för framsteg, konkreta åtgärder och kvantifierade uppföljningsindikatorer. Om Index égalité ligger under 85 poäng ska avtalet dessutom fastställa mål för framsteg för var och en av dess indikatorer; under 75 poäng ska det innehålla lämpliga korrigerande åtgärder.</p>\n<h2>Löptid och periodicitet</h2>\n<p>Som utgångspunkt är förhandlingen om jämställdhet i arbetslivet årlig. Ett <strong>metodavtal</strong> gör det möjligt att anpassa periodiciteten, <strong>inom en gräns på fyra år</strong>. I praktiken ingås de flesta jämställdhetsavtal för tre eller fyra år.</p>\n<p>Den ensidiga handlingsplanen är däremot årlig (artikel L2242-3 i Code du travail): ytterligare ett argument för den förhandlade vägen, som ger större stabilitet.</p>\n<p>När avtalet är undertecknat ska det, liksom handlingsplanen, <strong>lämnas in på plattformen TéléAccords</strong>.</p>\n<h2>Förhandla ett första avtal: metoden i fem steg</h2>\n<p><strong>1. Ställa diagnosen.</strong> Samla in uppgifterna från BDESE, analysera skillnaderna och komplettera siffrorna med en genomgång av arbetssätten: hur beslutas befordringar, hur går återgången efter mammaledighet till, vem får tillgång till ansvarsfulla befattningar. En blick utifrån hjälper ofta till att se situationen objektivt.</p>\n<p><strong>2. Komma överens om ett metodavtal.</strong> Tidsplan för mötena, information som lämnas till de fackliga organisationerna, förhandlingens periodicitet: att klargöra spelreglerna i förväg underlättar samtalen.</p>\n<p><strong>3. Välja områden som gör skillnad.</strong> Områdena ska följa av diagnosen, och inte av en standardmall. Fyra områden som man verkligen arbetar med är bättre än åtta som bockas av för formens skull.</p>\n<p><strong>4. Sätta uppnåeliga men ambitiösa mål.</strong> Ett användbart mål är kvantifierat, tidsatt och kopplat till en indikator: öka andelen kvinnor i ledningsgruppen från 22 % till 35 % på tre år, garantera alla kvinnliga anställda som återvänder från mammaledighet ett samtal och en löneökning som minst motsvarar genomsnittet, utbilda samtliga chefer i förebyggande av sexism.</p>\n<p><strong>5. Planera uppföljningen.</strong> En uppföljningskommitté, en årlig redovisning som presenteras för CSE (Comité social et économique, den franska personalrepresentationen), uppdaterade indikatorer: utan styrning förblir ett avtal en död bokstav.</p>\n<h2>Förnya ett avtal: gör det till en nystart</h2>\n<p>Förnyelsen är det perfekta tillfället att mäta hur långt man har kommit och höja ambitionsnivån. Några reflexer:</p>\n<ul>\n<li><strong>Utvärdera det föregående avtalet</strong>: vilka mål har uppnåtts, vilka har inte uppnåtts, och varför? Denna utvärdering är utgångspunkten för den nya förhandlingen.</li>\n<li><strong>Uppdatera diagnosen</strong>: skillnaderna kan ha förflyttats, till exempel från rekrytering till befordringar eller från grundlön till rörlig del.</li>\n<li><strong>Ta bort åtgärder utan effekt</strong> och behåll dem som har visat sig fungera, genom att fördjupa dem.</li>\n<li><strong>Ta med de nya frågorna</strong>: förebyggande av sexism och av sexistiskt och sexuellt våld, föräldraskap och ledighet för den andra föräldern, <a href=\"/ressources/sante-mentale-femmes-travail\">kvinnors hälsa i arbetet</a> (psykisk hälsa, endometrios, klimakteriet), anhörigvård.</li>\n<li><strong>Förbereda lönetransparensen</strong>: lagförslaget som införlivar EU-direktivet, som nu behandlas i parlamentet, avser att ersätta Index med sju nya indikatorer och att kräva att löneskillnader mellan likvärdiga tjänster motiveras och därefter rättas till. Ett avtal som förnyas 2027 har allt att vinna på att förbereda detta arbete redan nu. <a href=\"/ressources/directive-transparence-salariale\">Läs vår analys →</a></li>\n</ul>\n<p><strong>Se upp för kontraproduktiva effekter.</strong> En åtgärd som förklaras dåligt, till exempel kvantifierade mål som uppfattas som orättvisa eller ett program som presenteras som ”förbehållet kvinnor”, kan väcka motstånd. Att involvera männen, förklara meningen med arbetet och mäta hur teamen upplever det, till exempel med <a href=\"/ressources#ipep\">WEL:s IPEP®</a>, gör det möjligt att förebygga detta.</p>\n<h2>Hur WEL kan hjälpa dig</h2>\n<p>WEL – Women Equity Label stödjer företag som förbereder eller förnyar sitt avtal:</p>\n<ul>\n<li><strong>Rådgivningsuppdrag</strong>: diagnos av situationen, val av åtgärdsområden, mål och indikatorer, handlingsplan att föra in i avtalet.</li>\n<li><strong>Utbildningar och workshoppar</strong>: få med ledningen, cheferna och de förtroendevalda för att hålla avtalet levande när det väl är undertecknat, till exempel med formaten ”Leda jämställdhet”, ”Omedvetna fördomar” eller ”Vardagssexism”.</li>\n<li><strong>Märkning</strong>, om du därefter vill få erkännande för dina åtaganden.</li>\n</ul>\n<p><strong><a href=\"/\">Upptäck våra erbjudanden →</a></strong> · <strong><a href=\"/contact\">Kontakta oss →</a></strong></p>\n<h2>Vanliga frågor</h2>\n<p><strong>Vad är skillnaden mellan ett jämställdhetsavtal och en handlingsplan för jämställdhet?</strong><br />\nAvtalet förhandlas och undertecknas med de representativa fackliga organisationerna. Handlingsplanen upprättas ensidigt av arbetsgivaren, när det saknas en facklig representant eller efter att förhandlingen har misslyckats. Båda ska innehålla mål, åtgärder och kvantifierade indikatorer.</p>\n<p><strong>Hur länge gäller ett jämställdhetsavtal?</strong><br />\nFörhandlingens periodicitet kan förlängas till upp till fyra år genom ett metodavtal. I praktiken ingås avtalen vanligen för tre eller fyra år. Den ensidiga handlingsplanen är däremot årlig.</p>\n<p><strong>Kan jämställdhetsavtalet vara gemensamt med avtalet om livskvalitet och arbetsvillkor (QVCT)?</strong><br />\nJa. Code du travail knyter jämställdhet i arbetslivet och livskvalitet och arbetsvillkor till samma block av obligatorisk förhandling (artikel L2242-1). Ett enda avtal är möjligt, förutsatt att det verkligen innehåller de åtgärdsområden, mål och indikatorer som krävs för jämställdheten.</p>\n<p><strong>Vad riskerar ett företag utan vare sig avtal eller handlingsplan?</strong><br />\nEn sanktionsavgift på upp till 1 % av lönesumman, som beslutas av förvaltningen, samt en risk för anseendet hos anställda, kandidater och kunder.</p>\n<p><strong>När ska man börja förbereda förnyelsen?</strong><br />\nHelst sex månader före utgången, för att utvärdera det gällande avtalet, uppdatera diagnosen och genomföra förhandlingen i lugn och ro.</p>\n<p><em>Artikeln uppdaterades den 16 november 2026. Källor: Code du travail (artiklarna L2242-1 och följande); DREETS.</em></p>"
+          }
+        },
+        "label-egalite-femmes-hommes": {
+          "tag": "Märkningar & certifieringar",
+          "title": "Jämställdhets­märkning: så väljer du rätt referensram för din organisation",
+          "desc": "WEL, Label Égalité AFNOR, GEEIS, EDGE: omfattning, krav, löptid, leveranser. Kriterierna för att välja den jämställdhetsmärkning som passar.",
+          "alt": "Två kollegor i ett ljust kontorslandskap",
+          "read": "6 min · 16 november 2026",
+          "page": {
+            "lead": "WEL, Label Égalité AFNOR, GEEIS, EDGE: omfattning, krav, löptid, leveranser. Kriterierna för att välja den jämställdhetsmärkning som passar.",
+            "meta": "6 min läsning · 16 november 2026",
+            "body": "<p>Att låta sig certifieras innebär att låta en oberoende tredje part granska sitt jämställdhetsarbete och få erkännande för det. Processen stärker arbetsgivarvarumärket, ger trovärdighet åt anbud i upphandlingar och inger förtroende hos investerare. Framför allt är den en kraftfull hävstång för att strukturera arbetet.</p>\n<p>Men det gäller att välja rätt referensram. De befintliga märkningarna skiljer sig påtagligt åt i omfattning, kravnivå och vad de konkret ger teamen.</p>\n<h2>Varför inleda en märkningsprocess?</h2>\n<ul>\n<li><strong>Se situationen objektivt</strong>: en blick utifrån visar vad som fungerar och vad som bromsar, långt utöver de lagstadgade indikatorerna.</li>\n<li><strong>Strukturera arbetet</strong>: processen kräver att man formaliserar åtaganden, mål och ett system för uppföljning.</li>\n<li><strong>Synliggöra åtagandena</strong>: kandidater, kunder och partner förväntar sig numera bevis snarare än avsiktsförklaringar.</li>\n<li><strong>Ligga steget före regelverket</strong>: med <a href=\"/ressources/directive-transparence-salariale\">EU-direktivet om lönetransparens</a> kommer företagen att behöva motivera sina löneskillnader. En märkningsprocess bereder vägen på ett bra sätt.</li>\n</ul>\n<h2>De viktigaste märkningarna och certifieringarna</h2>\n<h3>WEL – Women Equity Label</h3>\n<p>WEL är en märkning som uteslutande ägnas åt jämställdhet i arbetslivet mellan kvinnor och män. Dess referensram utformades från början på europeisk nivå: den bygger på standarden ISO 30415, standarden GRI 405, ESRS-standarderna i CSRD och direktiv (EU) 2023/970 om lönetransparens, samtidigt som den tar med de franska kraven (Index égalité, Frankrikes obligatoriska jämställdhetsindex; lois Rixain och Copé-Zimmermann, franska lagar om könskvotering i ledande befattningar och styrelser). WEL stödjer organisationer i Europa.</p>\n<p>Utvärderingen vilar på fyra pelare: lika lön, kvinnors representation i beslutande organ, förebyggande av sexism och trakasserier, balans i livet. Diagnosen utförs av WEL:s team; en oberoende etikkommitté, med företrädare för den akademiska världen, näringslivet och institutionerna, övervakar referensramen och garanterar dess stringens.</p>\n<p>Det unika ligger i syftet: <strong>WEL nöjer sig inte med att dela ut ett betyg, utan levererar en detaljerad diagnos och en prioriterad handlingsplan på tre år</strong>, anpassad för att verkligen kunna genomföras av teamen. Märkningen gäller i tre år, med stöd under hela perioden, och tar lite tid i anspråk hos HR.</p>\n<h3>Label Égalité professionnelle (AFNOR)</h3>\n<p>Den skapades 2004 på initiativ av de offentliga myndigheterna och utfärdas av AFNOR Certification efter yttrande från en kommission med företrädare för staten, arbetstagarorganisationerna och arbetsgivarorganisationerna. Den tilldelas för fyra år, med en uppföljande revision efter halva tiden. Den riktar sig till både privata och offentliga arbetsgivare och kan kombineras med märkningen Diversité. Det är den historiska märkningen i Frankrike.</p>\n<h3>GEEIS (Arborus)</h3>\n<p>Gender Equality European &amp; International Standard lanserades 2010 av stiftelsefonden Arborus, tillsammans med Bureau Veritas Certification, och riktar sig främst till europeiska och internationella koncerner som söker en gemensam ram för flera länder. Den bygger på en revision på plats och en dokumentgranskning.</p>\n<h3>EDGE</h3>\n<p>EDGE är en internationell certifiering med schweiziskt ursprung som lanserades 2011 vid World Economic Forum. Den utvärderar jämställdheten mellan könen utifrån fyra pelare (representation, rättvis lön, karriärvägar, inkluderande kultur) och i tre på varandra följande nivåer (Assess, Move, Lead). Den omfattar en enkät bland de anställda och en handlingsplan som organisationen upprättar. Den utfärdas av godkända certifieringsorgan, gäller i två år och är uppskattad av stora internationella organisationer.</p>\n<h2>Kriterierna som bör vägleda ditt val</h2>\n<p><strong>1. Din omfattning</strong><br />\nEn enda enhet, en koncern i flera länder, ett dotterbolag? En referensram som är i linje med den europeiska ramen gör det möjligt att styra flera verksamhetsorter på ett enhetligt sätt och samtidigt uppfylla de nationella kraven.</p>\n<p><strong>2. Vad du förväntar dig av processen: en lägesbild eller en färdplan</strong><br />\nVissa upplägg mäter framför allt en mognadsnivå. Andra, som WEL, är utformade för att visa vägen framåt: vilka åtgärder som ska inledas, i vilken ordning och med vilka medel. Skillnaden märks under månaderna efter märkningen.</p>\n<p><strong>3. Dina teams tillgänglighet</strong><br />\nFundera över den verkliga arbetsbördan: antal dagar som tas i anspråk hos HR, mängden dokument som ska tas fram, intervjuer eller intern enkät. Det är ofta detta kriterium som avgör om projektet lyckas.</p>\n<p><strong>4. Din mognadsnivå</strong><br />\nEn organisation som är i början behöver en ram som är krävande men tillgänglig; en organisation som redan har kommit långt söker ett upplägg som tar till vara det befintliga utan att tvinga den att börja om från noll.</p>\n<p><strong>5. Hur märkningen kan användas</strong><br />\nGranska reglerna för användning av logotypen, giltighetstiden och det stöd som finns för att hålla märkningen levande, både internt och externt.</p>\n<h2>Jämförelsetabell</h2>\n<table>\n<thead>\n<tr>\n<th></th>\n<th><strong>WEL – Women Equity Label</strong></th>\n<th>Label Égalité (AFNOR)</th>\n<th>GEEIS</th>\n<th>EDGE</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Referensram</td>\n<td><strong>Europeisk: ISO 30415, GRI 405, ESRS/CSRD, direktiv 2023/970 + fransk rätt</strong></td>\n<td>Nationell kravspecifikation</td>\n<td>Europeisk och internationell standard</td>\n<td>Global standard</td>\n</tr>\n<tr>\n<td>Geografisk omfattning</td>\n<td><strong>Europa</strong></td>\n<td>Frankrike</td>\n<td>Europeiska och internationella koncerner</td>\n<td>Internationell</td>\n</tr>\n<tr>\n<td>Målgrupp</td>\n<td><strong>Företag och organisationer av alla storlekar</strong></td>\n<td>Offentliga och privata arbetsgivare</td>\n<td>Europeiska och internationella koncerner</td>\n<td>Stora internationella organisationer</td>\n</tr>\n<tr>\n<td>Utvärderade dimensioner</td>\n<td><strong>4 pelare: lika lön, beslutande organ, förebyggande av sexism, balans i livet</strong></td>\n<td>Enligt kravspecifikation</td>\n<td>Enligt referensram</td>\n<td>4 pelare</td>\n</tr>\n<tr>\n<td>Leveranser</td>\n<td><strong>Detaljerad diagnos + prioriterad handlingsplan på 3 år + märkning</strong></td>\n<td>Märkning efter revision på plats</td>\n<td>Märkning efter revision</td>\n<td>Certifiering per nivå + handlingsplan som organisationen upprättar</td>\n</tr>\n<tr>\n<td>Giltighet</td>\n<td><strong>3 år, med stöd under hela perioden</strong></td>\n<td>4 år, uppföljande revision efter halva tiden</td>\n<td>Regelbundna uppföljande revisioner</td>\n<td>2 år</td>\n</tr>\n<tr>\n<td>Styrning</td>\n<td><strong>Diagnos av WEL:s team, referensram som övervakas av en oberoende etikkommitté</strong></td>\n<td>Kommission med stat, fack och arbetsgivare</td>\n<td>Arborus och Bureau Veritas</td>\n<td>EDGE-stiftelsen och godkända organ</td>\n</tr>\n</tbody>\n</table>\n<p><em>Uppgifterna kommer från organisationernas webbplatser per den 16 november 2026 och bör kontrolleras hos var och en före varje beslut.</em></p>\n<h2>Och nu?</h2>\n<p>Med behörighetstestet får du på några minuter veta om WEL passar din organisation. Om du samtidigt förbereder förhandlingen av ditt <a href=\"/ressources/accord-egalite-professionnelle\">jämställdhetsavtal</a> kan diagnosen direkt ge underlag till den.</p>\n<p><strong><a href=\"/eligibilite\">Testa min behörighet →</a></strong> · <strong><a href=\"/\">Upptäck WEL:s metodik →</a></strong></p>\n<h2>Vanliga frågor</h2>\n<p><strong>Är en jämställdhetsmärkning obligatorisk?</strong><br />\nNej, märkningen är ett frivilligt åtagande. Däremot är Index égalité (från 50 anställda) och, framöver, indikatorerna för lönetransparens obligatoriska.</p>\n<p><strong>Vad är skillnaden mellan Index égalité och en märkning?</strong><br />\nIndex är en lagstadgad beräkning som är inriktad på lön och befordringar. En märkning utvärderar ett jämställdhetsarbete i alla dess dimensioner (kultur, sexism, föräldraskap, styrning …) och ger det erkännande från en tredje part.</p>\n<p><strong>Hur länge gäller en jämställdhetsmärkning?</strong><br />\nDet beror på upplägget: tre år för WEL (med stöd under hela perioden), fyra år för Label Égalité professionnelle (med en uppföljande revision efter halva tiden), två år för EDGE.</p>\n<p><strong>Kan man kombinera flera märkningar?</strong><br />\nJa. Vissa organisationer kombinerar en märkning och en internationell certifiering. Det viktiga är att samordna data och bevis för att undvika dubbelarbete.</p>\n<p><em>Artikeln uppdaterades den 16 november 2026.</em></p>"
+          }
+        },
+        "sante-mentale-femmes-travail": {
+          "tag": "Hälsa & livskvalitet i arbetet",
+          "title": "Kvinnors psykiska hälsa i arbetet: lärdomarna från vårt webbinarium",
+          "desc": "73 % av kvinnorna har upplevt psykisk ohälsa kopplad till arbetet. Orsaker, kostnader och sex verktyg för handling: lärdomarna från webbinariet WEL x Ça fait sens.",
+          "alt": "Leende kvinna som samtalar med en kollega under en kaffepaus",
+          "read": "9 min · 16 november 2026",
+          "page": {
+            "lead": "73 % av kvinnorna har upplevt psykisk ohälsa kopplad till arbetet. Orsaker, kostnader och sex verktyg för handling: lärdomarna från webbinariet WEL x Ça fait sens.",
+            "meta": "9 min läsning · 16 november 2026",
+            "body": "<blockquote>\n<p><strong>Webbinariet i korthet</strong><br />\n<strong>Datum</strong>: torsdagen den 5 november 2026, kl. 11.30–12.15, online<br />\n<strong>Talare</strong>: Eugénie Druart, vd för WEL – Women Equity Label, och Carole Sens, grundare av byrån <a href=\"https://cafaitsens.com/\" target=\"_blank\" rel=\"noopener\">Ça fait sens</a>, funktionshinderansvarig och utbildare<br />\n<strong>Målgrupp</strong>: HR, chefer, förtroendevalda och aktörer inom förebyggande arbete<br />\n<strong>Format</strong>: 45 minuters föredrag med inslag av frågor till publiken, följt av tid för samtal</p>\n</blockquote>\n<p>Den 5 november 2026 samlade WEL och byrån Ça fait sens HR-ansvariga, chefer och aktörer inom förebyggande arbete online kring en fråga som fortfarande sällan behandlas: upplevs psykisk hälsa i arbetet på samma sätt beroende på om man är kvinna eller man?</p>\n<p>Webbinariet förenade två kompletterande expertområden. Eugénie Druart, vd för WEL, arbetar med jämställdhet i arbetslivet, förebyggande av sexism och av sexistiskt och sexuellt våld samt balans mellan arbete och privatliv. Carole Sens, tidigare funktionshinderansvarig på en internationell konsultfirma, utbildar i dag organisationer i förebyggande av psykosociala risker, psykisk hälsa och osynliga funktionsnedsättningar.</p>\n<p>Tidpunkten var allt annat än en tillfällighet. Mötet hölls tre dagar efter att Haut Conseil à l'Égalité (HCE) den 2 november publicerade sin rapport om genus och depression. Det föregick också två av årets höjdpunkter: Europeiska veckan för sysselsättning av personer med funktionsnedsättning (SEEPH), den 16–20 november, och Internationella dagen för avskaffande av våld mot kvinnor, den 25 november.</p>\n<p>Här är de viktigaste lärdomarna.</p>\n<h2>Psykisk hälsa är inte bara frånvaro av sjukdom</h2>\n<p>Världshälsoorganisationen definierar psykisk hälsa som ett tillstånd av välbefinnande som gör det möjligt för var och en att förverkliga sin potential, klara livets vanliga påfrestningar, arbeta produktivt och bidra till det samhälle man lever i.</p>\n<p>Två tankar bär upp denna definition:</p>\n<ul>\n<li><strong>psykisk hälsa och psykiska störningar är två skilda begrepp.</strong> En person som lever med en psykisk störning kan ha god psykisk hälsa om hon får bra stöd; omvänt kan man må dåligt utan att någon störning har diagnostiserats;</li>\n<li><strong>det finns ingen hälsa utan psykisk hälsa.</strong> Kropp och psyke hänger nära samman: ont i ryggen eller magen kan vara ett uttryck för försämrad psykisk hälsa, och en skör fysisk hälsa tynger humöret.</li>\n</ul>\n<h2>Kvinnor är mer utsatta</h2>\n<p>De uppgifter som presenterades är entydiga:</p>\n<ul>\n<li><strong>73 % av kvinnorna</strong> har någon gång upplevt minst ett psykiskt besvär kopplat till arbetet, jämfört med 62 % av männen;</li>\n<li><strong>38 %</strong> har drabbats av kronisk stress, jämfört med 25 % av männen;</li>\n<li><strong>55 %</strong> lider av sömnstörningar, jämfört med 42 % av männen;</li>\n<li><strong>25 % av de kvinnliga anställda</strong> uppger att de har dålig psykisk hälsa, jämfört med 19 % av de manliga;</li>\n<li><strong>18,2 % av kvinnorna</strong> gick igenom en egentlig depressiv episod 2024, jämfört med 12,8 % av männen.</li>\n</ul>\n<p><em>Källor: Grande enquête santé mentale au travail, Ifop för moka.care, BCG och GHU Paris, januari 2026; baromètre Santé mentale &amp; QVCT, Qualisocial x Ipsos BVA, 2026; Baromètre Santé publique France 2024, återgiven av HCE.</em></p>\n<p>En nyans lyftes fram under samtalen: män talar mindre gärna om sin psykiska hälsa, och en del av dem uppfattar fortfarande psykiska besvär som en svaghet. Dessa skillnader betyder alltså inte att männen mår bra; de visar att kvinnor utsätts för specifika riskfaktorer.</p>\n<h2>Orsaker som är sociala långt mer än biologiska</h2>\n<p>Det är ett av de viktigaste bidragen i HCE:s rapport: <strong>de biologiska faktorerna spelar bara en marginell roll</strong> jämfört med den sociala, kulturella och ekonomiska miljön. Det ”det är hormonerna” som fortfarande hörs i vissa team håller inte för en närmare granskning.</p>\n<p>Sex faktorer framträder:</p>\n<ol>\n<li><strong>Den mentala belastningen</strong>: den bedöms som hög av 46 % av kvinnorna, jämfört med 30 % av männen.</li>\n<li><strong>Sexuellt våld</strong>: 14 % av kvinnorna uppger att de har utsatts för ett sexuellt övergrepp under sitt liv, jämfört med 4 % av männen.</li>\n<li><strong>Ekonomisk otrygghet</strong>: en löneinkomst som är 21,8 % lägre, och 26,6 % av kvinnorna arbetar deltid jämfört med 9,2 % av männen.</li>\n<li><strong>Anhörigvården</strong>: 60 % av anhörigvårdarna är kvinnor, och 36 % av de anställda som vårdar en anhörig uppvisar ett depressivt tillstånd.</li>\n<li><strong>Könsnormerna</strong>: press kring utseendet, kravet på att vara en ”perfekt mamma”, sexism.</li>\n<li><strong>De försenade diagnoserna</strong>: adhd, autism, endometrios … alla tillstånd som diagnostiseras flera år senare hos kvinnor.</li>\n</ol>\n<h3>Sexismens tyngd i arbetet</h3>\n<p>Nästan var tredje fransyska (30 %) har någon gång utsatts för sexuella trakasserier eller sexuella övergrepp på sin arbetsplats, i ordens juridiska mening (Ifop för Fondation Jean-Jaurès och FEPS, 2019). Rädsla för repressalier, känslan av att det privata har kränkts, okunskap om vem man kan vända sig till: det är fortfarande svårt att tala, och få drabbade vänder sig till en person som kan agera internt.</p>\n<p>Även vardagssexismen tynger, genom ackumulering: ”hon är för känslosam”, avbrott på möten, opassande skämt … Med tiden göder den bluffsyndromet och urholkar den psykiska hälsan.</p>\n<h3>Alltför sena diagnoser</h3>\n<p>Med symtom som har uppträtt i samma ålder får kvinnor en adhd-diagnos i genomsnitt <strong>fem år senare</strong> än män. Vid diagnostillfället uppvisar de svårare symtom och mer depression och ångest (Mestres et al., <em>European Psychiatry</em>, 2025, arbete som presenterades vid ECNP:s kongress i oktober 2025). Deras första diagnos är ofta depression, åtföljd av en olämplig behandling.</p>\n<p>Det finns flera förklaringar. Forskningen byggde länge på manliga försökspersoner. Hos kvinnor är symtomen oftare inåtvända: ältande och ångest snarare än synlig rastlöshet. Flickor lär sig tidigt att kompensera och dölja sina svårigheter. Och diagnosen ställs ofta i samband med ett brott i livet (utbrändhet, moderskap, klimakteriet) eller när det egna barnet får en diagnos.</p>\n<p>Detsamma gäller endometrios: en kvinna av tio berörs, med i genomsnitt <strong>sju års diagnostisk irrfärd</strong> i Frankrike.</p>\n<p>Vi fördjupade oss i ämnet i <a href=\"/ressources/diagnostic-tardif-femmes-travail\">vår artikel om kvinnors sena diagnos</a>, publicerad tillsammans med #ManifesteInclusion.</p>\n<h2>Ämnen som fortfarande är tabu i företagen</h2>\n<ul>\n<li>83 % av de kvinnliga anställda säger sig vara besvärade av sin mens i arbetet;</li>\n<li>varannan anser att (peri)klimakteriet påverkar hennes arbete;</li>\n<li><strong>bara 22 % känner sig bekväma med att tala om sin hälsa i arbetet.</strong></li>\n</ul>\n<p><em>Källa: AG2R La Mondiale, enquête Santé des femmes au travail 2025, genomförd bland 7 879 kvinnliga anställda.</em></p>\n<p>Det man inte sätter ord på kan man inte anpassa.</p>\n<h2>En betydande mänsklig och ekonomisk kostnad</h2>\n<p>För kvinnorna handlar det om år av utmattning, en känsla av skuld (”varför klarar jag det inte?”) och karriärer som tappar fart: ofrivillig deltid, befordringar som tackas nej till, uppsägningar.</p>\n<p>För företaget handlar det om frånvaro, sjuknärvaro och förlust av talanger mitt i karriären:</p>\n<ul>\n<li><strong>37,8 % av sjukskrivningarna på mer än 30 dagar</strong> hänger samman med psykiska besvär, som har blivit den vanligaste orsaken till lång sjukskrivning (Malakoff Humanis, étude Absentéisme 2026);</li>\n<li><strong>två tredjedelar</strong> av de långa sjukskrivningarna för psykiska besvär gäller kvinnor (AXA, Datascope 2026);</li>\n<li>frånvaron kostar i genomsnitt <strong>4 000 € per anställd och år</strong> (Ayming, 18e Baromètre de l'absentéisme, 2026).</li>\n</ul>\n<h2>Kunna upptäcka varningssignalerna</h2>\n<p>Den mest tillförlitliga signalen är <strong>en ovanlig förändring som håller i sig över tid</strong>: en kollega som aldrig missade fikapausen och som har dragit sig undan sedan en månad, en oförklarlig trötthet, sömnstörningar, sämre prestation, upprepade förseningar, ökad konsumtion …</p>\n<p>Dessa signaler gör det inte möjligt att ställa en diagnos; de är en uppmaning att öppna dialogen och låta personen själv avgöra vad hon vill berätta. Och när man upptäcker dem hos sig själv är det dags att be om hjälp, före utmattningen.</p>\n<h2>Sex verktyg för handling för företagen</h2>\n<p><strong>1. Mäta.</strong> Följa frånvaro och hälsodata per kön; göra DUERP (det i Frankrike obligatoriska dokumentet för riskbedömning i arbetet) könsmedvetet, så som artikel L4121-3 i Code du travail (den franska arbetslagen) kräver, en skyldighet som ännu sällan uppfylls. Iaktta också indirekta signaler: hur ofta pappaledigheten tas ut, skäl till att anställda slutar. En upplevelseenkät som <a href=\"/ressources#ipep\">WEL:s IPEP®</a> kompletterar dessa data på ett bra sätt.</p>\n<p><strong>2. Utbilda.</strong> Öka medvetenheten hos chefer, HR och förtroendevalda om upptäckt, fördomar och vardagssexism. I branscher som är mindre förtrogna med ämnet engagerar lekfulla format (kortspel, workshoppar) mer än en föreläsning uppifrån.</p>\n<p><strong>3. Anpassa.</strong> Flexibla arbetstider, distansarbete, pauser: alla är svar på endometrios, klimakteriet, adhd eller anhörigvård. Vår <a href=\"/ressources#guide-parentalite\">Föräldraskapsguide för företag</a> beskriver de stödformer som kan användas kring livets stora skeden.</p>\n<p><strong>4. Förebygga sexistiskt och sexuellt våld.</strong> En utbildad kontaktperson, en tydlig kanal för anmälningar, en noggrann uppföljning av situationerna och information som är tillgänglig för alla team, även dem som inte har tillgång till en dator.</p>\n<p><strong>5. Koppla samman insatserna.</strong> Jämställdhet i arbetslivet, funktionsnedsättning, livskvalitet och arbetsvillkor, förebyggande av psykosociala risker: dessa områden hålls fortfarande alltför ofta åtskilda. Att samordna dem mångdubblar deras effekt, till exempel genom att ta med kvinnors hälsa i ditt <a href=\"/ressources/accord-egalite-professionnelle\">jämställdhetsavtal</a>. Årets höjdpunkter (SEEPH, 25 november, 8 mars) är utmärkta tillfällen att knyta ihop dem.</p>\n<p><strong>6. Öppna för samtal.</strong> Interna kampanjer, ambassadörer eller kontaktpersoner på varje ort, första hjälpare i psykisk hälsa, nätverk av allierade, männen inräknade. Enkla verktyg har också visat sig fungera: ett informellt samtal efter varje längre frånvaro, en app för dagens humör, en knapp som visar att en person är öppen för samtal.</p>\n<h2>En stark förväntan hos de anställda</h2>\n<p>Nästan nio av tio anställda förväntar sig att arbetsgivaren vidtar åtgärder för att skydda deras psykiska hälsa. Ändå <strong>arbetar 44 % i en organisation som saknar varje förebyggande åtgärd</strong>, och bara 21 % omfattas av en heltäckande plan (Ifop för moka.care och GHU Paris; Qualisocial x Ipsos BVA, 2026).</p>\n<p>Vår övertygelse: det handlar varken om att ställa kvinnor och män mot varandra eller om att mångfaldiga åtskilda insatser, utan om att ta hänsyn till högst verkliga skillnader för att bygga insatser för funktionsnedsättning, livskvalitet i arbetet och jämställdhet som gagnar alla.</p>\n<h2>För att gå vidare</h2>\n<ul>\n<li>Rapporten från <a href=\"https://www.haut-conseil-egalite.gouv.fr/rapport-sante-mentale-genre-et-troubles-depressifs-pourquoi-les-femmes-sont-elles-plus-risque\" target=\"_blank\" rel=\"noopener\">Haut Conseil à l'Égalité</a>: ”Santé mentale, genre et troubles dépressifs : pourquoi les femmes sont-elles plus à risque ?” (2026)</li>\n<li><a href=\"https://www.ifop.com/wp-content/uploads/2026/03/rapport-danalyse-grande-enquete-sur-la-sante-mentale-au-travail-2026.pdf\" target=\"_blank\" rel=\"noopener\">Grande enquête santé mentale au travail 2026</a> (Ifop, moka.care, BCG, GHU Paris)</li>\n<li>Utbildningen <a href=\"https://www.pssmfrance.fr/\" target=\"_blank\" rel=\"noopener\">Premiers Secours en Santé Mentale</a> (PSSM France)</li>\n</ul>\n<p><strong>Vill du agera i din organisation?</strong> WEL och Ça fait sens stödjer företag i frågor om psykisk hälsa, jämställdhet i arbetslivet och funktionsnedsättning: könsmedvetet DUERP, utbildning av kontaktpersoner för trakasserier och funktionshinderfrågor, workshoppar och föreläsningar. Inspelningen av webbinariet finns tillgänglig på begäran.</p>\n<p><strong><a href=\"/formations\">Upptäck våra utbildningar och föreläsningar →</a></strong> · <strong><a href=\"/contact\">Kontakta oss →</a></strong></p>\n<h2>Vanliga frågor</h2>\n<p><strong>Varför drabbas kvinnor oftare av psykisk ohälsa?</strong><br />\nEnligt Haut Conseil à l'Égalité främst på grund av sociala och ekonomiska faktorer: mental belastning, sexuellt våld, ekonomisk otrygghet, anhörigvård, könsnormer och försenade diagnoser. De biologiska faktorerna spelar bara en marginell roll.</p>\n<p><strong>Ingår psykisk hälsa i arbetsgivarens skyldigheter?</strong><br />\nJa. Arbetsgivaren ska vidta de åtgärder som krävs för att garantera säkerheten och skydda arbetstagarnas fysiska och psykiska hälsa (artikel L4121-1 i Code du travail). Riskbedömningen ska dessutom ta hänsyn till att kvinnor och män exponeras olika (artikel L4121-3).</p>\n<p><strong>Vad är ett könsmedvetet DUERP?</strong><br />\nDet är ett samlat dokument för bedömning av arbetsrelaterade risker som tar hänsyn till att kvinnor och män exponeras olika för riskerna, i enlighet med artikel L4121-3 i Code du travail.</p>\n<p><strong>Vilka signaler bör göra en chef uppmärksam?</strong><br />\nEn ovanlig och varaktig beteendeförändring: isolering, trötthet, sömnstörningar, sämre prestation, upprepade förseningar. Rätt reflex är att öppna dialogen med omtanke och hänvisa till rätt kontaktpersoner (företagshälsovård, HR, kontaktperson).</p>\n<p><em>Artikeln publicerades den 16 november 2026.</em></p>"
+          }
+        },
+        "diagnostic-tardif-femmes-travail": {
+          "tag": "Hälsa & livskvalitet i arbetet",
+          "title": "Autism, adhd, endometrios: kvinnors sena diagnos, en blind fläck i arbetslivet",
+          "desc": "Kvinnor får diagnosen adhd, autism eller endometrios flera år senare. Följder i arbetet och konkreta åtgärder för arbetsgivaren.",
+          "alt": "Koncentrerad kvinna vid sin arbetsplats med brusreducerande hörlurar",
+          "read": "5 min · 6 juli 2026",
+          "page": {
+            "lead": "Kvinnor får diagnosen adhd, autism eller endometrios flera år senare. Följder i arbetet och konkreta åtgärder för arbetsgivaren.",
+            "meta": "5 min läsning · 6 juli 2026 · uppdaterad 16 november 2026",
+            "body": "<blockquote>\n<p>Utökad version av en artikel som publicerades den 6 juli 2026 på webbplatsen för <a href=\"https://www.manifesteinclusion.org\" target=\"_blank\" rel=\"noopener\">#ManifesteInclusion</a>, med medverkan av Eugénie Druart, vd för WEL – Women Equity Label.</p>\n</blockquote>\n<p>Arbetet med funktionsnedsättning och med jämställdhet i arbetslivet behandlas fortfarande ofta var för sig. Ändå befinner sig vissa kvinnor just i skärningspunkten mellan dessa två frågor.</p>\n<p>Autism, adhd, endometrios, autoimmuna sjukdomar … Många studier visar att kvinnor får sin diagnos senare än män, med direkta följder för deras hälsa, deras yrkesbana och deras tillgång till anpassningar.</p>\n<h2>Flera års försening, med samma symtom</h2>\n<p>När det gäller adhd mätte en studie, publicerad 2025 i <em>European Psychiatry</em> och presenterad i oktober 2025 vid kongressen för European College of Neuropsychopharmacology (ECNP), detta hos 900 vuxna: kvinnorna hade fått sin diagnos vid i genomsnitt 29 års ålder, jämfört med 24 år för männen, trots att deras symtom hade uppträtt i samma ålder. Vid diagnostillfället uppvisade de svårare symtom och mer depression och ångest.</p>\n<p>Utöver skillnaderna i symtom lyfter flera forskare fram könsfördomarnas roll vid upptäckt och diagnos. Vissa varningstecken identifieras lättare hos pojkar än hos flickor. Svårigheter med uppmärksamhet eller organisation kan därmed tillskrivas bristande noggrannhet eller självförtroende snarare än ett tillstånd som kräver stöd.</p>\n<p>Fenomenet observeras även vid autism. Autistiska kvinnor utvecklar ofta kompensationsstrategier som döljer deras svårigheter.</p>\n<blockquote>\n<p>”Jag har ofta fått höra: ’Vi kan inte anpassa din arbetsplats, för då blir dina kollegor avundsjuka på dig’.” berättar Justine Langlois, författare till <em>Jungle : Une traversée de l'autisme au féminin</em>, som fick sin diagnos vid 23 års ålder.</p>\n</blockquote>\n<p>Även de kroniska sjukdomar som främst drabbar kvinnor diagnostiseras med stor försening. Det gäller särskilt endometrios, som drabbar ungefär en kvinna av tio: i Frankrike uppskattas den genomsnittliga tiden till diagnos till sju år. Under den tiden fortsätter många kvinnor att yrkesarbeta samtidigt som de hanterar kronisk smärta och stor trötthet vars orsak ofta förblir oförstådd.</p>\n<h2>Vad det förändrar i arbetet</h2>\n<p>En sen diagnos innebär först och främst en sen tillgång till rättigheter och anpassningar. Utan diagnos, inget erkännande av status som arbetstagare med funktionsnedsättning (RQTH) och ofta ingen begäran om anpassning. Svårigheterna tolkas då som brist på organisation, engagemang eller uthållighet, med högst verkliga effekter på bedömningar, befordringar och ibland möjligheten att behålla anställningen.</p>\n<blockquote>\n<p>”För företagen handlar det inte om att ställa diagnoser utan om att skapa en miljö där var och en kan uttrycka sina behov utan rädsla för att bli dömd.” understryker Eugénie Druart, vd för Women Equity Label (WEL).</p>\n</blockquote>\n<p>Tre hållpunkter för arbetsgivaren:</p>\n<ul>\n<li><strong>Diagnosen omfattas av den medicinska sekretessen.</strong> Arbetsgivaren behöver inte känna till den; arbetsgivarens roll är att göra det möjligt att begära en anpassning.</li>\n<li><strong>En anpassning förutsätter inte nödvändigtvis RQTH.</strong> Företagsläkaren kan föreslå anpassningar av arbetsplatsen eller arbetstiden som motiveras av den anställdas fysiska eller psykiska hälsotillstånd (artikel L4624-3 i Code du travail, den franska arbetslagen).</li>\n<li><strong>Det finns finansiering.</strong> Vissa utgifter för att främja anställning och fortsatt anställning av personer med funktionsnedsättning kan dras av från den avgift som ska betalas enligt sysselsättningsskyldigheten (OETH, obligation d'emploi des travailleurs handicapés), på de villkor som anges i Code du travail.</li>\n</ul>\n<h2>Några åtgärder som kan göra skillnad</h2>\n<ul>\n<li><strong>Ta med en analys som skiljer mellan kvinnor och män</strong> i DUERP (det i Frankrike obligatoriska dokumentet för riskbedömning i arbetet) och i bedömningen av psykosociala risker, så som artikel L4121-3 i Code du travail föreskriver;</li>\n<li><strong>analysera indikatorerna för funktionsnedsättning per kön</strong>: RQTH, frånvaro, personalomsättning, befordringar;</li>\n<li><strong>öka chefernas medvetenhet</strong> om hur funktionsnedsättningar och kroniska sjukdomar som drabbar kvinnor, ofta osynliga, tar sig uttryck;</li>\n<li><strong>underlätta anpassningar</strong> när det behövs: arbetstider, distansarbete, lugnare arbetsmiljö, pauser;</li>\n<li><strong>mäta hur teamen upplever situationen</strong>, till exempel med <a href=\"/ressources#ipep\">WEL:s IPEP®</a>, för att upptäcka det som indikatorerna inte visar.</li>\n</ul>\n<blockquote>\n<p>”Att bättre förstå verkligheten för de kvinnor som berörs av funktionsnedsättning är i dag en konkret hävstång för att stärka inkluderingen och hälsan i arbetet.” tillägger Eugénie Druart.</p>\n</blockquote>\n<p><strong>För att gå vidare:</strong> läs vår <a href=\"/ressources/sante-mentale-femmes-travail\">sammanfattning av webbinariet ”Kvinnors psykiska hälsa i arbetet”</a>, som leddes tillsammans med byrån Ça fait sens, och vår metod för att ta med dessa frågor i ditt <a href=\"/ressources/accord-egalite-professionnelle\">jämställdhetsavtal</a>.</p>\n<p><strong>Öka medvetenheten i dina team?</strong> WEL håller föreläsningen ”Osynliga funktionsnedsättningar &amp; psykisk hälsa: kvinnor under radarn”, ett interaktivt format som passar naturligt under SEEPH (Europeiska veckan för sysselsättning av personer med funktionsnedsättning) eller kring 8 mars.</p>\n<p><strong><a href=\"/formations\">Upptäck våra utbildningar och föreläsningar →</a></strong> · <strong><a href=\"/contact\">Kontakta oss →</a></strong></p>\n<h2>Vanliga frågor</h2>\n<p><strong>Varför får kvinnor sin diagnos senare?</strong><br />\nSymtomen tar sig ofta andra uttryck hos kvinnor (ouppmärksamhet snarare än rastlöshet, till exempel), forskningen byggde länge på manliga försökspersoner, och många kvinnor utvecklar kompensationsstrategier som döljer deras svårigheter.</p>\n<p><strong>Kan en arbetsgivare begära en diagnos av en anställd?</strong><br />\nNej. Medicinska uppgifter omfattas av den medicinska sekretessen. Det är företagsläkaren som bedömer situationen och kan rekommendera anpassningar.</p>\n<p><strong>Krävs RQTH för att få en arbetsplatsanpassning?</strong><br />\nNej. Företagsläkaren kan föreslå anpassningar som motiveras av den anställdas hälsotillstånd. RQTH ger däremot ytterligare rättigheter och stöd.</p>\n<p><em>Artikeln uppdaterades den 16 november 2026. Källor: Mestres et al., European Psychiatry, 2025; Inserm; Code du travail (artiklarna L4121-3 och L4624-3).</em></p>"
+          }
+        }
+      }
+    },
+    "formationPages": {
+      "common": {
+        "crumb": "Utbildningar",
+        "presentation": "Presentation",
+        "objectives": "Mål",
+        "objIntro": "Efter utbildningen kommer deltagarna att kunna:",
+        "program": "Program",
+        "participate": "Utbildningar som engagerar",
+        "participateItems": [
+          "Interaktiva quiz för att testa sina uppfattningar och bryta ner vissa fördomar",
+          "Spel och rollspel inspirerade av verkliga händelser i företag",
+          "Samtalskort för att öppna debatten utan att skuldbelägga",
+          "Omröstningar i realtid och samtal med deltagarna",
+          "Utmaningar och verktyg för handling som direkt kan överföras till vardagen",
+          "Fallstudier och gemensamma beslut"
+        ],
+        "label": "Upptäck märkningen",
+        "brief": "I korthet",
+        "publics": "Målgrupper:",
+        "alsoConf": "Finns också som föreläsning:",
+        "place": "<b>Plats:</b> på plats eller på distans",
+        "price": "<b>Pris:</b> offert",
+        "custom": "Format och innehåll kan anpassas efter dina frågor och dina målgrupper.",
+        "ask": "Boka den här utbildningen",
+        "book": "Boka 30 min samtal",
+        "related": "Du kanske också gillar",
+        "questionH2": "En fråga om den här utbildningen?",
+        "questionP": "Vi återkommer till dig med ett förslag anpassat till dina team."
+      },
+      "cards": {
+        "sexisme-ordinaire": {
+          "tag": "Utbildning · Vardagssexism",
+          "title": "Vardagssexism: det vi inte längre ser",
+          "meta": "Alla medarbetare · Från ½ dag"
+        },
+        "referent-harcelement": {
+          "tag": "Utbildning · Kontaktpersoner",
+          "title": "Kontaktperson för trakasserier: kunna upptäcka, kunna agera",
+          "meta": "Kontaktpersoner för trakasserier · Från ½ dag"
+        },
+        "handicaps-invisibles-sante-mentale": {
+          "tag": "Utbildning",
+          "title": "Osynliga funktionsnedsättningar & psykisk hälsa: kvinnor under radarn",
+          "meta": "Alla medarbetare · Från ½ dag"
+        },
+        "place-des-hommes": {
+          "tag": "Utbildning",
+          "title": "Jämställdhet mellan kvinnor och män: vilken plats har männen?",
+          "meta": "Alla medarbetare · Från ½ dag"
+        },
+        "biais-inconscients": {
+          "tag": "Utbildning · Chefer",
+          "title": "Omedvetna fördomar: fattar vi verkligen objektiva beslut?",
+          "meta": "Chefer · Från ½ dag"
+        },
+        "leadership-au-feminin": {
+          "tag": "Utbildning",
+          "title": "Kvinnligt ledarskap: våga ta plats",
+          "meta": "Kvinnliga chefer och talanger · Från ½ dag"
+        },
+        "escape-game": {
+          "tag": "Spel · I lag",
+          "title": "Escape game: ta sig ur vardagssexismen",
+          "meta": "Alla anställda · 1 tim"
+        },
+        "oser-ou-ne-pas-oser": {
+          "tag": "Spel",
+          "title": "Quiz ”Våga eller inte våga?”",
+          "meta": "Alla anställda · Från 30 min"
+        },
+        "cartes-sur-table": {
+          "tag": "Spel",
+          "title": "Korten på bordet: låt oss prata sexism!",
+          "meta": "Alla anställda · 30 min"
+        },
+        "cartes-a-gratter": {
+          "tag": "Spel",
+          "title": "Skraplotterna",
+          "meta": "Alla anställda · 30 min"
+        },
+        "quiz-buzzer": {
+          "tag": "Spel",
+          "title": "Buzzerquizet",
+          "meta": "Alla anställda · 30 min"
+        },
+        "sante-des-femmes": {
+          "tag": "Utbildning",
+          "title": "Bryta tabun kring kvinnors hälsa",
+          "meta": "Anställda, chefer · Från 1 tim"
+        },
+        "jeu-handicaps-invisibles": {
+          "tag": "Spel · Med Ça fait sens",
+          "title": "Spelet om osynliga funktionsnedsättningar",
+          "meta": "Alla anställda · Från 30 min"
+        },
+        "duerp-genre": {
+          "tag": "Förebyggande · Skräddarsytt",
+          "title": "Ditt könsmedvetna DUERP",
+          "meta": "HR, arbetsmiljöansvariga, CSE · Skräddarsytt"
+        },
+        "equilibre-des-temps-de-vie": {
+          "tag": "Utbildning",
+          "title": "Balans mellan arbete och privatliv",
+          "meta": "Alla anställda · Från 1 tim"
+        },
+        "parentalite": {
+          "tag": "Utbildning · WEL-guide",
+          "title": "Föräldraskap i plural",
+          "meta": "Anställda, chefer, HR · Från 1 tim"
+        },
+        "autonomie-financiere": {
+          "tag": "Utbildning",
+          "title": "Ekonomisk självständighet: det som avgörs redan i dag",
+          "meta": "Alla anställda · Från 1 tim"
+        }
+      },
+      "items": {
+        "sexisme-ordinaire": {
+          "crumb": "Vardagssexism",
+          "tag": "Utbildning · Vardagssexism",
+          "h1": "Vardagssexism: <span class='it v'>det vi inte längre ser</span>",
+          "lead": "Upptäcka normaliserade beteenden, förstå deras effekter och kunna reagera.",
+          "formats": [
+            {
+              "b": "Workshop för chefer / HR",
+              "d": "½ dag"
+            },
+            {
+              "b": "Utbildning",
+              "d": "½ dag"
+            }
+          ],
+          "presentation": "Vardagssexismen för inget väsen: ett skämt på ett möte, ett avbrott, ett ”det var bara på skoj”. Var för sig verkar kommentarerna harmlösa; tillsammans tynger de förtroendet, engagemanget och karriärvägarna. Sedan 2015 förbjuder Code du travail (den franska arbetslagen) alla sexistiska handlingar. Ändå märker vi det oftast inte.",
+          "objectives": [
+            "Skilja mellan fientlig, välvillig och dold sexism.",
+            "Utveckla förmågan att upptäcka kommentarer och beteenden som har blivit vardagliga.",
+            "Öva på att ingripa som vittne, chef eller berörd person."
+          ],
+          "program": [
+            {
+              "t": "Var börjar sexismen?",
+              "d": "Quiz och vardagssituationer."
+            },
+            {
+              "t": "De normaliserade formerna",
+              "d": "Humor, avbrott, utseende, moderskap, kompetens."
+            },
+            {
+              "t": "Spelet ”Korten på bordet”",
+              "d": "Identifiera och bedöma situationer."
+            },
+            {
+              "t": "Reagera konkret",
+              "d": "Ifrågasätta, markera, stödja, dokumentera och hänvisa vidare."
+            }
+          ],
+          "pillar": "Den här utbildningen förbereder <b>pelare 3 i WEL-märkningen: förebyggande av sexism och trakasserier</b>.",
+          "publics": "Alla medarbetare · Chefer · HR",
+          "conf": "1 tim till 1 tim 30 min",
+          "note": "Kortspel mot sexism: ett pass på 30 minuter under lunchen."
+        },
+        "referent-harcelement": {
+          "crumb": "Vardagssexism",
+          "tag": "Utbildning · Kontaktpersoner",
+          "h1": "Kontaktperson för trakasserier: <span class='it v'>kunna upptäcka</span>, kunna agera",
+          "lead": "Behärska sin roll och ha rätt reflexer vid en anmälan.",
+          "formats": [
+            {
+              "b": "Utbildning",
+              "d": "½ dag"
+            },
+            {
+              "b": "Fördjupad utbildning",
+              "d": "1 dag"
+            }
+          ],
+          "objectives": [
+            "Förstå kontaktpersonens roll, ansvarsområde och ansvar.",
+            "Kunna skilja mellan konflikt, sexistisk handling, sexuella trakasserier och sexuellt övergrepp.",
+            "Kunna ta emot en anmälan, hänvisa vidare, dokumentera och bidra till hanteringen av situationen."
+          ],
+          "program": [
+            {
+              "t": "Ramen",
+              "d": "Rättslig ram, arbetsgivarens skyldigheter och samspelet mellan CSE (Comité social et économique, den franska personalrepresentationen), HR och chefer."
+            },
+            {
+              "t": "Svaga signaler och bedömning",
+              "d": "Utifrån praktiska fall."
+            },
+            {
+              "t": "Att föra ett lyssnande samtal",
+              "d": "Hållning, frågor, konfidentialitet och spårbarhet."
+            },
+            {
+              "t": "Från larm till handling",
+              "d": "Hänvisning, intern utredning, förebyggande och kommunikation."
+            }
+          ],
+          "pillar": "Den här utbildningen förbereder <b>pelare 3 i WEL-märkningen: förebyggande av sexism och trakasserier</b>.",
+          "publics": "Kontaktpersoner för trakasserier · CSE · HR · Förebyggande",
+          "note": "Kan anpassas till företagets interna rutiner."
+        },
+        "handicaps-invisibles-sante-mentale": {
+          "crumb": "Kvinnors hälsa, funktionsnedsättning & livskvalitet i arbetet",
+          "tag": "Utbildning",
+          "h1": "Osynliga funktions­nedsättningar &amp; psykisk hälsa: <span class='it v'>kvinnor under radarn</span>",
+          "lead": "Förstå varför vissa svårigheter upptäcks mer sällan hos kvinnor, och vilka följder det får i arbetet.",
+          "formats": [
+            {
+              "b": "Deltagarstyrd workshop",
+              "d": "½ dag"
+            },
+            {
+              "b": "Fördjupad utbildning",
+              "d": "½ dag"
+            }
+          ],
+          "objectives": [
+            "Bättre förstå osynliga funktionsnedsättningar och frågor om psykisk hälsa i arbetet.",
+            "Identifiera de könsfördomar som kan påverka upptäckt, diagnos och omhändertagande.",
+            "Ge teamen och cheferna vägledning för att öppna dialogen och främja inkludering."
+          ],
+          "program": [
+            {
+              "t": "Osynliga funktionsnedsättningar och psykisk hälsa",
+              "d": "Vad talar vi om?"
+            },
+            {
+              "t": "Kvinnor under radarn",
+              "d": "Mindre uppmärksammade uttryck, kompensationsstrategier och fördomar."
+            },
+            {
+              "t": "Konsekvenser i yrkeslivet",
+              "d": "Kognitiv belastning, utmattning, känsla av att inte vara legitim och karriärvägar."
+            },
+            {
+              "t": "Förhållningssätt och lösningar",
+              "d": "Lyhördhet, anpassningar, interna resurser, RQTH (det franska erkännandet av status som arbetstagare med funktionsnedsättning) och förebyggande."
+            }
+          ],
+          "pillar": "Den här utbildningen förbereder <b>pelare 4 i WEL-märkningen: balans mellan arbete och privatliv</b>.",
+          "publics": "Alla medarbetare · Chefer · HR · Livskvalitet i arbetet · Funktionshinderfrågor",
+          "conf": "1 tim till 1 tim 30 min",
+          "note": "I samarbete med Ça fait sens, Carole Sens byrå som är specialiserad på osynliga funktionsnedsättningar, psykisk hälsa och livskvalitet i arbetet."
+        },
+        "leadership-au-feminin": {
+          "crumb": "Karriärer & ledarskap",
+          "tag": "Utbildning",
+          "h1": "Kvinnligt ledarskap: <span class='it v'>våga</span> ta plats",
+          "lead": "Stärka sitt ledarskap och övervinna de hinder som begränsar ens synlighet och yrkesmässiga utveckling.",
+          "formats": [
+            {
+              "b": "Deltagarstyrd workshop",
+              "d": "½ dag"
+            },
+            {
+              "b": "Fördjupad utbildning",
+              "d": "1 dag"
+            }
+          ],
+          "objectives": [
+            "Identifiera och förstå det som hindrar en från att hävda sig: självcensur, bluffsyndrom, stereotyper.",
+            "Utveckla ett tydligt och autentiskt ledarskap.",
+            "Våga ta ordet, lyfta fram sina framgångar och ta vara på möjligheterna.",
+            "Stärka sin synlighet och sitt professionella nätverk."
+          ],
+          "program": [
+            {
+              "t": "Bryta ner det som hindrar en från att hävda sig",
+              "d": "Identifiera mekanismerna bakom självcensur, begränsande föreställningar och stereotypernas inverkan på den egna banan."
+            },
+            {
+              "t": "Stärka sitt ledarskap och sin legitimitet",
+              "d": "Identifiera sina styrkor, lyfta fram sina framgångar och utveckla en tydlig professionell hållning."
+            },
+            {
+              "t": "Våga ta plats i samtalen",
+              "d": "Ta ordet med säkerhet, uttrycka sina ambitioner, sätta sina gränser och hantera meningsskiljaktigheter."
+            },
+            {
+              "t": "Bli mer synlig och ta vara på möjligheterna",
+              "d": "Utveckla sitt nätverk, mobilisera sina allierade och våga ta sig an nya ansvarsområden."
+            }
+          ],
+          "pillar": "Den här utbildningen förbereder <b>pelare 1 i WEL-märkningen: styrning</b>.",
+          "publics": "Kvinnliga chefer och talanger · Chefer · Framtida ledare · Projektledare",
+          "conf": "1 tim till 1 tim 30 min",
+          "note": "Spelet ”Våga eller inte våga?”: interaktivt och anonymt quiz om 5 yrkessituationer, följt av en gemensam genomgång."
+        },
+        "biais-inconscients": {
+          "crumb": "Karriärer & ledarskap",
+          "tag": "Utbildning · Chefer",
+          "h1": "Omedvetna fördomar: fattar vi <span class='it v'>verkligen</span> objektiva beslut?",
+          "lead": "Belysa de automatiska mönster som påverkar våra beslut i arbetet.",
+          "formats": [
+            {
+              "b": "Deltagarstyrd workshop",
+              "d": "½ dag"
+            },
+            {
+              "b": "Utbildning för chefer",
+              "d": "½ dag"
+            }
+          ],
+          "objectives": [
+            "Förstå hur fördomar uppstår och varför ingen är helt fri från dem.",
+            "Identifiera deras inverkan på rekrytering, bedömning, befordran och fördelningen av möjligheter.",
+            "Skaffa sig reflexer som gör det möjligt att fatta mer rättvisa beslut."
+          ],
+          "program": [
+            {
+              "t": "Kompetens eller potential",
+              "d": "Bedöms kvinnor och män på samma sätt?"
+            },
+            {
+              "t": "Synlighet, nätverk, sponsring",
+              "d": "Tillgången till strategiska uppdrag."
+            },
+            {
+              "t": "Föräldraskap, upplevd tillgänglighet, rörlighet",
+              "d": "Vad man antar, och vad det förändrar i karriärvägarna."
+            },
+            {
+              "t": "Mer rättvisa kriterier",
+              "d": "Bygga mer rättvisa kriterier och karriärprocesser."
+            }
+          ],
+          "pillar": "Den här utbildningen förbereder <b>pelare 2 i WEL-märkningen: lika lön</b>.",
+          "publics": "Chefer · HR · Rekryterare · Ledningsgrupp/koncernledning · Alla medarbetare",
+          "conf": "1 tim till 1 tim 30 min"
+        },
+        "place-des-hommes": {
+          "crumb": "Karriärer & ledarskap",
+          "tag": "Utbildning",
+          "h1": "Jämställdhet mellan kvinnor och män: <span class='it v'>vilken plats</span> har männen?",
+          "lead": "Göra jämställdhet till ett gemensamt projekt, som bärs av både kvinnor och män.",
+          "formats": [
+            {
+              "b": "Deltagarstyrd workshop",
+              "d": "½ dag"
+            },
+            {
+              "b": "Utbildning för chefer",
+              "d": "½ dag"
+            }
+          ],
+          "objectives": [
+            "Förstå varför jämställdhet i arbetslivet berör alla team.",
+            "Identifiera de mekanismer som kan bromsa männens engagemang: känsla av utanförskap, rädsla för positiv särbehandling, brist på vägledning.",
+            "Ge konkreta verktyg för att bli allierad och aktör i förändringen."
+          ],
+          "program": [
+            {
+              "t": "Nuläge",
+              "d": "Var består ojämlikheterna i arbetslivet?"
+            },
+            {
+              "t": "Stereotyper, fördomar och försvarsreaktioner",
+              "d": "Hur känner man igen dem utan att skuldbelägga?"
+            },
+            {
+              "t": "Konkreta situationer",
+              "d": "Möten, rekrytering, föräldraskap, karriär, sexism."
+            },
+            {
+              "t": "Gå till handling",
+              "d": "Sponsra, dela möjligheterna, ingripa och synliggöra rättvisa arbetssätt."
+            }
+          ],
+          "pillar": "Den här utbildningen förbereder <b>pelare 1 i WEL-märkningen: styrning</b>.",
+          "publics": "Alla medarbetare · Chefer · Ledningsgrupp/koncernledning · HR",
+          "conf": "1 tim till 1 tim 30 min"
+        },
+        "cartes-sur-table": {
+          "crumb": "Vardagssexism",
+          "tag": "Spel · Vardagssexism",
+          "h1": "Korten på bordet: <span class='it v'>låt oss prata sexism!</span>",
+          "lead": "Vårt främsta spel: bedöma vardagssituationer och hitta rätt reflexer, på 30 minuter.",
+          "formats": [
+            {
+              "b": "Spel",
+              "d": "30 min"
+            },
+            {
+              "b": "Lunchrast",
+              "d": "pass i följd"
+            }
+          ],
+          "ask": "Boka det här spelet",
+          "presentation": "Vid bord om sex drar deltagarna en mening eller en situation som verkligen har hörts på jobbet. Är det sexism? Om ja, vilken form: dold, välvillig eller fientlig? Ett kort och trivsamt format som öppnar för samtal utan att döma och som även når dem som inte skulle komma till en utbildning.",
+          "objIntro": "Efter spelet kommer deltagarna att kunna:",
+          "objectives": [
+            "Upptäcka sexistiska kommentarer i vardagen, även oavsiktliga.",
+            "Skilja mellan sexismens tre former: dold, välvillig och fientlig.",
+            "Känna till några enkla reflexer för att reagera."
+          ],
+          "programTitle": "Upplägg",
+          "program": [
+            {
+              "t": "Förberedelse",
+              "d": "Bord om sex, en kortlek per bord."
+            },
+            {
+              "t": "Kortdragningen",
+              "d": "En verklig situation att läsa och bedöma tillsammans."
+            },
+            {
+              "t": "Debatten",
+              "d": "Sexism eller inte? Vilken form? Varje bord argumenterar."
+            },
+            {
+              "t": "Genomgången",
+              "d": "Sexismens tre former och de rätta reflexerna, på 10 minuter."
+            }
+          ],
+          "extraTitle": "Varför det fungerar",
+          "extraItems": [
+            "Situationer hämtade ur arbetsvardagen, utformade av WEL",
+            "Ett format som även får med sig männen och de mest skeptiska",
+            "Inget schema behöver rubbas: under lunchen",
+            "Flera orter kan genomföras parallellt samma dag",
+            "Interna kontaktpersoner kan utbildas för att leda spelet året runt"
+          ],
+          "pillar": "Det här spelet förbereder <b>pelare 3 i WEL-märkningen: förebyggande av sexism och trakasserier</b>.",
+          "publics": "Alla anställda",
+          "brief": [
+            {
+              "b": "Längd:",
+              "d": "30 min (20 min spel, 10 min genomgång)"
+            },
+            {
+              "b": "Grupp:",
+              "d": "bord om sex, pass i följd"
+            },
+            {
+              "b": "Plats:",
+              "d": "på plats"
+            }
+          ],
+          "note": "Ingår från 3 insatser under veckan kring 8 mars: dina team behåller spelet.",
+          "questionH2": "En fråga om det här spelet?",
+          "relatedTags": {
+            "sexisme-ordinaire": "Utbildning · Chefer"
+          }
+        },
+        "quiz-buzzer": {
+          "ask": "Boka det här spelet",
+          "objIntro": "Efter spelet kommer deltagarna att kunna:",
+          "programTitle": "Upplägg",
+          "questionH2": "En fråga om det här spelet?",
+          "publics": "Alla anställda",
+          "crumb": "Vardagssexism",
+          "tag": "Spel · Valfritt tema",
+          "h1": "Quiz med <span class='it v'>buzzer</span>",
+          "lead": "I lag, med buzzern i handen: fördomarna faller under glada former.",
+          "formats": [
+            {
+              "b": "Spel",
+              "d": "30 min"
+            },
+            {
+              "b": "Tema",
+              "d": "valfritt"
+            }
+          ],
+          "presentation": "Lag tävlar mot varandra om påståenden och meningar som har hörts på jobbet. Varje svar följs av en kort förklaring, med siffror som stöd. Temat anpassas efter dina prioriteringar: vardagssexism (”Sexistiskt eller inte?”), kvinnors hälsa, föräldraskap eller karriärer och löneskillnader.",
+          "objectives": [
+            "Testa sina kunskaper och bryta ner fördomar om det valda temat.",
+            "Upptäcka nyckeltalen och den rättsliga ramen, utan katederundervisning.",
+            "Öppna för samtal i en avspänd stämning."
+          ],
+          "program": [
+            {
+              "t": "Lagen",
+              "d": "Lagindelning och spelregler."
+            },
+            {
+              "t": "Omgångarna",
+              "d": "Frågor, buzzer och förklarade svar."
+            },
+            {
+              "t": "Finalomgången",
+              "d": "De frågor som väcker mest debatt."
+            },
+            {
+              "t": "Genomgången",
+              "d": "Det viktigaste att ta med sig och användbara resurser."
+            }
+          ],
+          "extraTitle": "Valfria teman",
+          "extraItems": [
+            "Vardagssexism: ”Sexistiskt eller inte?”",
+            "Kvinnors hälsa: föga kända symtom, rättigheter, möjliga anpassningar",
+            "Föräldraskap: ledigheter, stödformer och fördomar",
+            "Karriärer: löneskillnader, tillgång till ledande befattningar",
+            "Kan genomföras på distans, med en buzzer online"
+          ],
+          "pillar": "Det valda temat förbereder en av <b>de 4 pelarna i WEL-märkningen</b>.",
+          "brief": [
+            {
+              "b": "Längd:",
+              "d": "30 min"
+            },
+            {
+              "b": "Grupp:",
+              "d": "2 till 6 lag"
+            },
+            {
+              "b": "Plats:",
+              "d": "på plats eller på distans"
+            }
+          ],
+          "note": "Temat väljs tillsammans med dig, och frågorna anpassas till din bransch."
+        },
+        "cartes-a-gratter": {
+          "ask": "Boka det här spelet",
+          "objIntro": "Efter spelet kommer deltagarna att kunna:",
+          "programTitle": "Upplägg",
+          "questionH2": "En fråga om det här spelet?",
+          "publics": "Alla anställda",
+          "crumb": "Vardagssexism",
+          "tag": "Spel · Valfritt tema",
+          "h1": "Lotter <span class='it v'>att skrapa</span>",
+          "lead": "Skraplotter för att bryta ner fördomar, om det ämne du väljer.",
+          "formats": [
+            {
+              "b": "Spel",
+              "d": "30 min"
+            },
+            {
+              "b": "Tema",
+              "d": "valfritt"
+            },
+            {
+              "b": "Format",
+              "d": "lett eller självbetjäning"
+            }
+          ],
+          "presentation": "Varje deltagare får lotter med ett påstående: sant eller falskt? Man skrapar för att upptäcka svaret och förklaringen. Ett enkelt och överraskande format, perfekt för en monter, en välkomstfika eller en lunchrast, som väcker reaktioner och sätter igång samtalet. Två upplägg: en aktivitet ledd av WEL, eller lotter som helt enkelt läggs ut för självbetjäning (reception, kafeteria, pausrum) med ett ställ, utan spelledare.",
+          "objectives": [
+            "Rubba några fördomar på några minuter.",
+            "Ge tillförlitlig och källbelagd vägledning om det valda temat.",
+            "Skapa ett tillfälle till samtal mellan kollegor."
+          ],
+          "program": [
+            {
+              "t": "Utdelningen",
+              "d": "Lotter om det valda temat, att skrapa ensam eller två och två."
+            },
+            {
+              "t": "Skrapandet",
+              "d": "Sant eller falskt? Svaret och dess förklaring visas."
+            },
+            {
+              "t": "Samtalen",
+              "d": "Dagens överraskningar, diskuterade med spelledaren."
+            },
+            {
+              "t": "Slutordet",
+              "d": "Interna och externa resurser för att gå vidare."
+            }
+          ],
+          "extraTitle": "Valfria teman",
+          "extraItems": [
+            "Vardagssexism",
+            "Kvinnors hälsa: endometrios, klimakteriet, andropaus, utan att gå in på det privata",
+            "Föräldraskap: pappaledighet, anhörigvårdare, adoption, perinatal sorg",
+            "Karriärer och ekonomisk självständighet",
+            "Ett monterformat, lätt att ställa upp i en entréhall eller en kafeteria",
+            "Eller som självbetjäning: lotterna läggs ut och var och en tar när den vill"
+          ],
+          "pillar": "Det valda temat förbereder en av <b>de 4 pelarna i WEL-märkningen</b>.",
+          "brief": [
+            {
+              "b": "Längd:",
+              "d": "30 min, eller löpande i en monter"
+            },
+            {
+              "b": "Format:",
+              "d": "lett av WEL, eller lotter utlagda för självbetjäning"
+            },
+            {
+              "b": "Plats:",
+              "d": "på plats"
+            }
+          ],
+          "note": "Lotterna kan bära din logotyp och stanna kvar i företaget efter insatsen."
+        },
+        "oser-ou-ne-pas-oser": {
+          "ask": "Boka det här spelet",
+          "objIntro": "Efter spelet kommer deltagarna att kunna:",
+          "programTitle": "Upplägg",
+          "questionH2": "En fråga om det här spelet?",
+          "publics": "Alla anställda",
+          "crumb": "Vardagssexism",
+          "tag": "Spel · Anonyma svar",
+          "h1": "Quiz <span class='it v'>”Våga eller inte våga?”</span>",
+          "lead": "5 yrkessituationer, anonyma svar och en gemensam genomgång för att samtala helt öppet.",
+          "formats": [
+            {
+              "b": "Spel",
+              "d": "från 30 min"
+            },
+            {
+              "b": "Format",
+              "d": "på plats eller på distans"
+            }
+          ],
+          "presentation": "Ta ordet på ett möte, be om löneförhöjning, anmäla sitt intresse för en tjänst … Inför fem vardagssituationer svarar var och en anonymt från sin telefon. Resultaten visas i realtid och blir utgångspunkt för en gemensam genomgång, utan att någon behöver förklara sig.",
+          "objectives": [
+            "Bli medveten om de hinder som påverkar förmågan att hävda sig.",
+            "Jämföra sina reaktioner med gruppens, utan att bli utpekad.",
+            "Gå därifrån med konkreta verktyg för att våga, och för att uppmuntra andra."
+          ],
+          "program": [
+            {
+              "t": "Reglerna",
+              "d": "Anslutning till quizet från sin telefon, anonyma svar."
+            },
+            {
+              "t": "De 5 situationerna",
+              "d": "Ta ordet, förhandling, synlighet, ansökan, att säga nej."
+            },
+            {
+              "t": "Resultaten i realtid",
+              "d": "Vad gruppen svarade, och skillnaderna mellan kvinnor och män."
+            },
+            {
+              "t": "Genomgången",
+              "d": "Självcensur, stereotyper och verktyg för att våga."
+            }
+          ],
+          "extraTitle": "Varför det fungerar",
+          "extraItems": [
+            "Anonyma svar, för ett öppnare samtal",
+            "Resultat som hela salen ser i realtid",
+            "Ett kort format som kan förlängas med en workshop eller en utbildning",
+            "Kan genomföras på distans, via videomöte"
+          ],
+          "pillar": "Det här spelet förbereder <b>pelare 1 i WEL-märkningen: styrning</b>.",
+          "brief": [
+            {
+              "b": "Längd:",
+              "d": "från 30 min"
+            },
+            {
+              "b": "Plats:",
+              "d": "på plats eller på distans"
+            }
+          ],
+          "note": "Detta quiz ingår också i utbildningen ”Kvinnligt ledarskap”."
+        },
+        "escape-game": {
+          "ask": "Boka det här spelet",
+          "objIntro": "Efter spelet kommer deltagarna att kunna:",
+          "programTitle": "Upplägg",
+          "questionH2": "En fråga om det här spelet?",
+          "publics": "Alla anställda",
+          "crumb": "Vardagssexism",
+          "tag": "Spel · I lag",
+          "h1": "Escape game: <span class='it v'>ta sig ur vardagssexismen</span>",
+          "lead": "En lagupplevelse för att avkoda sexistiska situationer i vardagen.",
+          "formats": [
+            {
+              "b": "Spel",
+              "d": "1 tim"
+            },
+            {
+              "b": "Lag",
+              "d": "om 5 till 6"
+            }
+          ],
+          "presentation": "I lag om fem till sex har deltagarna 45 minuter på sig att ta sig ut ur en vanlig arbetsdag. Varje gåta döljer en situation med sexism: för att få koden måste man upptäcka den problematiska kommentaren och namnge den form av sexism som den illustrerar.",
+          "objectives": [
+            "Upptäcka vardagssexism i dokument och samtal i vardagen.",
+            "Namnge dess tre former: dold, välvillig och fientlig.",
+            "Samarbeta för att hitta sätt att reagera."
+          ],
+          "program": [
+            {
+              "t": "Genomgången före start",
+              "d": "Reglerna, lagen och tidtagaruret."
+            },
+            {
+              "t": "Gåtorna",
+              "d": "Mejl, mötesprotokoll och befattningsbeskrivningar att avkoda."
+            },
+            {
+              "t": "Flykten",
+              "d": "Den sista koden, som ska hittas i kamp mot klockan."
+            },
+            {
+              "t": "Genomgången",
+              "d": "15 minuter för att gå igenom situationerna och de rätta reflexerna."
+            }
+          ],
+          "extraTitle": "Varför det fungerar",
+          "extraItems": [
+            "Att samarbeta mot klockan skapar en verklig lagstund",
+            "Vi minns bättre det vi själva upptäcker",
+            "Flera lag parallellt, med en gemensam rankning",
+            "Flera orter kan spela samtidigt"
+          ],
+          "pillar": "Det här spelet förbereder <b>pelare 3 i WEL-märkningen: förebyggande av sexism och trakasserier</b>.",
+          "brief": [
+            {
+              "b": "Längd:",
+              "d": "1 tim (45 min spel, 15 min genomgång)"
+            },
+            {
+              "b": "Grupp:",
+              "d": "lag om 5 till 6, flera parallellt"
+            },
+            {
+              "b": "Plats:",
+              "d": "på plats"
+            }
+          ],
+          "note": "Kan kombineras med förmiddagens föreläsning till en temadag.",
+          "relatedTags": {
+            "sexisme-ordinaire": "Utbildning · Chefer"
+          }
+        },
+        "theatre-forum": {
+          "crumb": "Vardagssexism",
+          "tag": "Workshop · Teater · Med Ça fait sens",
+          "h1": "<span class='it v'>Forumteatern</span>",
+          "lead": "En scen med vardagssexism spelas upp, och spelas sedan om av publiken för att ändra slutet.",
+          "formats": [
+            {
+              "b": "Workshop",
+              "d": "1 tim 30 min"
+            },
+            {
+              "b": "Skådespelare",
+              "d": "professionella"
+            }
+          ],
+          "ask": "Boka den här workshopen",
+          "presentation": "Forumteatern är utformad och leds tillsammans med Ça fait sens, Carole Sens byrå som är specialiserad på osynliga funktionsnedsättningar, psykisk hälsa och livskvalitet i arbetet. Den iscensätter en situation ur arbetslivet, inspirerad av verkliga händelser och uppbyggd tillsammans med dig. Sedan spelas scenen om: publiken kan stoppa den när som helst, ta en rollfigurs plats och pröva en annan reaktion. Var och en ser, i realtid, vad som förändrar fortsättningen på historien.",
+          "objectives": [
+            "Känna igen vardagssexismens mekanismer i en levande situation.",
+            "Pröva olika sätt att reagera, som vittne och som berörd person.",
+            "Öppna ett gemensamt samtal, utan att peka ut någon skyldig."
+          ],
+          "programTitle": "Upplägg",
+          "program": [
+            {
+              "t": "Scenen",
+              "d": "En situation som spelas upp en första gång, utan avbrott."
+            },
+            {
+              "t": "Forumet",
+              "d": "Scenen spelas om: publiken stoppar den och föreslår andra reaktioner."
+            },
+            {
+              "t": "Försöken",
+              "d": "Frivilliga går upp på scenen och ändrar slutet."
+            },
+            {
+              "t": "Genomgången",
+              "d": "Kunskapsinslag, rättslig ram och verktyg för handling."
+            }
+          ],
+          "extraTitle": "Varför det fungerar",
+          "extraItems": [
+            "Ett manus som tas fram gemensamt utifrån situationer i din bransch",
+            "Publiken blir delaktig: man minns det man har prövat",
+            "Ingen är tvungen att gå upp på scenen",
+            "Två teman: vardagssexism, eller psykisk hälsa, mental belastning och osynliga funktionsnedsättningar"
+          ],
+          "pillar": "Den här insatsen förbereder <b>pelare 3 i WEL-märkningen: förebyggande av sexism och trakasserier</b>.",
+          "publics": "Alla anställda",
+          "brief": [
+            {
+              "b": "Längd:",
+              "d": "1 tim 30 min"
+            },
+            {
+              "b": "Grupp:",
+              "d": "upp till ett hundratal personer"
+            },
+            {
+              "b": "Plats:",
+              "d": "på plats"
+            }
+          ],
+          "note": "Leds tillsammans med Ça fait sens, Carole Sens byrå som är specialiserad på osynliga funktionsnedsättningar, psykisk hälsa och livskvalitet i arbetet.",
+          "questionH2": "En fråga om den här insatsen?"
+        },
+        "sante-des-femmes": {
+          "crumb": "Kvinnors hälsa, funktionsnedsättning & livskvalitet i arbetet",
+          "tag": "Utbildning · Kvinnors hälsa",
+          "h1": "Bryta tabun kring <span class='it v'>kvinnors hälsa</span>",
+          "lead": "Endometrios, klimakteriet, andropaus, osynliga funktionsnedsättningar: vägledning för att tala om det och hitta stöd, med respekt för privatlivet.",
+          "formats": [
+            {
+              "b": "Utbildning",
+              "d": "från 1 tim"
+            },
+            {
+              "b": "Föreläsning",
+              "d": "1 tim, inklusive samtal"
+            }
+          ],
+          "presentation": "Endometrios, hormonella övergångar, klimakteriet, andropaus: realiteter som påverkar energin och karriärvägarna för många anställda, ofta i tysthet och inte alltid diagnostiserade. Den här utbildningen ger vägledning för att tala om det utan obehag, känna till möjliga anpassningar och veta vart man kan vända sig, utan att någonsin gå in på det privata.",
+          "objectives": [
+            "Förstå de viktigaste frågorna om kvinnors hälsa i arbetet.",
+            "Känna till rättigheter, anpassningar och tillgängliga resurser.",
+            "Kunna tala om det med respekt, som kollega eller som chef."
+          ],
+          "programTitle": "Upplägg",
+          "program": [
+            {
+              "t": "Vad talar vi om?",
+              "d": "Endometrios, klimakteriet, andropaus, osynliga funktionsnedsättningar."
+            },
+            {
+              "t": "Effekterna i arbetet",
+              "d": "Trötthet, sjuknärvaro, känsla av att inte vara legitim, karriärvägar."
+            },
+            {
+              "t": "Det som finns",
+              "d": "Arbetsplatsanpassningar, företagshälsovård, RQTH (det franska erkännandet av status som arbetstagare med funktionsnedsättning), interna stödformer."
+            },
+            {
+              "t": "Tala om det",
+              "d": "De rätta orden och chefens reflexer, med respekt för privatlivet."
+            }
+          ],
+          "extraItems": [
+            "Quiz för att testa sina kunskaper och bryta ner fördomar",
+            "Vittnesmål och verkliga situationer",
+            "Tid för fritt samtal, utan att döma",
+            "Konkret vägledning att behålla efter passet"
+          ],
+          "pillar": "Den här insatsen förbereder <b>pelare 4 i WEL-märkningen: balans mellan arbete och privatliv, föräldraskap och anhörigvårdare</b>.",
+          "publics": "Alla anställda · Chefer",
+          "brief": [
+            {
+              "b": "Utbildning:",
+              "d": "från 1 tim"
+            },
+            {
+              "b": "Finns också som föreläsning:",
+              "d": "1 tim, inklusive samtal"
+            },
+            {
+              "b": "Plats:",
+              "d": "på plats eller på distans"
+            }
+          ],
+          "note": "I samarbete med Ça fait sens, Carole Sens byrå som är specialiserad på osynliga funktionsnedsättningar, psykisk hälsa och livskvalitet i arbetet.",
+          "questionH2": "En fråga om den här insatsen?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Anställda, chefer · Från 1 tim"
+          }
+        },
+        "jeu-handicaps-invisibles": {
+          "crumb": "Kvinnors hälsa, funktionsnedsättning & livskvalitet i arbetet",
+          "tag": "Spel · Med Ça fait sens",
+          "h1": "Spelet om <span class='it v'>osynliga funktions­nedsättningar</span>",
+          "lead": "Ett samarbetsspel för att förstå varför dessa svårigheter oftare går obemärkta förbi hos kvinnor.",
+          "formats": [
+            {
+              "b": "Spel",
+              "d": "från 30 min"
+            },
+            {
+              "b": "Spelplan",
+              "d": "6 spelare"
+            }
+          ],
+          "ask": "Boka det här spelet",
+          "presentation": "Runt en spelplan gestaltar sex spelare kollegor, varav några lever med en osynlig funktionsnedsättning. Bara hälften avslöjar sin rollfigurs funktionsnedsättning i början av spelet. Var och en hanterar sin mätare för psykisk hälsa inför vardagens utmaningar, och segern är gemensam: alla måste avsluta spelet ”på grönt”.",
+          "objIntro": "Efter spelet kommer deltagarna att kunna:",
+          "objectives": [
+            "Förstå vad osynliga funktionsnedsättningar innebär i arbetet.",
+            "Bedöma funktionsnedsättningens inverkan på den psykiska hälsan, individuellt och kollektivt.",
+            "Upptäcka skillnaderna i diagnos mellan kvinnor och män.",
+            "Identifiera de anpassningar och handlingar som hjälper."
+          ],
+          "programTitle": "Upplägg",
+          "program": [
+            {
+              "t": "Rollfigurerna",
+              "d": "Var och en drar en rollfigur, vissa funktionsnedsättningar förblir dolda."
+            },
+            {
+              "t": "Utmaningarna",
+              "d": "Utmanings- och händelsekort: varje mätare sätts på prov."
+            },
+            {
+              "t": "Resurserna",
+              "d": "Arbetsplatsanpassningar, lyhördhet och ömsesidig hjälp för att vinna tillbaka poäng."
+            },
+            {
+              "t": "Genomgången",
+              "d": "Vad spelet avslöjar, nyckeltal och befintliga stödformer."
+            }
+          ],
+          "extraTitle": "Varför det fungerar",
+          "extraItems": [
+            "En gemensam seger som lyfter fram ömsesidig hjälp",
+            "Dolda rollfigurer, så nära verkligheten som möjligt",
+            "Resurskort hämtade från verklig god praxis",
+            "Två grupper kan spela parallellt"
+          ],
+          "pillar": "Det här spelet förbereder <b>pelare 4 i WEL-märkningen: balans mellan arbete och privatliv, föräldraskap och anhörigvårdare</b>.",
+          "publics": "Alla anställda",
+          "brief": [
+            {
+              "b": "Längd:",
+              "d": "20 min spel, följt av en genomgång"
+            },
+            {
+              "b": "Grupp:",
+              "d": "6 spelare per spelplan, 2 spelplaner parallellt"
+            },
+            {
+              "b": "Plats:",
+              "d": "på plats"
+            }
+          ],
+          "note": "Utformat med Ça fait sens, Carole Sens byrå som är specialiserad på osynliga funktionsnedsättningar, psykisk hälsa och livskvalitet i arbetet. Carole Sens tjänster kan under vissa villkor vara avdragsgilla från din funktionshinderavgift.",
+          "questionH2": "En fråga om det här spelet?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Anställda, chefer · Från 1 tim"
+          }
+        },
+        "duerp-genre": {
+          "crumb": "Kvinnors hälsa, funktionsnedsättning & livskvalitet i arbetet",
+          "tag": "Förebyggande · Skräddarsytt",
+          "h1": "Ditt <span class='it v'>könsmedvetna DUERP</span>",
+          "lead": "Integrera de risker som är specifika för kvinnor och för män i ditt DUERP (det i Frankrike obligatoriska dokumentet för riskbedömning i arbetet).",
+          "formats": [
+            {
+              "b": "Stöd",
+              "d": "skräddarsytt"
+            },
+            {
+              "b": "Med",
+              "d": "Ça fait sens"
+            }
+          ],
+          "ask": "Boka stöd",
+          "presentation": "Kvinnor och män utsätts inte för samma arbetsrelaterade risker, och inte på samma sätt: arbetsställningar, utrustning utformad efter manliga kroppsmått, psykosociala risker, sexistiskt och sexuellt våld, reproduktiv hälsa. Vi hjälper dig att synliggöra dessa skillnader i ditt DUERP och att ta fram en anpassad förebyggande plan utifrån dem.",
+          "objIntro": "Vad du får:",
+          "objectives": [
+            "Identifiera de arbetsrelaterade risker som skiljer sig åt beroende på kön.",
+            "Integrera sexistiskt och sexuellt våld i riskbedömningen.",
+            "Bygga riktade förebyggande åtgärder som följs upp."
+          ],
+          "programTitle": "Stegen",
+          "program": [
+            {
+              "t": "Avgränsningen",
+              "d": "Omfattning, arbetsenheter och tillgängliga data."
+            },
+            {
+              "t": "Analysen",
+              "d": "Könsuppdelade data, olyckor, sjukskrivningar, arbetssituationer."
+            },
+            {
+              "t": "Uppdateringen",
+              "d": "De könsrelaterade riskerna integrerade i ditt DUERP."
+            },
+            {
+              "t": "Den förebyggande planen",
+              "d": "Prioriterade åtgärder, ansvariga och uppföljningsindikatorer."
+            }
+          ],
+          "extraTitle": "Vårt arbetssätt",
+          "extraItems": [
+            "Ett arbete som utförs tillsammans med din HR-funktion, dina arbetsmiljöansvariga och CSE (Comité social et économique, den franska personalrepresentationen)",
+            "Könsuppdelade data för att objektivt belägga skillnaderna",
+            "Ett operativt dokument, inte ännu en rapport",
+            "En kombinerad expertis inom jämställdhet i arbetslivet och hälsa i arbetet"
+          ],
+          "pillar": "Den här insatsen förbereder <b>pelare 3 i WEL-märkningen: förebyggande av sexism och trakasserier</b>.",
+          "publics": "HR · Arbetsmiljöansvariga · CSE",
+          "brief": [
+            {
+              "b": "Längd:",
+              "d": "skräddarsytt, efter din omfattning"
+            },
+            {
+              "b": "Plats:",
+              "d": "på plats och på distans"
+            }
+          ],
+          "note": "I samarbete med Ça fait sens, Carole Sens byrå som är specialiserad på osynliga funktionsnedsättningar, psykisk hälsa och livskvalitet i arbetet.",
+          "questionH2": "En fråga om den här insatsen?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Anställda, chefer · Från 1 tim"
+          }
+        },
+        "parentalite": {
+          "crumb": "Föräldraskap & livsbalans",
+          "tag": "Utbildning · WEL-guide",
+          "h1": "Föräldraskap <span class='it v'>i plural</span>",
+          "lead": "Assisterad befruktning, adoption, delat föräldraskap, bonusfamiljer, perinatal sorg, pappornas plats: mångfalden av vägar och de rätta reflexerna.",
+          "formats": [
+            {
+              "b": "Utbildning",
+              "d": "från 1 tim"
+            },
+            {
+              "b": "Föreläsning",
+              "d": "1 tim, inklusive samtal"
+            }
+          ],
+          "presentation": "Bakom ordet ”förälder” finns mycket olika verkligheter: assisterad befruktning, adoption, delat föräldraskap, bonusfamiljer, perinatal sorg, pappor som vill ta hela sin plats. Den här utbildningen hjälper till att förstå dessa vägar och ger teamen och cheferna de rätta reflexerna i vardagen. Den bygger på WEL:s föräldraskapsguide, som delas ut till deltagarna.",
+          "objectives": [
+            "Förstå mångfalden av vägar till föräldraskap.",
+            "Känna till rättigheter, ledigheter och befintliga stödformer.",
+            "Ha de rätta reflexerna som chef, före, under och efter en ledighet."
+          ],
+          "programTitle": "Upplägg",
+          "program": [
+            {
+              "t": "Vägarna",
+              "d": "Assisterad befruktning, adoption, delat föräldraskap, bonusfamiljer."
+            },
+            {
+              "t": "De känsliga stunderna",
+              "d": "Beskedet, frånvaro, perinatal sorg, återgång efter ledighet."
+            },
+            {
+              "t": "Pappornas plats",
+              "d": "Pappaledighet, fördelning av sysslor, stereotyper."
+            },
+            {
+              "t": "De rätta reflexerna",
+              "d": "Vad chefen kan göra, och WEL:s föräldraskapsguide."
+            }
+          ],
+          "extraItems": [
+            "Quiz om ledigheter och stödformer",
+            "Verkliga situationer och samtal mellan deltagarna",
+            "WEL:s föräldraskapsguide delas ut till var och en",
+            "Ett innehåll anpassat till dina avtal och interna stödformer"
+          ],
+          "pillar": "Den här insatsen förbereder <b>pelare 4 i WEL-märkningen: balans mellan arbete och privatliv, föräldraskap och anhörigvårdare</b>.",
+          "publics": "Alla anställda · Chefer · HR",
+          "brief": [
+            {
+              "b": "Utbildning:",
+              "d": "från 1 tim"
+            },
+            {
+              "b": "Finns också som föreläsning:",
+              "d": "1 tim, inklusive samtal"
+            },
+            {
+              "b": "Plats:",
+              "d": "på plats eller på distans"
+            }
+          ],
+          "note": "WEL:s föräldraskapsguide kan anpassas till din grafiska profil.",
+          "questionH2": "En fråga om den här insatsen?"
+        },
+        "equilibre-des-temps-de-vie": {
+          "crumb": "Föräldraskap & livsbalans",
+          "tag": "Utbildning",
+          "h1": "Balans <span class='it v'>mellan arbete och privatliv</span>",
+          "lead": "Distansarbete, återgång efter mammaledighet, rollen som anhörigvårdare, mental belastning: sätta sina gränser och känna till sina rättigheter.",
+          "formats": [
+            {
+              "b": "Utbildning",
+              "d": "från 1 tim"
+            },
+            {
+              "b": "Föreläsning",
+              "d": "1 tim"
+            }
+          ],
+          "presentation": "Distansarbete, utökade arbetstider, återgång efter mammaledighet, en sjuk anhörig att ta hand om: gränsen mellan arbetsliv och privatliv blir allt suddigare, och den mentala belastningen tynger fortfarande kvinnor mest. Den här utbildningen hjälper var och en att sätta sina gränser, känna till sina rättigheter och stödformerna, och att tala om det med sin chef.",
+          "objectives": [
+            "Förstå vad mental belastning innebär och vilka effekter den har.",
+            "Känna till rättigheter och stödformer: distansarbete, rätt att koppla ner, ledigheter, anhörigvårdare.",
+            "Kunna sätta sina gränser och öppna dialogen med sin chef."
+          ],
+          "programTitle": "Upplägg",
+          "program": [
+            {
+              "t": "Var står vi?",
+              "d": "Quiz om livsbalans och mental belastning."
+            },
+            {
+              "t": "De avgörande stunderna",
+              "d": "Återgång efter ledighet, anhörigvård, distansarbete, arbetstider."
+            },
+            {
+              "t": "Rättigheter och stödformer",
+              "d": "Rätt att koppla ner, ledigheter, anpassningar, interna avtal."
+            },
+            {
+              "t": "Gå till handling",
+              "d": "Sätta sina gränser, tala om det, och chefens roll."
+            }
+          ],
+          "extraItems": [
+            "Quiz för att stämma av sin egen situation",
+            "Verkliga situationer och samtal i små grupper",
+            "Konkreta verktyg, individuella och kollektiva",
+            "Ett innehåll anpassat till dina interna avtal"
+          ],
+          "pillar": "Den här insatsen förbereder <b>pelare 4 i WEL-märkningen: balans mellan arbete och privatliv, föräldraskap och anhörigvårdare</b>.",
+          "publics": "Alla anställda",
+          "brief": [
+            {
+              "b": "Utbildning:",
+              "d": "från 1 tim"
+            },
+            {
+              "b": "Finns också som föreläsning:",
+              "d": "1 tim"
+            },
+            {
+              "b": "Plats:",
+              "d": "på plats eller på distans"
+            }
+          ],
+          "note": "En version för chefer är möjlig, inriktad på hur arbetet organiseras i teamet.",
+          "questionH2": "En fråga om den här insatsen?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Anställda, chefer · Från 1 tim"
+          }
+        },
+        "autonomie-financiere": {
+          "crumb": "Karriärer & ledarskap",
+          "tag": "Utbildning",
+          "h1": "Ekonomisk självständighet: <span class='it v'>det som avgörs redan i dag</span>",
+          "lead": "Deltid, ledigheter, separation: det som tynger den egna banan och den framtida pensionen, och vart man kan vända sig.",
+          "formats": [
+            {
+              "b": "Utbildning",
+              "d": "från 1 tim"
+            },
+            {
+              "b": "Föreläsning",
+              "d": "1 tim"
+            }
+          ],
+          "presentation": "Deltid, föräldraledighet, separation, en karriär som avbryts för att ta hand om en anhörig: beslut som fattas under livets gång och som, åratal senare, påverkar lönen och pensionen. Kvinnor är de som berörs mest. Den här utbildningen ger enkel vägledning för att förstå dessa effekter och veta vart man kan vända sig, utan att någonsin ge personlig finansiell rådgivning.",
+          "objectives": [
+            "Förstå vad som påverkar den egna inkomstbanan och den framtida pensionen.",
+            "Känna till rättigheter och stödformer: pension, deltid, ledigheter.",
+            "Veta var man hittar tillförlitlig information och vart man kan vända sig."
+          ],
+          "programTitle": "Upplägg",
+          "program": [
+            {
+              "t": "Fördomarna",
+              "d": "Quiz om löne- och pensionsskillnader."
+            },
+            {
+              "t": "De stunder som räknas",
+              "d": "Deltid, ledigheter, separation, anhörigvård."
+            },
+            {
+              "t": "Rättigheter och stödformer",
+              "d": "Pension, extra pensionsavgifter, personalsparande, interna avtal."
+            },
+            {
+              "t": "Resurserna",
+              "d": "Var man kan informera sig och vart man kan vända sig."
+            }
+          ],
+          "extraItems": [
+            "Quiz och konkreta fall",
+            "Enkla simuleringar, utan personuppgifter",
+            "Tillförlitlig vägledning och officiella resurser",
+            "Ett innehåll anpassat till ditt företags stödformer"
+          ],
+          "pillar": "Den här insatsen förbereder <b>pelare 2 i WEL-märkningen: lika lön</b>.",
+          "publics": "Alla anställda",
+          "brief": [
+            {
+              "b": "Utbildning:",
+              "d": "från 1 tim"
+            },
+            {
+              "b": "Finns också som föreläsning:",
+              "d": "1 tim"
+            },
+            {
+              "b": "Plats:",
+              "d": "på plats eller på distans"
+            }
+          ],
+          "note": "Den här utbildningen ersätter inte personlig finansiell rådgivning.",
+          "questionH2": "En fråga om den här insatsen?"
+        }
+      }
+    },
+    "notFound": {
+      "title": "Sidan <span class='it v'>hittades inte</span>",
+      "text": "Sidan du söker finns inte eller har flyttats.",
+      "home": "Tillbaka till startsidan",
+      "formations": "Se våra utbildningar"
+    }
   }
 }
