@@ -349,6 +349,26 @@ export const routeDefinitions: RouteDefinition[] = [
     "Notre jeu phare en 30 minutes : qualifier des situations sexistes du quotidien et trouver les bons réflexes, en équipe."
   ),
   frOnly(
+    "/formations/quiz-buzzer",
+    "Quiz buzzer égalité femmes-hommes | WEL",
+    "En équipes, buzzer en main : un quiz pour faire tomber les idées reçues sur l'égalité femmes-hommes, dans la bonne humeur."
+  ),
+  frOnly(
+    "/formations/cartes-a-gratter",
+    "Cartes à gratter égalité femmes-hommes | WEL",
+    "Des cartes à gratter pour déconstruire les idées reçues, sur le thème de votre choix : en animation WEL ou en libre-service."
+  ),
+  frOnly(
+    "/formations/oser-ou-ne-pas-oser",
+    "Quiz « Oser ou ne pas oser ? » | WEL",
+    "5 situations professionnelles, des réponses anonymes et un débriefing collectif pour parler d'égalité en toute franchise."
+  ),
+  frOnly(
+    "/formations/escape-game",
+    "Escape game sexisme ordinaire en entreprise | WEL",
+    "Un escape game en équipe pour décoder les situations de sexisme ordinaire et trouver ensemble les bonnes réponses."
+  ),
+  frOnly(
     "/conferences",
     "Conférences égalité professionnelle en entreprise | WEL",
     "Des conférences interactives sur mesure, de 1 h à 1 h 30, animées par Eugénie Druart et des expert·es de l'égalité femmes-hommes."

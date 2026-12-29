@@ -32,4 +32,8 @@ export const FORMATION_PAGES: Record<string, { group: string; related: string[] 
   "biais-inconscients": { group: "carrieres", related: ["place-des-hommes", "leadership-au-feminin", "sexisme-ordinaire"] },
   "place-des-hommes": { group: "carrieres", related: ["leadership-au-feminin", "biais-inconscients", "sexisme-ordinaire"] },
   "cartes-sur-table": { group: "sexisme", related: ["escape-game", "oser-ou-ne-pas-oser", "sexisme-ordinaire"] },
+  "quiz-buzzer": { group: "sexisme", related: ["cartes-sur-table", "cartes-a-gratter", "oser-ou-ne-pas-oser"] },
+  "cartes-a-gratter": { group: "sexisme", related: ["quiz-buzzer", "cartes-sur-table", "sante-des-femmes"] },
+  "oser-ou-ne-pas-oser": { group: "sexisme", related: ["leadership-au-feminin", "quiz-buzzer", "place-des-hommes"] },
+  "escape-game": { group: "sexisme", related: ["cartes-sur-table", "quiz-buzzer", "sexisme-ordinaire"] },
 };

@@ -2007,6 +2007,26 @@
           "tag": "Jeu",
           "title": "Quiz « Oser ou ne pas oser ? »",
           "meta": "Tous les salariés · Dès 30 min"
+        },
+        "cartes-sur-table": {
+          "tag": "Jeu",
+          "title": "Cartes sur table : parlons sexisme !",
+          "meta": "Tous les salariés · 30 min"
+        },
+        "cartes-a-gratter": {
+          "tag": "Jeu",
+          "title": "Les cartes à gratter",
+          "meta": "Tous les salariés · 30 min"
+        },
+        "quiz-buzzer": {
+          "tag": "Jeu",
+          "title": "Le quiz buzzer",
+          "meta": "Tous les salariés · 30 min"
+        },
+        "sante-des-femmes": {
+          "tag": "Formation",
+          "title": "Lever les tabous sur la santé des femmes",
+          "meta": "Salariés, managers · Dès 1h"
         }
       },
       "items": {
@@ -2335,6 +2355,284 @@
           ],
           "note": "Offert dès 3 interventions pendant la semaine du 8 mars : vos équipes gardent le jeu.",
           "questionH2": "Une question sur ce jeu ?",
+          "relatedTags": {
+            "sexisme-ordinaire": "Formation · Managers"
+          }
+        },
+        "quiz-buzzer": {
+          "ask": "Demander ce jeu",
+          "objIntro": "À l'issue du jeu, les participant·es sauront :",
+          "programTitle": "Déroulé",
+          "questionH2": "Une question sur ce jeu ?",
+          "publics": "Tous les salariés",
+          "crumb": "Sexisme ordinaire",
+          "tag": "Jeu · Thème au choix",
+          "h1": "Le quiz <span class='it v'>buzzer</span>",
+          "lead": "En équipes, buzzer en main : les idées reçues tombent dans la bonne humeur.",
+          "formats": [
+            {
+              "b": "Jeu",
+              "d": "30 min"
+            },
+            {
+              "b": "Thème",
+              "d": "au choix"
+            }
+          ],
+          "presentation": "Des équipes s'affrontent sur des affirmations et des phrases entendues au travail. Chaque réponse est suivie d'une courte explication, chiffres à l'appui. Le thème s'adapte à vos priorités : sexisme ordinaire (« Sexiste ou pas ? »), santé des femmes, parentalité ou carrières et écarts de salaire.",
+          "objectives": [
+            "Tester ses connaissances et déconstruire les idées reçues sur le thème choisi.",
+            "Découvrir les chiffres clés et le cadre légal, sans cours magistral.",
+            "Ouvrir la discussion dans une ambiance détendue."
+          ],
+          "program": [
+            {
+              "t": "Les équipes",
+              "d": "Constitution des équipes et règles du jeu."
+            },
+            {
+              "t": "Les manches",
+              "d": "Questions, buzzer et réponses expliquées."
+            },
+            {
+              "t": "La manche finale",
+              "d": "Les questions qui font le plus débat."
+            },
+            {
+              "t": "Le débriefing",
+              "d": "Ce qu'il faut retenir et les ressources utiles."
+            }
+          ],
+          "extraTitle": "Thèmes au choix",
+          "extraItems": [
+            "Sexisme ordinaire : « Sexiste ou pas ? »",
+            "Santé des femmes : symptômes méconnus, droits, aménagements possibles",
+            "Parentalité : congés, dispositifs et idées reçues",
+            "Carrières : écarts de salaire, accès aux postes de direction",
+            "Possible à distance, avec un buzzer en ligne"
+          ],
+          "pillar": "Le thème choisi prépare l'un des <b>4 piliers du label WEL</b>.",
+          "brief": [
+            {
+              "b": "Durée :",
+              "d": "30 min"
+            },
+            {
+              "b": "Groupe :",
+              "d": "2 à 6 équipes"
+            },
+            {
+              "b": "Lieu :",
+              "d": "sur place ou à distance"
+            }
+          ],
+          "note": "Le thème est choisi avec vous, et les questions adaptées à votre secteur."
+        },
+        "cartes-a-gratter": {
+          "ask": "Demander ce jeu",
+          "objIntro": "À l'issue du jeu, les participant·es sauront :",
+          "programTitle": "Déroulé",
+          "questionH2": "Une question sur ce jeu ?",
+          "publics": "Tous les salariés",
+          "crumb": "Sexisme ordinaire",
+          "tag": "Jeu · Thème au choix",
+          "h1": "Les cartes <span class='it v'>à gratter</span>",
+          "lead": "Des cartes à gratter pour déconstruire les idées reçues, sur le sujet de votre choix.",
+          "formats": [
+            {
+              "b": "Jeu",
+              "d": "30 min"
+            },
+            {
+              "b": "Thème",
+              "d": "au choix"
+            },
+            {
+              "b": "Format",
+              "d": "animé ou en libre-service"
+            }
+          ],
+          "presentation": "Chaque participant·e reçoit des cartes avec une affirmation : vrai ou faux ? On gratte pour découvrir la réponse et l'explication. Un format simple et surprenant, idéal pour un stand, un accueil café ou une pause déjeuner, qui fait réagir et engage la conversation. Deux formules : une animation WEL, ou des cartes simplement déposées en libre-service (accueil, cafétéria, salle de pause) avec un présentoir, sans animatrice.",
+          "objectives": [
+            "Bousculer quelques idées reçues en quelques minutes.",
+            "Donner des repères fiables et sourcés sur le thème choisi.",
+            "Créer une occasion d'échanger entre collègues."
+          ],
+          "program": [
+            {
+              "t": "La distribution",
+              "d": "Des cartes au thème choisi, à gratter seul·e ou en binôme."
+            },
+            {
+              "t": "Le grattage",
+              "d": "Vrai ou faux ? La réponse et son explication apparaissent."
+            },
+            {
+              "t": "Les échanges",
+              "d": "Les surprises du jour, discutées avec l'animatrice."
+            },
+            {
+              "t": "Le mot de la fin",
+              "d": "Les ressources internes et externes pour aller plus loin."
+            }
+          ],
+          "extraTitle": "Thèmes au choix",
+          "extraItems": [
+            "Sexisme ordinaire",
+            "Santé des femmes : endométriose, ménopause, andropause, sans entrer dans l'intime",
+            "Parentalité : congé paternité, aidants, adoption, deuil périnatal",
+            "Carrières et autonomie financière",
+            "Un format stand, facile à installer dans un hall ou une cafétéria",
+            "Ou en libre-service : les cartes sont déposées, chacun·e se sert quand il ou elle veut"
+          ],
+          "pillar": "Le thème choisi prépare l'un des <b>4 piliers du label WEL</b>.",
+          "brief": [
+            {
+              "b": "Durée :",
+              "d": "30 min, ou en continu sur un stand"
+            },
+            {
+              "b": "Format :",
+              "d": "animé par WEL, ou cartes déposées en libre-service"
+            },
+            {
+              "b": "Lieu :",
+              "d": "sur place"
+            }
+          ],
+          "note": "Les cartes peuvent porter votre logo et rester dans l'entreprise après l'intervention."
+        },
+        "oser-ou-ne-pas-oser": {
+          "ask": "Demander ce jeu",
+          "objIntro": "À l'issue du jeu, les participant·es sauront :",
+          "programTitle": "Déroulé",
+          "questionH2": "Une question sur ce jeu ?",
+          "publics": "Tous les salariés",
+          "crumb": "Sexisme ordinaire",
+          "tag": "Jeu · Réponses anonymes",
+          "h1": "Quiz <span class='it v'>« Oser ou ne pas oser ? »</span>",
+          "lead": "5 situations professionnelles, des réponses anonymes et un débriefing collectif pour échanger en toute franchise.",
+          "formats": [
+            {
+              "b": "Jeu",
+              "d": "dès 30 min"
+            },
+            {
+              "b": "Format",
+              "d": "sur place ou à distance"
+            }
+          ],
+          "presentation": "Prendre la parole en réunion, demander une augmentation, se proposer pour un poste… Face à cinq situations du quotidien, chacun·e répond de façon anonyme depuis son téléphone. Les résultats s'affichent en direct et servent de point de départ à un débriefing collectif, sans que personne n'ait à se justifier.",
+          "objectives": [
+            "Prendre conscience des freins qui pèsent sur l'affirmation de soi.",
+            "Comparer ses réactions à celles du groupe, sans être exposé·e.",
+            "Repartir avec des leviers concrets pour oser, et pour encourager les autres."
+          ],
+          "program": [
+            {
+              "t": "Les règles",
+              "d": "Connexion au quiz depuis son téléphone, réponses anonymes."
+            },
+            {
+              "t": "Les 5 situations",
+              "d": "Prise de parole, négociation, visibilité, candidature, refus."
+            },
+            {
+              "t": "Les résultats en direct",
+              "d": "Ce que le groupe a répondu, et les écarts femmes-hommes."
+            },
+            {
+              "t": "Le débriefing",
+              "d": "Autocensure, stéréotypes et leviers pour oser."
+            }
+          ],
+          "extraTitle": "Pourquoi ça marche",
+          "extraItems": [
+            "Des réponses anonymes, pour une parole plus franche",
+            "Des résultats visibles en direct par toute la salle",
+            "Un format court, qui se prolonge en atelier ou en formation",
+            "Possible à distance, en visioconférence"
+          ],
+          "pillar": "Ce jeu prépare le <b>pilier 1 du label WEL : gouvernance</b>.",
+          "brief": [
+            {
+              "b": "Durée :",
+              "d": "dès 30 min"
+            },
+            {
+              "b": "Lieu :",
+              "d": "sur place ou à distance"
+            }
+          ],
+          "note": "Ce quiz est aussi intégré à la formation « Leadership au féminin »."
+        },
+        "escape-game": {
+          "ask": "Demander ce jeu",
+          "objIntro": "À l'issue du jeu, les participant·es sauront :",
+          "programTitle": "Déroulé",
+          "questionH2": "Une question sur ce jeu ?",
+          "publics": "Tous les salariés",
+          "crumb": "Sexisme ordinaire",
+          "tag": "Jeu · En équipe",
+          "h1": "Escape game : <span class='it v'>sortir du sexisme ordinaire</span>",
+          "lead": "Une expérience d'équipe pour décoder les situations sexistes du quotidien.",
+          "formats": [
+            {
+              "b": "Jeu",
+              "d": "1h"
+            },
+            {
+              "b": "Équipes",
+              "d": "de 5 à 6"
+            }
+          ],
+          "presentation": "Par équipes de cinq à six, les participant·es ont 45 minutes pour s'échapper d'une journée de travail ordinaire. Chaque énigme cache une situation de sexisme : pour obtenir le code, il faut repérer la remarque problématique et nommer la forme de sexisme qu'elle illustre.",
+          "objectives": [
+            "Repérer le sexisme ordinaire dans des documents et des échanges du quotidien.",
+            "Nommer ses trois formes : masqué, bienveillant et hostile.",
+            "Coopérer pour trouver comment réagir."
+          ],
+          "program": [
+            {
+              "t": "Le briefing",
+              "d": "Les règles, les équipes et le chronomètre."
+            },
+            {
+              "t": "Les énigmes",
+              "d": "Mails, comptes rendus de réunion, fiches de poste à décoder."
+            },
+            {
+              "t": "L'évasion",
+              "d": "Le dernier code, à trouver contre la montre."
+            },
+            {
+              "t": "Le débriefing",
+              "d": "15 minutes pour revenir sur les situations et les bons réflexes."
+            }
+          ],
+          "extraTitle": "Pourquoi ça marche",
+          "extraItems": [
+            "Coopérer contre la montre crée un vrai moment d'équipe",
+            "Nous retenons mieux ce que nous découvrons nous-mêmes",
+            "Plusieurs équipes en parallèle, avec un classement commun",
+            "Plusieurs sites peuvent jouer en même temps"
+          ],
+          "pillar": "Ce jeu prépare le <b>pilier 3 du label WEL : prévention du sexisme et du harcèlement</b>.",
+          "brief": [
+            {
+              "b": "Durée :",
+              "d": "1h (45 min de jeu, 15 min de débriefing)"
+            },
+            {
+              "b": "Groupe :",
+              "d": "équipes de 5 à 6, plusieurs en parallèle"
+            },
+            {
+              "b": "Lieu :",
+              "d": "sur place"
+            }
+          ],
+          "note": "Se combine avec la conférence du matin pour une journée temps fort.",
           "relatedTags": {
             "sexisme-ordinaire": "Formation · Managers"
           }
