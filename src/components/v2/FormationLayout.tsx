@@ -27,6 +27,7 @@ type Page = {
   brief?: { b: string; d: string }[];
   questionH2?: string;
   relatedTags?: Record<string, string>;
+  relatedMeta?: Record<string, string>;
 };
 
 const chip = { padding: "10px 16px", background: "#FFFFFF", borderRadius: 12, boxShadow: "0 6px 20px rgba(54,50,50,.08)", fontSize: 15 } as const;
@@ -129,7 +130,7 @@ const FormationLayout = ({ slug }: { slug: string }) => {
               <div style={{ padding: 20, display: "flex", flexDirection: "column", gap: 8 }}>
                 <span className="tag">{page.relatedTags?.[s] ?? t(`v2.formationPages.cards.${s}.tag`)}</span>
                 <b style={{ fontSize: 19 }}>{t(`v2.formationPages.cards.${s}.title`)}</b>
-                <span style={{ fontSize: 14, color: "#5A5555" }}>{t(`v2.formationPages.cards.${s}.meta`)}</span>
+                <span style={{ fontSize: 14, color: "#5A5555" }}>{page.relatedMeta?.[s] ?? t(`v2.formationPages.cards.${s}.meta`)}</span>
               </div>
             </Link>
           ))}

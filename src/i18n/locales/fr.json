@@ -2027,6 +2027,16 @@
           "tag": "Formation",
           "title": "Lever les tabous sur la santé des femmes",
           "meta": "Salariés, managers · Dès 1h"
+        },
+        "jeu-handicaps-invisibles": {
+          "tag": "Jeu · Avec Ça fait sens",
+          "title": "Le jeu des handicaps invisibles",
+          "meta": "Tous les salariés · Dès 30 min"
+        },
+        "duerp-genre": {
+          "tag": "Prévention · Sur mesure",
+          "title": "Votre DUERP genré",
+          "meta": "RH, préventeurs, CSE · Sur mesure"
         }
       },
       "items": {
@@ -2635,6 +2645,280 @@
           "note": "Se combine avec la conférence du matin pour une journée temps fort.",
           "relatedTags": {
             "sexisme-ordinaire": "Formation · Managers"
+          }
+        },
+        "theatre-forum": {
+          "crumb": "Sexisme ordinaire",
+          "tag": "Atelier · Théâtre · Avec Ça fait sens",
+          "h1": "Le <span class='it v'>théâtre-forum</span>",
+          "lead": "Une scène de sexisme ordinaire jouée, puis rejouée par le public pour changer la fin.",
+          "formats": [
+            {
+              "b": "Atelier",
+              "d": "1h30"
+            },
+            {
+              "b": "Comédien·nes",
+              "d": "professionnel·les"
+            }
+          ],
+          "ask": "Demander cet atelier",
+          "presentation": "Conçu et animé avec Ça fait sens, l'agence de Carole Sens spécialisée dans le handicap invisible, la santé mentale et la qualité de vie au travail, le théâtre-forum met en scène une situation de la vie au travail, inspirée de faits réels et construite avec vous. Puis la scène est rejouée : le public peut l'arrêter à tout moment, prendre la place d'un personnage et tester une autre réaction. Chacun·e voit, en direct, ce qui change la suite de l'histoire.",
+          "objectives": [
+            "Reconnaître les mécanismes du sexisme ordinaire dans une situation vivante.",
+            "Tester des façons de réagir, en témoin comme en personne concernée.",
+            "Ouvrir une discussion collective, sans désigner de coupable."
+          ],
+          "programTitle": "Déroulé",
+          "program": [
+            {
+              "t": "La scène",
+              "d": "Une situation jouée une première fois, sans interruption."
+            },
+            {
+              "t": "Le forum",
+              "d": "La scène rejouée : le public l'arrête et propose d'autres réactions."
+            },
+            {
+              "t": "Les essais",
+              "d": "Des volontaires montent sur scène et changent la fin."
+            },
+            {
+              "t": "Le débriefing",
+              "d": "Apports, cadre légal et leviers d'action."
+            }
+          ],
+          "extraTitle": "Pourquoi ça marche",
+          "extraItems": [
+            "Un scénario co-construit à partir de situations de votre secteur",
+            "Le public devient acteur : on retient ce qu'on a essayé",
+            "Personne n'est obligé·e de monter sur scène",
+            "Deux thèmes : le sexisme ordinaire, ou la santé mentale, la charge mentale et le handicap invisible"
+          ],
+          "pillar": "Cette intervention prépare le <b>pilier 3 du label WEL : prévention du sexisme et du harcèlement</b>.",
+          "publics": "Tous les salariés",
+          "brief": [
+            {
+              "b": "Durée :",
+              "d": "1h30"
+            },
+            {
+              "b": "Groupe :",
+              "d": "jusqu'à une centaine de personnes"
+            },
+            {
+              "b": "Lieu :",
+              "d": "sur place"
+            }
+          ],
+          "note": "Co-animé avec Ça fait sens, l'agence de Carole Sens spécialisée dans le handicap invisible, la santé mentale et la qualité de vie au travail.",
+          "questionH2": "Une question sur cette intervention ?"
+        },
+        "sante-des-femmes": {
+          "crumb": "Santé des femmes, handicap & QVCT",
+          "tag": "Formation · Santé des femmes",
+          "h1": "Lever les tabous sur <span class='it v'>la santé des femmes</span>",
+          "lead": "Endométriose, ménopause, andropause, handicaps invisibles : des repères pour en parler et trouver des appuis, dans le respect de la vie privée.",
+          "formats": [
+            {
+              "b": "Formation",
+              "d": "dès 1h"
+            },
+            {
+              "b": "Conférence",
+              "d": "1h, échanges inclus"
+            }
+          ],
+          "presentation": "Endométriose, transitions hormonales, ménopause, andropause : des réalités qui pèsent sur l'énergie et les parcours de nombreux salarié·es, souvent en silence et pas toujours diagnostiquées. Cette formation donne des repères pour en parler sans gêne, connaître les aménagements possibles et savoir vers qui se tourner, sans jamais entrer dans l'intime.",
+          "objectives": [
+            "Comprendre les principaux enjeux de santé des femmes au travail.",
+            "Connaître les droits, les aménagements et les ressources disponibles.",
+            "Savoir en parler avec respect, comme collègue ou comme manager."
+          ],
+          "programTitle": "Déroulé",
+          "program": [
+            {
+              "t": "De quoi parle-t-on ?",
+              "d": "Endométriose, ménopause, andropause, handicaps invisibles."
+            },
+            {
+              "t": "Les effets au travail",
+              "d": "Fatigue, présentéisme, sentiment d'illégitimité, parcours."
+            },
+            {
+              "t": "Ce qui existe",
+              "d": "Aménagements de poste, médecine du travail, RQTH, dispositifs internes."
+            },
+            {
+              "t": "En parler",
+              "d": "Les mots justes et les réflexes du manager, dans le respect de la vie privée."
+            }
+          ],
+          "extraItems": [
+            "Quiz pour tester ses connaissances et déconstruire les idées reçues",
+            "Témoignages et situations réelles",
+            "Un temps d'échange libre, sans jugement",
+            "Des repères concrets à garder après la séance"
+          ],
+          "pillar": "Cette intervention prépare le <b>pilier 4 du label WEL : équilibre des temps de vie, parentalité et aidants</b>.",
+          "publics": "Tous les salariés · Managers",
+          "brief": [
+            {
+              "b": "Formation :",
+              "d": "dès 1h"
+            },
+            {
+              "b": "Aussi disponible en conférence :",
+              "d": "1h, échanges inclus"
+            },
+            {
+              "b": "Lieu :",
+              "d": "sur place ou à distance"
+            }
+          ],
+          "note": "En collaboration avec Ça fait sens, l'agence de Carole Sens spécialisée dans le handicap invisible, la santé mentale et la qualité de vie au travail.",
+          "questionH2": "Une question sur cette intervention ?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Salariés, managers · Dès 1h"
+          }
+        },
+        "jeu-handicaps-invisibles": {
+          "crumb": "Santé des femmes, handicap & QVCT",
+          "tag": "Jeu · Avec Ça fait sens",
+          "h1": "Le jeu des <span class='it v'>handicaps invisibles</span>",
+          "lead": "Un jeu coopératif pour comprendre pourquoi ces difficultés passent davantage inaperçues chez les femmes.",
+          "formats": [
+            {
+              "b": "Jeu",
+              "d": "dès 30 min"
+            },
+            {
+              "b": "Plateau",
+              "d": "6 joueurs"
+            }
+          ],
+          "ask": "Demander ce jeu",
+          "presentation": "Autour d'un plateau, six joueur·euses incarnent des collègues dont certain·es vivent avec un handicap invisible. Seule la moitié révèle le handicap de son personnage en début de partie. Chacun·e gère sa jauge de santé mentale face aux défis du quotidien, et la victoire est collective : tout le monde doit terminer la partie « dans le vert ».",
+          "objIntro": "À l'issue du jeu, les participant·es sauront :",
+          "objectives": [
+            "Comprendre ce que recouvrent les handicaps invisibles au travail.",
+            "Mesurer l'impact du handicap sur la santé mentale, individuelle et collective.",
+            "Repérer les écarts de diagnostic entre femmes et hommes.",
+            "Identifier les aménagements et les gestes qui aident."
+          ],
+          "programTitle": "Déroulé",
+          "program": [
+            {
+              "t": "Les personnages",
+              "d": "Chacun·e tire un personnage, certains handicaps restent cachés."
+            },
+            {
+              "t": "Les défis",
+              "d": "Cartes Défis et Événements : chaque jauge est mise à l'épreuve."
+            },
+            {
+              "t": "Les ressources",
+              "d": "Aménagements de poste, écoute, entraide pour regagner des points."
+            },
+            {
+              "t": "Le débriefing",
+              "d": "Ce que le jeu révèle, chiffres clés et dispositifs existants."
+            }
+          ],
+          "extraTitle": "Pourquoi ça marche",
+          "extraItems": [
+            "Une victoire collective, qui valorise l'entraide",
+            "Des personnages cachés, au plus près de la réalité",
+            "Des cartes Ressources tirées de vraies bonnes pratiques",
+            "Deux groupes possibles en parallèle"
+          ],
+          "pillar": "Ce jeu prépare le <b>pilier 4 du label WEL : équilibre des temps de vie, parentalité et aidants</b>.",
+          "publics": "Tous les salariés",
+          "brief": [
+            {
+              "b": "Durée :",
+              "d": "20 min de jeu, suivies d'un débriefing"
+            },
+            {
+              "b": "Groupe :",
+              "d": "6 joueurs par plateau, 2 plateaux en parallèle"
+            },
+            {
+              "b": "Lieu :",
+              "d": "sur place"
+            }
+          ],
+          "note": "Conçu avec Ça fait sens, l'agence de Carole Sens spécialisée dans le handicap invisible, la santé mentale et la qualité de vie au travail. Ses prestations de Carole Sens peuvent être déductibles de votre contribution handicap, selon conditions.",
+          "questionH2": "Une question sur ce jeu ?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Salariés, managers · Dès 1h"
+          }
+        },
+        "duerp-genre": {
+          "crumb": "Santé des femmes, handicap & QVCT",
+          "tag": "Prévention · Sur mesure",
+          "h1": "Votre <span class='it v'>DUERP genré</span>",
+          "lead": "Intégrer les risques propres aux femmes et aux hommes dans votre document unique d'évaluation des risques.",
+          "formats": [
+            {
+              "b": "Accompagnement",
+              "d": "sur mesure"
+            },
+            {
+              "b": "Avec",
+              "d": "Ça fait sens"
+            }
+          ],
+          "ask": "Demander un accompagnement",
+          "presentation": "Les femmes et les hommes ne sont pas exposés aux mêmes risques professionnels, ni de la même façon : postures, équipements pensés pour un gabarit masculin, risques psychosociaux, violences sexistes et sexuelles, santé reproductive. Nous vous aidons à rendre ces différences visibles dans votre DUERP et à en tirer un plan de prévention adapté.",
+          "objIntro": "Ce que vous obtenez :",
+          "objectives": [
+            "Identifier les risques professionnels qui diffèrent selon le sexe.",
+            "Intégrer les violences sexistes et sexuelles dans l'évaluation des risques.",
+            "Construire des actions de prévention ciblées et suivies."
+          ],
+          "programTitle": "Les étapes",
+          "program": [
+            {
+              "t": "Le cadrage",
+              "d": "Périmètre, unités de travail et données disponibles."
+            },
+            {
+              "t": "L'analyse",
+              "d": "Données sexuées, accidents, arrêts, situations de travail."
+            },
+            {
+              "t": "La mise à jour",
+              "d": "Les risques genrés intégrés à votre DUERP."
+            },
+            {
+              "t": "Le plan de prévention",
+              "d": "Actions priorisées, responsables et indicateurs de suivi."
+            }
+          ],
+          "extraTitle": "Notre approche",
+          "extraItems": [
+            "Un travail mené avec vos RH, préventeurs et le CSE",
+            "Des données sexuées pour objectiver les écarts",
+            "Un document opérationnel, pas un rapport de plus",
+            "Une expertise croisée égalité professionnelle et santé au travail"
+          ],
+          "pillar": "Cette intervention prépare le <b>pilier 3 du label WEL : prévention du sexisme et du harcèlement</b>.",
+          "publics": "RH · Préventeurs · CSE",
+          "brief": [
+            {
+              "b": "Durée :",
+              "d": "sur mesure, selon votre périmètre"
+            },
+            {
+              "b": "Lieu :",
+              "d": "sur place et à distance"
+            }
+          ],
+          "note": "En collaboration avec Ça fait sens, l'agence de Carole Sens spécialisée dans le handicap invisible, la santé mentale et la qualité de vie au travail.",
+          "questionH2": "Une question sur cette intervention ?",
+          "relatedMeta": {
+            "handicaps-invisibles-sante-mentale": "Salariés, managers · Dès 1h"
           }
         }
       }

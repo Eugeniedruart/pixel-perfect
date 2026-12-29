@@ -369,6 +369,26 @@ export const routeDefinitions: RouteDefinition[] = [
     "Un escape game en équipe pour décoder les situations de sexisme ordinaire et trouver ensemble les bonnes réponses."
   ),
   frOnly(
+    "/formations/theatre-forum",
+    "Théâtre-forum sexisme ordinaire | WEL",
+    "Une scène de sexisme ordinaire jouée, puis rejouée par le public pour en changer la fin. Avec l'agence Ça fait sens."
+  ),
+  frOnly(
+    "/formations/sante-des-femmes",
+    "Atelier santé des femmes au travail | WEL",
+    "Endométriose, ménopause, andropause : des repères pour en parler au travail et trouver des appuis, dans le respect de la vie privée."
+  ),
+  frOnly(
+    "/formations/jeu-handicaps-invisibles",
+    "Jeu des handicaps invisibles | WEL",
+    "Un jeu coopératif, conçu avec Ça fait sens, pour comprendre pourquoi les handicaps invisibles passent plus inaperçus chez les femmes."
+  ),
+  frOnly(
+    "/formations/duerp-genre",
+    "DUERP genré : intégrer le genre aux risques | WEL",
+    "Intégrer les risques propres aux femmes et aux hommes dans votre document unique d'évaluation des risques professionnels (DUERP)."
+  ),
+  frOnly(
     "/conferences",
     "Conférences égalité professionnelle en entreprise | WEL",
     "Des conférences interactives sur mesure, de 1 h à 1 h 30, animées par Eugénie Druart et des expert·es de l'égalité femmes-hommes."

@@ -36,4 +36,8 @@ export const FORMATION_PAGES: Record<string, { group: string; related: string[] 
   "cartes-a-gratter": { group: "sexisme", related: ["quiz-buzzer", "cartes-sur-table", "sante-des-femmes"] },
   "oser-ou-ne-pas-oser": { group: "sexisme", related: ["leadership-au-feminin", "quiz-buzzer", "place-des-hommes"] },
   "escape-game": { group: "sexisme", related: ["cartes-sur-table", "quiz-buzzer", "sexisme-ordinaire"] },
+  "theatre-forum": { group: "sexisme", related: ["escape-game", "cartes-sur-table", "place-des-hommes"] },
+  "sante-des-femmes": { group: "sante", related: ["handicaps-invisibles-sante-mentale", "jeu-handicaps-invisibles", "duerp-genre"] },
+  "jeu-handicaps-invisibles": { group: "sante", related: ["handicaps-invisibles-sante-mentale", "sante-des-femmes", "duerp-genre"] },
+  "duerp-genre": { group: "sante", related: ["sante-des-femmes", "referent-harcelement", "handicaps-invisibles-sante-mentale"] },
 };
