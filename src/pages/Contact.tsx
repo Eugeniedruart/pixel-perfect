@@ -96,7 +96,7 @@ const Contact = () => {
             <input className="win" name="email" type="email" placeholder={t("contact.emailPh")} required maxLength={320} autoComplete="email" />
           </label>
           <label className="wfld">
-            {t("contact.message")} *
+            {t("contact.message")}
             <textarea className="win" name="message" placeholder={t("contact.messagePh")} rows={4} maxLength={5000} />
           </label>
           <button type="submit" className="btn b-violet" disabled={loading} style={{ alignSelf: "flex-start" }}>
