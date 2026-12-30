@@ -725,8 +725,7 @@
         "formations": "Training",
         "conferences": "Talks",
         "ressources": "Resources"
-      },
-      "cta": "Test my eligibility"
+      }
     },
     "footer": {
       "tagline": "WEL – Women Equity Label · The reference for workplace equality between women and men",
@@ -860,10 +859,6 @@
             "d": "Every answer is backed by documentary evidence."
           },
           {
-            "t": "An independent ethics committee",
-            "d": "It safeguards the rigour and integrity of the framework."
-          },
-          {
             "t": "A framework aligned with regulations",
             "d": "Index de l'égalité, loi Rixain (French law setting gender quotas in senior management), CSRD, European directive."
           }
@@ -905,8 +900,7 @@
         "st": "Testimonial",
         "h2": "They say it <span class=\"it v\">better than we do</span>",
         "intro": "Annabelle Sadet, Human Resources Manager at Mobiapps, explains what WEL certification has brought to her company. <b class=\"nw\">Video · 45 s</b>",
-        "quote": "“For us, it was really the opportunity to get started and to take concrete action.”",
-        "author": "<b>Annabelle Sadet</b>, Human Resources Manager, Mobiapps"
+        "quote": "“For us, it was really the opportunity to get started and to take concrete action.”"
       },
       "faq": {
         "st": "Frequently asked questions",
@@ -1314,8 +1308,7 @@
       },
       "quote": {
         "starsAria": "5 stars out of 5",
-        "q": "“WEL enabled us, in record time, to obtain a diagnostic and an action plan perfectly tailored to our organisation.”",
-        "author": "<b>Arnaud Guibret</b>, Human Resources Manager, La Cité des Congrès de Nantes"
+        "q": "“WEL enabled us, in record time, to obtain a diagnostic and an action plan perfectly tailored to our organisation.”"
       },
       "practical": {
         "title": "In practice",

@@ -720,13 +720,12 @@
       "closeMenu": "Fermer le menu",
       "nav": {
         "label": "Le label",
-        "benchmark": "Le benchmark",
-        "conseil": "Le conseil",
-        "formations": "Les formations",
-        "conferences": "Les conférences",
+        "benchmark": "Benchmark",
+        "conseil": "Conseil",
+        "formations": "Formations",
+        "conferences": "Conférences",
         "ressources": "Ressources"
-      },
-      "cta": "Tester mon éligibilité"
+      }
     },
     "footer": {
       "tagline": "WEL – Women Equity Label · La référence de l'égalité professionnelle femmes-hommes",
@@ -840,9 +839,8 @@
           {
             "name": "Prévention du sexisme et du harcèlement",
             "lines": [
-              "Prévention du",
-              "sexisme et du",
-              "harcèlement"
+              "Prévention du sexisme",
+              "et du harcèlement"
             ]
           },
           {
@@ -860,15 +858,21 @@
             "d": "Chaque réponse s'appuie sur des preuves documentaires."
           },
           {
-            "t": "Un comité éthique indépendant",
-            "d": "Il veille à la rigueur et à l'intégrité du référentiel."
-          },
-          {
             "t": "Un référentiel aligné sur la réglementation",
             "d": "Index de l'égalité, loi Rixain, CSRD, directive européenne."
           }
         ],
-        "cta": "Je veux être Welbellisé"
+        "cta": "Je veux être Welbellisé",
+        "subs": [
+          "Femmes aux postes de direction",
+          "Écarts de rémunération",
+          "Culture inclusive et prévention",
+          "Parentalité et flexibilité"
+        ],
+        "support": {
+          "t": "Un accompagnement dans la durée",
+          "d": "Diagnostic, plan d'action, puis 3 ans de label et de suivi."
+        }
       },
       "offers": {
         "st": "Nos offres",
@@ -905,8 +909,7 @@
         "st": "Témoignage",
         "h2": "Ils en parlent <span class=\"it v\">mieux que nous</span>",
         "intro": "Annabelle Sadet, responsable des ressources humaines chez Mobiapps, raconte ce que la labellisation WEL a apporté à son entreprise. <b class=\"nw\">Vidéo · 45 s</b>",
-        "quote": "« C'était vraiment pour nous l'occasion de se lancer et d'avoir des actions concrètes. »",
-        "author": "<b>Annabelle Sadet</b>, responsable des ressources humaines, Mobiapps"
+        "quote": "« C'était vraiment pour nous l'occasion de se lancer et d'avoir des actions concrètes. »"
       },
       "faq": {
         "st": "Questions fréquentes",
@@ -1095,6 +1098,9 @@
         "p": "Le benchmark établit où vous en êtes sur les 4 piliers. Les entreprises et les entités les plus avancées peuvent ensuite candidater directement au label WEL.",
         "btn1": "Réserver 30 min d'échange",
         "btn2": "Découvrir le label"
+      },
+      "quote": {
+        "q": "« On a besoin de prendre du recul, pour avoir un œil extérieur, se mettre dans l'action et passer à l'acte sur ces problématiques. »"
       }
     },
     "conseil": {
@@ -1314,8 +1320,7 @@
       },
       "quote": {
         "starsAria": "5 étoiles sur 5",
-        "q": "« WEL nous a permis, en un temps record, d'obtenir un diagnostic et un plan d'actions parfaitement ciblés à notre organisation. »",
-        "author": "<b>Arnaud Guibret</b>, responsable des ressources humaines, La Cité des Congrès de Nantes"
+        "q": "« WEL nous a permis, en un temps record, d'obtenir un diagnostic et un plan d'actions parfaitement ciblés à notre organisation. »"
       },
       "practical": {
         "title": "En pratique",

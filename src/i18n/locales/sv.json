@@ -727,8 +727,7 @@
         "formations": "Utbildningar",
         "conferences": "Föreläsningar",
         "ressources": "Resurser"
-      },
-      "cta": "Testa min behörighet"
+      }
     },
     "footer": {
       "tagline": "WEL – Women Equity Label · Referensen för jämställdhet i arbetslivet mellan kvinnor och män",
@@ -862,10 +861,6 @@
             "d": "Varje svar bygger på dokumenterade belägg."
           },
           {
-            "t": "En oberoende etikkommitté",
-            "d": "Den värnar om referensramens stringens och integritet."
-          },
-          {
             "t": "En referensram i linje med regelverket",
             "d": "Index de l'égalité, loi Rixain (fransk lag om könskvotering i ledande befattningar), CSRD, EU-direktivet."
           }
@@ -907,8 +902,7 @@
         "st": "Kundröst",
         "h2": "De berättar om det <span class=\"it v\">bättre än vi</span>",
         "intro": "Annabelle Sadet, HR-ansvarig på Mobiapps, berättar vad WEL-märkningen har gett hennes företag. <b class=\"nw\">Video · 45 s</b>",
-        "quote": "”Det var verkligen ett tillfälle för oss att komma igång och få konkreta åtgärder på plats.”",
-        "author": "<b>Annabelle Sadet</b>, HR-ansvarig, Mobiapps"
+        "quote": "”Det var verkligen ett tillfälle för oss att komma igång och få konkreta åtgärder på plats.”"
       },
       "faq": {
         "st": "Vanliga frågor",
@@ -1316,8 +1310,7 @@
       },
       "quote": {
         "starsAria": "5 stjärnor av 5",
-        "q": "”WEL gjorde att vi på rekordtid fick en diagnos och en handlingsplan som var helt anpassade till vår organisation.”",
-        "author": "<b>Arnaud Guibret</b>, HR-ansvarig, La Cité des Congrès de Nantes"
+        "q": "”WEL gjorde att vi på rekordtid fick en diagnos och en handlingsplan som var helt anpassade till vår organisation.”"
       },
       "practical": {
         "title": "I praktiken",

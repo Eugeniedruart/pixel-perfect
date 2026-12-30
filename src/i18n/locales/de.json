@@ -726,8 +726,7 @@
         "formations": "Die Schulungen",
         "conferences": "Die Vorträge",
         "ressources": "Ressourcen"
-      },
-      "cta": "Meine Eignung testen"
+      }
     },
     "footer": {
       "tagline": "WEL – Women Equity Label · Die Referenz für die berufliche Gleichstellung von Frauen und Männern",
@@ -861,10 +860,6 @@
             "d": "Jede Antwort stützt sich auf dokumentierte Nachweise."
           },
           {
-            "t": "Ein unabhängiges Ethikkomitee",
-            "d": "Es wacht über die Strenge und Integrität des Referenzrahmens."
-          },
-          {
             "t": "Ein an der Regulierung ausgerichteter Referenzrahmen",
             "d": "Index de l'égalité, loi Rixain (französisches Gesetz über Geschlechterquoten in Führungspositionen), CSRD, europäische Richtlinie."
           }
@@ -906,8 +901,7 @@
         "st": "Erfahrungsbericht",
         "h2": "Sie sagen es <span class=\"it v\">besser als wir</span>",
         "intro": "Annabelle Sadet, Leiterin Personalwesen bei Mobiapps, erzählt, was die WEL-Zertifizierung ihrem Unternehmen gebracht hat. <b class=\"nw\">Video · 45 s</b>",
-        "quote": "„Für uns war es wirklich die Gelegenheit, loszulegen und konkrete Maßnahmen zu ergreifen.“",
-        "author": "<b>Annabelle Sadet</b>, Leiterin Personalwesen, Mobiapps"
+        "quote": "„Für uns war es wirklich die Gelegenheit, loszulegen und konkrete Maßnahmen zu ergreifen.“"
       },
       "faq": {
         "st": "Häufige Fragen",
@@ -1315,8 +1309,7 @@
       },
       "quote": {
         "starsAria": "5 von 5 Sternen",
-        "q": "„WEL hat es uns ermöglicht, in Rekordzeit eine Diagnose und einen Aktionsplan zu erhalten, die genau auf unsere Organisation zugeschnitten sind.“",
-        "author": "<b>Arnaud Guibret</b>, Leiter Personalwesen, La Cité des Congrès de Nantes"
+        "q": "„WEL hat es uns ermöglicht, in Rekordzeit eine Diagnose und einen Aktionsplan zu erhalten, die genau auf unsere Organisation zugeschnitten sind.“"
       },
       "practical": {
         "title": "In der Praxis",

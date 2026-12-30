@@ -29,6 +29,7 @@ const Benchmark = () => {
   const rows = arr<{ h: string; a: string; b: string }>("table.rows");
   const names = arr<string>("pillars.names");
   const practical = arr<string>("practical.rows");
+  const annabelle = (t("v2.home.testimonials", { returnObjects: true }) as { name: string; role: string }[]).find((item) => item.name === "Annabelle Sadet");
 
   return (
     <div className="w2 w2-page p40">
@@ -162,6 +163,18 @@ const Benchmark = () => {
           {practical.map((row, i) => <p key={i} style={{ margin: 0 }} dangerouslySetInnerHTML={{ __html: row }} />)}
           <Link className="btn b-violet" to="/contact" style={{ marginTop: 8 }}>{t(k("practical.cta"))}</Link>
         </aside>
+      </section>
+
+      <section className="w2-sec" style={{ padding: "56px 24px 0" }}>
+        <div style={{ maxWidth: 820, margin: "0 auto" }}>
+          <figure className="wcard" style={{ margin: 0, padding: 28, gap: 16, borderRadius: 24, display: "flex", flexDirection: "column" }}>
+            <p className="it" style={{ margin: 0, fontSize: 22, lineHeight: 1.5, color: "#27276D" }}>{t(k("quote.q"))}</p>
+            <figcaption style={{ display: "flex", alignItems: "center", gap: 14, marginTop: "auto" }}>
+              <img src="/v2/35d82c472928f2c8f3ceca38c156af9f.jpg" alt="" loading="lazy" style={{ width: 56, height: 56, borderRadius: "50%", objectFit: "cover", objectPosition: "center 30%", flex: "none" }} />
+              <span style={{ fontSize: 14.5, lineHeight: 1.4 }}><b style={{ color: "#27276D" }}>{annabelle?.name}</b><br />{annabelle?.role}</span>
+            </figcaption>
+          </figure>
+        </div>
       </section>
 
       <section className="w2-sec" style={{ padding: "64px 24px" }}>

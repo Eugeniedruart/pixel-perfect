@@ -725,8 +725,7 @@
         "formations": "Las formaciones",
         "conferences": "Las conferencias",
         "ressources": "Recursos"
-      },
-      "cta": "Probar mi elegibilidad"
+      }
     },
     "footer": {
       "tagline": "WEL – Women Equity Label · La referencia de la igualdad profesional entre mujeres y hombres",
@@ -860,10 +859,6 @@
             "d": "Cada respuesta se apoya en pruebas documentales."
           },
           {
-            "t": "Un comité ético independiente",
-            "d": "Vela por el rigor y la integridad del referencial."
-          },
-          {
             "t": "Un referencial alineado con la normativa",
             "d": "Index de l'égalité, loi Rixain (ley francesa que fija cuotas de género en los puestos directivos), CSRD, directiva europea."
           }
@@ -905,8 +900,7 @@
         "st": "Testimonio",
         "h2": "Lo cuentan <span class=\"it v\">mejor que nosotros</span>",
         "intro": "Annabelle Sadet, responsable de recursos humanos en Mobiapps, cuenta lo que la certificación WEL ha aportado a su empresa. <b class=\"nw\">Vídeo · 45 s</b>",
-        "quote": "«Fue realmente para nosotros la ocasión de lanzarnos y de tener acciones concretas.»",
-        "author": "<b>Annabelle Sadet</b>, responsable de recursos humanos, Mobiapps"
+        "quote": "«Fue realmente para nosotros la ocasión de lanzarnos y de tener acciones concretas.»"
       },
       "faq": {
         "st": "Preguntas frecuentes",
@@ -1314,8 +1308,7 @@
       },
       "quote": {
         "starsAria": "5 estrellas sobre 5",
-        "q": "«WEL nos permitió, en un tiempo récord, obtener un diagnóstico y un plan de acción perfectamente adaptados a nuestra organización.»",
-        "author": "<b>Arnaud Guibret</b>, responsable de recursos humanos, La Cité des Congrès de Nantes"
+        "q": "«WEL nos permitió, en un tiempo récord, obtener un diagnóstico y un plan de acción perfectamente adaptados a nuestra organización.»"
       },
       "practical": {
         "title": "En la práctica",

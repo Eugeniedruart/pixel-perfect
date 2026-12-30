@@ -23,6 +23,7 @@ const Conseil = () => {
   const k = (key: string) => `v2.conseil.${key}`;
   const html = (key: string) => ({ __html: t(k(key)) });
   const arr = <T,>(key: string) => t(k(key), { returnObjects: true }) as T[];
+  const arnaud = (t("v2.home.testimonials", { returnObjects: true }) as { name: string; role: string }[]).find((item) => item.name === "Arnaud Guibret");
 
   const situations = arr<string>("situations.items");
   const missions = arr<string>("missions.items");
@@ -246,7 +247,10 @@ const Conseil = () => {
         <figure className="wcard cb" style={{ flex: "2 1 560px", margin: 0, borderRadius: 24, padding: 36, display: "flex", flexDirection: "column", gap: 16, justifyContent: "center" }}>
           <div role="img" aria-label={t(k("quote.starsAria"))} style={{ color: "#F2B705", fontSize: 22, letterSpacing: 4 }}>★★★★★</div>
           <blockquote className="it" style={{ margin: 0, fontSize: 24, lineHeight: 1.45, color: "#27276D" }}>{t(k("quote.q"))}</blockquote>
-          <figcaption style={{ fontSize: 15 }} dangerouslySetInnerHTML={html("quote.author")} />
+          <figcaption style={{ fontSize: 15, display: "flex", alignItems: "center", gap: 14 }}>
+            <img src="/v2/c232ead7511da9156a24ccd3a3eac278.jpg" alt="" loading="lazy" style={{ width: 56, height: 56, borderRadius: "50%", objectFit: "cover", objectPosition: "center 30%", flex: "none" }} />
+            <span><b>{arnaud?.name}</b><br />{arnaud?.role}</span>
+          </figcaption>
         </figure>
         <aside className="aside-p cb">
           <h3>{t(k("practical.title"))}</h3>

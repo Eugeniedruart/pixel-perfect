@@ -29,6 +29,11 @@ export const FormationCard = ({ card, img, to, more, badge }: Props) => (
   </Link>
 );
 
+const PHOTOS: Record<string, string> = {
+  "Nabila Hocquard": "c6039c3906d9c9e3bf27c831b1d8e8c4.jpg",
+  "Arnaud Guibret": "c232ead7511da9156a24ccd3a3eac278.jpg",
+};
+
 /** Bloc « Ils ont testé » commun aux pages formations et conférences. */
 export const TestedSection = ({ padding }: { padding: string }) => {
   const { t } = useTranslation();
@@ -41,7 +46,12 @@ export const TestedSection = ({ padding }: { padding: string }) => {
           <figure key={item.name} className="wcard" style={{ margin: 0, borderRadius: 24, padding: 24, display: "flex", flexDirection: "column", gap: 12 }}>
             <div role="img" aria-label={t("v2.shared.starsAria")} style={{ color: "#F2B705", fontSize: 20, letterSpacing: 3, lineHeight: 1 }}>★★★★★</div>
             <blockquote style={{ margin: 0, fontSize: 16, lineHeight: 1.5 }}>{item.q}</blockquote>
-            <figcaption style={{ fontSize: 14 }}><b>{item.name}</b><br />{item.role}</figcaption>
+            <figcaption style={{ fontSize: 14, display: "flex", alignItems: "center", gap: 12, marginTop: "auto" }}>
+              {PHOTOS[item.name] && (
+                <img src={`/v2/${PHOTOS[item.name]}`} alt="" loading="lazy" style={{ width: 52, height: 52, borderRadius: "50%", objectFit: "cover", objectPosition: "center 30%", flex: "none" }} />
+              )}
+              <span><b>{item.name}</b><br />{item.role}</span>
+            </figcaption>
           </figure>
         ))}
       </div>

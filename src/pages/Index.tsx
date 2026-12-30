@@ -1,4 +1,5 @@
-import { Link } from "react-router-dom";
+import { useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -27,11 +28,28 @@ const TESTIMONIAL_IMAGES = [
   { src: "c232ead7511da9156a24ccd3a3eac278.jpg", pos: "center center" },
 ];
 
+// Schéma des 4 piliers (maquette v2) : arc, icône, repère et libellé de chaque pilier.
 const PILLARS = [
-  { cx: 427.6, cy: 142.4, color: "#6666D9", x: 470, anchor: "start" as const, y: 76, list: "#6666D9" },
-  { cx: 427.6, cy: 337.6, color: "#4141B5", x: 470, anchor: "start" as const, y: 364, list: "#4141B5" },
-  { cx: 232.4, cy: 337.6, color: "#27276D", x: 190, anchor: "end" as const, y: 364, list: "#27276D" },
-  { cx: 232.4, cy: 142.4, color: "#8C8CE3", x: 190, anchor: "end" as const, y: 53, list: "#6A6ACF" },
+  {
+    right: true, y: 62.3, color: "#5F5FD3", from: "#8F8FEA", dark: "#3F3FB0", pill: "#ECECFB", list: "#4F4FC8",
+    g: [457, 113, 589, 245], arc: "M457.0,113.0 A150,150 0 0 1 589.0,245.0", ic: [546.1, 155.9], dot: [585.7, 116.3], lead: 626,
+    icon: <><path d="M12 3l9 5H3l9-5z" /><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18" /></>,
+  },
+  {
+    right: true, y: 353.7, color: "#1A9E8F", from: "#4CC7B8", dark: "#11776B", pill: "#E3F5F2", list: "#13796D",
+    g: [589, 279, 457, 411], arc: "M589.0,279.0 A150,150 0 0 1 457.0,411.0", ic: [546.1, 368.1], dot: [585.7, 407.7], lead: 626,
+    icon: <><path d="M12 4v16M8 20h8M5 7h14" /><path d="M5 7l-3 6a3 3 0 0 0 6 0L5 7z" /><path d="M19 7l-3 6a3 3 0 0 0 6 0l-3-6z" /></>,
+  },
+  {
+    right: false, y: 341.7, color: "#D99A00", from: "#F2C14A", dark: "#9A6D00", pill: "#FBF1DA", list: "#A87700",
+    g: [423, 411, 291, 279], arc: "M423.0,411.0 A150,150 0 0 1 291.0,279.0", ic: [333.9, 368.1], dot: [294.3, 407.7], lead: 254,
+    icon: <><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z" /><path d="M8.5 12l2.5 2.5 4.5-5" /></>,
+  },
+  {
+    right: false, y: 50.3, color: "#D9578A", from: "#EE8DB2", dark: "#B53A6B", pill: "#FBE6EE", list: "#C23F73",
+    g: [291, 245, 423, 113], arc: "M291.0,245.0 A150,150 0 0 1 423.0,113.0", ic: [333.9, 155.9], dot: [294.3, 116.3], lead: 254,
+    icon: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>,
+  },
 ];
 
 const OFFERS = [
@@ -51,7 +69,13 @@ type Pillar = { name: string; lines: string[] };
 type Offer = { title: string; text: string; cta: string; alt: string };
 
 const Index = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const location = useLocation();
+  // Liens du menu vers /#label et /#offres.
+  useEffect(() => {
+    const id = location.hash.slice(1);
+    if (id === "label" || id === "offres") document.getElementById(id)?.scrollIntoView();
+  }, [location]);
   const html = (key: string) => ({ __html: t(key) });
   const list = <T,>(key: string) => t(key, { returnObjects: true }) as T[];
 
@@ -59,6 +83,9 @@ const Index = () => {
   const testimonials = list<Testimonial>("v2.home.testimonials");
   const pillars = list<Pillar>("v2.home.label.pillars");
   const checks = list<{ t: string; d: string }>("v2.home.label.checks");
+  const subs = list<string>("v2.home.label.subs");
+  const support = t("v2.home.label.support", { returnObjects: true }) as { t: string; d: string };
+  const annabelle = testimonials.find((item) => item.name === "Annabelle Sadet");
   const offers = list<Offer>("v2.home.offers.items");
   const faqs = list<{ q: string; a: string }>("v2.home.faq.items");
 
@@ -173,49 +200,80 @@ const Index = () => {
         <div style={{ display: "flex", flexDirection: "column", gap: 36 }}>
           <div className="w2-ref">
             <div style={{ width: "100%", maxWidth: 860, margin: "0 auto" }}>
-              <svg
-                viewBox="0 0 660 490"
-                role="img"
-                aria-label={t("v2.home.label.svgAria")}
-                style={{ width: "100%", height: "auto", display: "block", overflow: "visible" }}
-              >
-                <defs>
-                  <linearGradient id="wg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#8A8AF0" /><stop offset="1" stopColor="#6666D9" /></linearGradient>
-                  <linearGradient id="wg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#5A5AD0" /><stop offset="1" stopColor="#4141B5" /></linearGradient>
-                  <linearGradient id="wg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#3B3B95" /><stop offset="1" stopColor="#27276D" /></linearGradient>
-                  <linearGradient id="wg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#B4B4F2" /><stop offset="1" stopColor="#8C8CE3" /></linearGradient>
-                  <filter id="wsh" x="-30%" y="-30%" width="160%" height="160%">
-                    <feDropShadow dx="0" dy="6" stdDeviation="9" floodColor="#27276D" floodOpacity=".18" />
-                  </filter>
-                </defs>
-                <circle cx="330" cy="240" r="172.0" fill="none" stroke="#E4DFF5" strokeWidth="1.5" />
-                <circle cx="330" cy="240" r="108.0" fill="none" stroke="#E4DFF5" strokeWidth="1.5" />
-                <path d="M334.8,102.1 A138,138 0 0 1 467.9,235.2" fill="none" stroke="url(#wg0)" strokeWidth="40" />
-                <path d="M467.9,244.8 A138,138 0 0 1 334.8,377.9" fill="none" stroke="url(#wg1)" strokeWidth="40" />
-                <path d="M325.2,377.9 A138,138 0 0 1 192.1,244.8" fill="none" stroke="url(#wg2)" strokeWidth="40" />
-                <path d="M192.1,235.2 A138,138 0 0 1 325.2,102.1" fill="none" stroke="url(#wg3)" strokeWidth="40" />
-                {PILLARS.map((p, i) => (
-                  <g key={i}>
-                    <circle cx={p.cx} cy={p.cy} r="15" fill="#FFFFFF" />
-                    <text x={p.cx} y={p.cy + 6} textAnchor="middle" fontFamily="Rethink Sans, sans-serif" fontSize="15" fontWeight="700" fill={p.color}>
-                      {i + 1}
-                    </text>
-                    <text className="pl" x={p.x} y={p.y} textAnchor={p.anchor} fontFamily="Rethink Sans, sans-serif" fontSize="12.5" fontWeight="700" letterSpacing="2" fill="#6666D9">
-                      {t("v2.home.label.pillarWord")} {i + 1}
-                    </text>
-                    <text className="pl" x={p.x} y={p.y + 24} textAnchor={p.anchor} fontFamily="Rethink Sans, sans-serif" fontSize="19" fontWeight="600" fill="#27276D">
-                      {(pillars[i]?.lines ?? []).map((line, j) => (
-                        <tspan key={j} x={p.x} dy={j === 0 ? 0 : 23}>{line}</tspan>
-                      ))}
-                    </text>
-                  </g>
-                ))}
-                <circle cx="330" cy="240" r="96.0" fill="#FFFFFF" filter="url(#wsh)" />
-                <text x="330" y="244" textAnchor="middle" fontFamily="Rethink Sans, sans-serif" fontSize="40" fontWeight="700" fill="#6666D9">WEL</text>
-                <text x="330" y="270" textAnchor="middle" fontFamily="Libre Baskerville, Georgia, serif" fontStyle="italic" fontSize="15" fill="#27276D">
-                  {t("v2.home.label.center")}
-                </text>
-              </svg>
+              <div className="w2-ref-fig">
+                <svg
+                  viewBox="0 0 880 520"
+                  role="img"
+                  aria-label={t("v2.home.label.svgAria")}
+                  style={{ width: "100%", height: "auto", display: "block", overflow: "visible" }}
+                >
+                  <defs>
+                    <radialGradient id="rgl" cx="50%" cy="50%" r="50%">
+                      <stop offset="0" stopColor="#FFFFFF" stopOpacity=".95" />
+                      <stop offset=".7" stopColor="#FFFFFF" stopOpacity=".35" />
+                      <stop offset="1" stopColor="#FFFFFF" stopOpacity="0" />
+                    </radialGradient>
+                    <filter id="rsh" x="-40%" y="-40%" width="180%" height="180%">
+                      <feDropShadow dx="0" dy="10" stdDeviation="14" floodColor="#27276D" floodOpacity=".16" />
+                    </filter>
+                    <filter id="rsh2" x="-60%" y="-60%" width="220%" height="220%">
+                      <feDropShadow dx="0" dy="4" stdDeviation="5" floodColor="#27276D" floodOpacity=".18" />
+                    </filter>
+                    {PILLARS.map((p, i) => (
+                      <linearGradient key={i} id={`rg${i + 1}`} gradientUnits="userSpaceOnUse" x1={p.g[0]} y1={p.g[1]} x2={p.g[2]} y2={p.g[3]}>
+                        <stop offset="0" stopColor={p.from} />
+                        <stop offset="1" stopColor={p.color} />
+                      </linearGradient>
+                    ))}
+                  </defs>
+                  <circle cx="440" cy="262" r="232" fill="url(#rgl)" />
+                  <circle cx="440" cy="262" r="206" fill="none" stroke="#CFC8F2" strokeWidth="1.2" strokeDasharray="2 7" strokeLinecap="round" />
+                  <circle cx="440" cy="262" r="150" fill="none" stroke="#FFFFFF" strokeOpacity=".7" strokeWidth="30" />
+                  <circle cx="440" cy="262" r="116" fill="none" stroke="#E2DCF7" strokeWidth="1" />
+                  {PILLARS.map((p, i) => (
+                    <g key={i}>
+                      <path d={p.arc} fill="none" stroke={`url(#rg${i + 1})`} strokeWidth="16" strokeLinecap="round" />
+                      <circle cx={p.ic[0]} cy={p.ic[1]} r="24" fill="#FFFFFF" stroke={p.color} strokeWidth="2" filter="url(#rsh2)" />
+                      <g transform={`translate(${p.ic[0] - 11},${p.ic[1] - 11}) scale(.92)`} fill="none" stroke={p.dark} strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                        {p.icon}
+                      </g>
+                      <path d={`M${p.dot[0]},${p.dot[1]} L${p.lead},${p.dot[1]}`} stroke={p.color} strokeWidth="1.5" strokeOpacity=".55" />
+                      <circle cx={p.dot[0]} cy={p.dot[1]} r="5" fill="#FFFFFF" stroke={p.color} strokeWidth="2.5" />
+                    </g>
+                  ))}
+                  <circle cx="440" cy="262" r="96" fill="#FFFFFF" filter="url(#rsh)" />
+                  <circle cx="440" cy="262" r="84" fill="none" stroke="#EFEBFC" strokeWidth="1.2" />
+                  <text x="440" y="312" textAnchor="middle" fontFamily="Rethink Sans, sans-serif" fontSize="10.5" fontWeight="700" letterSpacing="2.4" fill="#8A8484">
+                    {t("v2.home.label.center").toLocaleUpperCase(i18n.language)}
+                  </text>
+                  {PILLARS.map((p, i) => {
+                    const lines = pillars[i]?.lines ?? [];
+                    const x = p.right ? 640 : 240;
+                    const anchor = p.right ? "start" : "end";
+                    return (
+                      <g key={i} className="pl">
+                        <rect x={p.right ? 640 : 166} y={p.y} width="74" height="22" rx="11" fill={p.pill} />
+                        <text x={p.right ? 677 : 203} y={p.y + 15} textAnchor="middle" fontFamily="Rethink Sans, sans-serif" fontSize="11.5" fontWeight="700" letterSpacing="1.6" fill={p.dark}>
+                          {t("v2.home.label.pillarWord")} {i + 1}
+                        </text>
+                        <text x={x} y={p.y + 46} textAnchor={anchor} fontFamily="Rethink Sans, sans-serif" fontSize="20" fontWeight="600" fill="#27276D">
+                          {lines.map((line, j) => (
+                            <tspan key={j} x={x} dy={j === 0 ? 0 : 25}>{line}</tspan>
+                          ))}
+                        </text>
+                        <text x={x} y={p.y + 73 + 25 * Math.max(lines.length - 1, 0)} textAnchor={anchor} fontFamily="Rethink Sans, sans-serif" fontSize="14.5" fill="#5A5555">
+                          {subs[i]}
+                        </text>
+                      </g>
+                    );
+                  })}
+                </svg>
+                <img
+                  src={img("a4d0e04846dfe271625d64bf64d48d93.png")}
+                  alt="WEL"
+                  style={{ position: "absolute", left: "50%", top: "47.5%", width: "14.5%", height: "auto", transform: "translate(-50%, -50%)", display: "block" }}
+                />
+              </div>
             </div>
             <ol className="wel-pil-m">
               {pillars.map((pillar, i) => (
@@ -233,13 +291,13 @@ const Index = () => {
               dangerouslySetInnerHTML={html("v2.home.label.intro")}
             />
             <div className="w2-checks">
-              {checks.map((check, i) => (
+              {[checks[0], support, checks[1]].map((check, i) => (
                 <div key={i}>
                   <span className="ck">✓</span>
                   <span className="tx">
-                    <b>{check.t}</b>
+                    <b>{check?.t}</b>
                     <br />
-                    {check.d}
+                    {check?.d}
                   </span>
                 </div>
               ))}
@@ -251,7 +309,7 @@ const Index = () => {
         </div>
       </section>
 
-      <section className="wel-off">
+      <section id="offres" className="wel-off">
         <div className="wel-off-in">
           <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
             <div className="st">{t("v2.home.offers.st")}</div>
@@ -292,7 +350,14 @@ const Index = () => {
         </div>
         <blockquote className="w2-bq">
           <p className="it">{t("v2.home.video.quote")}</p>
-          <span dangerouslySetInnerHTML={html("v2.home.video.author")} />
+          <span className="who">
+            <img src={img("35d82c472928f2c8f3ceca38c156af9f.jpg")} alt="" />
+            <span>
+              <b>{annabelle?.name}</b>
+              <br />
+              {annabelle?.role}
+            </span>
+          </span>
         </blockquote>
       </section>
 
