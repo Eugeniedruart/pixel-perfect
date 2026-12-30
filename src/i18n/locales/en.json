@@ -720,7 +720,7 @@
       "closeMenu": "Close menu",
       "nav": {
         "label": "The label",
-        "benchmark": "The benchmark",
+        "benchmark": "Benchmark",
         "conseil": "Consulting",
         "formations": "Training",
         "conferences": "Talks",
@@ -863,7 +863,17 @@
             "d": "Index de l'égalité, loi Rixain (French law setting gender quotas in senior management), CSRD, European directive."
           }
         ],
-        "cta": "I want to be Welbellised"
+        "cta": "I want to be Welbellised",
+        "subs": [
+          "Women in leadership positions",
+          "Pay gaps",
+          "Inclusive culture and prevention",
+          "Parenthood and flexibility"
+        ],
+        "support": {
+          "t": "Long-term support",
+          "d": "Diagnostic, action plan, then 3 years of label and follow-up."
+        }
       },
       "offers": {
         "st": "Our offers",
@@ -1089,6 +1099,9 @@
         "p": "The benchmark establishes where you stand on the 4 pillars. The most advanced companies and entities can then apply directly for the WEL label.",
         "btn1": "Book a 30-minute call",
         "btn2": "Discover the label"
+      },
+      "quote": {
+        "q": "“We need to step back, to get an outside view, to get into action and actually act on these issues.”"
       }
     },
     "conseil": {
@@ -3137,7 +3150,308 @@
     },
     "legal": {
       "h1": "Legal Notice – <span class=\"it v\">Women Equity Label</span>",
-      "body": "<p><strong>Website:</strong> <a class=\"w2-a\" href=\"https://womenequitylabel.fr\" target=\"_blank\" rel=\"noopener noreferrer\">https://womenequitylabel.fr</a><br><strong>Company name:</strong> Women Equity Label<br><strong>Legal form:</strong> SASU (Société par Actions Simplifiée Unipersonnelle)<br><strong>Company registration number (SIREN):</strong> 992783894<br><strong>Director of publication:</strong> Eugénie Druart</p>\n<h2>1. Purpose of the Website</h2><p>The Women Equity Label website aims to provide information about the label, its methodology, services, and corporate commitments regarding gender equality in the workplace.</p><p>All information published on the website is for general informational purposes only and may be updated or modified at any time.</p>\n<h2>2. Intellectual Property</h2><p>All elements appearing on the website (text, images, logos, videos, icons, layout, etc.) are protected under intellectual property laws. Unless otherwise stated, they are the exclusive property of Women Equity Label.</p><p>Any reproduction, distribution, modification, or adaptation, in whole or in part, of any element of the website without prior written consent is strictly prohibited.</p>\n<h2>3. Personal Data Protection</h2><p>The website complies with the European General Data Protection Regulation (GDPR – Regulation (EU) 2016/679).</p><h3>Data collected:</h3><p>The website may collect personal data via contact forms or subscription forms (name, email, company, position, etc.).</p><h3>Purpose of processing:</h3><p>Personal data are processed solely to respond to contact requests, manage subscriptions, or provide information about Women Equity Label services.</p><h3>Data retention period:</h3><p>Personal data are kept only as long as necessary to fulfil the purpose for which they were collected.</p><h3>User rights:</h3><p>In accordance with the GDPR, users have the right to access, rectify, erase, and restrict the processing of their personal data.</p><p>If users believe that their rights are not being respected, they may file a complaint with the CNIL (Commission Nationale de l'Informatique et des Libertés – <a class=\"w2-a\" href=\"https://www.cnil.fr\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.cnil.fr</a>).</p>\n<h2>4. Cookies</h2><p>The website may use cookies for statistical, functional, or audience measurement purposes. Users may configure their browser to refuse cookies or be notified when a cookie is placed.</p><p>No personal data are shared with third parties without consent.</p>\n<h2>5. Liability</h2><p>Women Equity Label strives to provide accurate and up-to-date information. However, the company cannot guarantee that all information on the site is free from errors, omissions, or inaccuracies.</p><p>The company cannot be held liable for:</p><ul><li>temporary interruptions in access to the website,</li><li>indirect damages resulting from the use of the site or its content,</li><li>or external links leading to third-party websites.</li></ul>\n<h2>6. External Links</h2><p>The website may include hyperlinks to external sites. Women Equity Label cannot be held responsible for the content, privacy policies, or practices of these third-party websites.</p>\n<h2>7. Applicable Law</h2><p>These legal notices are governed by French law. Any dispute relating to the use of this website shall fall under the jurisdiction of the French courts, in accordance with applicable rules of procedure.</p>\n<h2>8. Contact</h2><p>For any question or request regarding this website, please contact:</p><p><strong>Eugénie Druart</strong> – Women Equity Label</p>"
+      "body": "<p><strong>Website:</strong> <a class=\"w2-a\" href=\"https://womenequitylabel.fr\" target=\"_blank\" rel=\"noopener noreferrer\">https://womenequitylabel.fr</a><br><strong>Company name:</strong> Women Equity Label<br><strong>Legal form:</strong> SASU (Société par Actions Simplifiée Unipersonnelle)<br><strong>Company registration number (SIREN):</strong> 992783894<br><strong>Director of publication:</strong> Eugénie Druart</p>\n<h2>Hosting</h2><p>The website is hosted by Lovable Labs Incorporated, 1111B S Governors Ave, Dover, Delaware, United States – lovable.dev</p>\n<h2>1. Purpose of the Website</h2><p>The Women Equity Label website aims to provide information about the label, its methodology, services, and corporate commitments regarding gender equality in the workplace.</p><p>All information published on the website is for general informational purposes only and may be updated or modified at any time.</p>\n<h2>2. Intellectual Property</h2><p>All elements appearing on the website (text, images, logos, videos, icons, layout, etc.) are protected under intellectual property laws. Unless otherwise stated, they are the exclusive property of Women Equity Label.</p><p>Any reproduction, distribution, modification, or adaptation, in whole or in part, of any element of the website without prior written consent is strictly prohibited.</p>\n<h2>3. Personal Data Protection</h2><p>The website complies with the European General Data Protection Regulation (GDPR – Regulation (EU) 2016/679).</p><h3>Data collected:</h3><p>The website may collect personal data via contact forms or subscription forms (name, email, company, position, etc.).</p><h3>Purpose of processing:</h3><p>Personal data are processed solely to respond to contact requests, manage subscriptions, or provide information about Women Equity Label services.</p><h3>Data retention period:</h3><p>Personal data are kept only as long as necessary to fulfil the purpose for which they were collected.</p><h3>User rights:</h3><p>In accordance with the GDPR, users have the right to access, rectify, erase, and restrict the processing of their personal data.</p><p>If users believe that their rights are not being respected, they may file a complaint with the CNIL (Commission Nationale de l'Informatique et des Libertés – <a class=\"w2-a\" href=\"https://www.cnil.fr\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.cnil.fr</a>).</p>\n<h2>4. Cookies</h2><p>The website may use cookies for statistical, functional, or audience measurement purposes. Users may configure their browser to refuse cookies or be notified when a cookie is placed.</p><p>No personal data are shared with third parties without consent.</p>\n<h2>5. Liability</h2><p>Women Equity Label strives to provide accurate and up-to-date information. However, the company cannot guarantee that all information on the site is free from errors, omissions, or inaccuracies.</p><p>The company cannot be held liable for:</p><ul><li>temporary interruptions in access to the website,</li><li>indirect damages resulting from the use of the site or its content,</li><li>or external links leading to third-party websites.</li></ul>\n<h2>6. External Links</h2><p>The website may include hyperlinks to external sites. Women Equity Label cannot be held responsible for the content, privacy policies, or practices of these third-party websites.</p>\n<h2>7. Applicable Law</h2><p>These legal notices are governed by French law. Any dispute relating to the use of this website shall fall under the jurisdiction of the French courts, in accordance with applicable rules of procedure.</p>\n<h2>8. Contact</h2><p>For any question or request regarding this website, please contact:</p><p><strong>Eugénie Druart</strong> – Women Equity Label</p>",
+      "st": "Legal information"
+    },
+    "methodo": {
+      "st": "Methodology",
+      "h1": "A demanding methodology, <span class=\"it v\">tailored to your priorities</span>",
+      "lead": "A rigorous, structured approach aligned with French and European requirements. We know the priorities and schedules of HR teams: the methodology adapts to your organisation, not the other way round.",
+      "facts": [
+        {
+          "t": "A demanding framework",
+          "d": "4 pillars, documentary evidence"
+        },
+        {
+          "t": "A tailored methodology",
+          "d": "to your organisation and your HR priorities"
+        },
+        {
+          "t": "Lasting support",
+          "d": "throughout the 3 years of the label"
+        }
+      ],
+      "btn1": "Test my eligibility",
+      "btn2": "Book a 30-minute call",
+      "pillars": {
+        "st": "The framework",
+        "h2": "The <span class=\"it v\">4 pillars</span> at the heart of the WEL method",
+        "p": "Four fundamental dimensions covering every aspect of workplace equality.",
+        "items": [
+          {
+            "t": "Governance",
+            "d": "Representation of women in senior executive positions, on executive committees (COMEX) and on boards of directors."
+          },
+          {
+            "t": "Equal pay",
+            "d": "Analysis of pay gaps and equal pay practices."
+          },
+          {
+            "t": "Combating sexism and harassment",
+            "d": "Assessment of prevention measures and inclusive culture."
+          },
+          {
+            "t": "Work-life balance",
+            "d": "Flexibility, parenthood and well-being at work policies."
+          }
+        ]
+      },
+      "steps": {
+        "st": "Your certification",
+        "h2": "Become the benchmark <span class=\"it v\">in 3 steps</span>",
+        "p": "The label is awarded for any score of 80/100 or above.",
+        "items": [
+          {
+            "week": "WEEK 1",
+            "t": "The diagnostic",
+            "items": [
+              "50 questions on the 4 pillars",
+              "Analysis of documentary evidence",
+              "Time required: from 2 × ½ day on site"
+            ]
+          },
+          {
+            "week": "WEEK 6",
+            "t": "Certification",
+            "sub": "Deliverables provided, whatever the score:",
+            "items": [
+              "Benchmark",
+              "Action plan with a reverse schedule and access to the WEL ecosystem",
+              "Guide to innovative actions",
+              "Support in drafting and implementing your accord égalité (company agreement on gender equality)",
+              "The WEL label, valid for 3 years, for any score from 80/100"
+            ]
+          },
+          {
+            "week": "WEEK 8",
+            "t": "Employer brand",
+            "sub": "In addition, from 80/100:",
+            "items": [
+              "Video interviews with your employees and leaders",
+              "Communication kit: press release, social media materials and the right to use the logo",
+              "PR on request",
+              "Access to WEL network events and meetings"
+            ]
+          }
+        ]
+      },
+      "quotes": {
+        "st": "They have been through it",
+        "h2": "Certification, <span class=\"it v\">as told by our clients</span>",
+        "items": [
+          {
+            "q": "“This certification was not just an action plan: it was also a whole ecosystem, support from A to Z.”",
+            "name": "Annabelle Sadet",
+            "role": "Human Resources Manager, Mobiapps"
+          },
+          {
+            "q": "“Running an initiative with WEL allows us to call on all the company's employees and all our partners as witnesses to the quality of our approach.”",
+            "name": "Stéphane Maisonneuve",
+            "role": "Deputy Managing Director, Valeuriad"
+          }
+        ]
+      },
+      "space": {
+        "st": "What you get",
+        "h2": "Your online <span class=\"it v\">client area</span>",
+        "p": "Provided at the results presentation, to steer your approach throughout the 3 years of the label.",
+        "items": [
+          "Overall score and results by pillar",
+          "Benchmark: your position compared with certified companies and your sector",
+          "Action plan tracked online",
+          "Guide to innovative actions",
+          "Documents and communication kit"
+        ],
+        "videoAria": "Animated presentation of the WEL client area",
+        "note": "Video · 36 s · Illustrative example, fictitious data."
+      },
+      "legal": {
+        "st": "Compliance & credibility",
+        "h": "A framework aligned with <span class=\"it v\">legal requirements</span>",
+        "items": [
+          "Aligned with French law (Index Égalité, France's mandatory gender equality index; loi Rixain, the French law setting gender quotas in senior management) and European directives",
+          "Only compliant companies can be certified",
+          "Complementary to the Index Égalité Professionnelle"
+        ]
+      },
+      "beyond": {
+        "st": "Beyond compliance",
+        "h": "Recognising <span class=\"it\" style=\"color:#B9B4F5\">concrete actions</span>",
+        "p": "WEL recognises the committed approaches of companies, whatever their sector and operational realities, by acknowledging the concrete initiatives they have implemented, including when certain balances are structurally harder to achieve."
+      },
+      "xavier": {
+        "alt": "Xavier Maire",
+        "q": "“There is a genuine sense of commitment at WEL, beyond a mere rubber stamp.”",
+        "who": "<b style=\"color:#27276D\">Xavier Maire</b> · Founder, Kanoma",
+        "link": "See the certified companies →"
+      },
+      "price": {
+        "st": "Pricing",
+        "p": "From <strong style=\"font-size:26px;color:#27276D\">4 900 € excl. VAT</strong>, adjusted according to the size of the organisation and the scope of the diagnostic.",
+        "btn": "Request the brochure"
+      },
+      "cta": {
+        "h2": "Is your organisation ready for the <span class=\"it\">WEL label</span>?",
+        "p": "Test your eligibility in a few minutes or let us book a 30-minute call.",
+        "btn1": "Test my eligibility",
+        "btn2": "Book a 30-minute call"
+      }
+    },
+    "labeled": {
+      "st": "The WEL label in action",
+      "h1": "They have made equality <span class=\"it v\">a reality</span>",
+      "lead": "They have measured, structured and advanced workplace equality in their organisation. Discover the companies that have earned the WEL label, and what they say about it.",
+      "videos": {
+        "st": "Video testimonials",
+        "h2": "They talk about their <span class=\"it v\">certification</span>",
+        "items": [
+          {
+            "aria": "Video testimonial from Clémentine Chevrier, Valeuriad",
+            "q": "“For us, the WEL label was an opportunity to shine a light on our commitment, both internally and externally.”",
+            "name": "Clémentine Chevrier",
+            "role": "HR Manager, Valeuriad"
+          },
+          {
+            "aria": "Video testimonial from Stéphane Maisonneuve, Valeuriad",
+            "play": "Play the video testimonial from Stéphane Maisonneuve",
+            "q": "“Running an initiative with WEL keeps us from resting on our laurels and holds up a mirror to our actions.”",
+            "name": "Stéphane Maisonneuve",
+            "role": "Deputy Managing Director, Valeuriad"
+          },
+          {
+            "aria": "Video testimonial from Annabelle Sadet, Mobiapps",
+            "q": "“This certification was not just an action plan: it was also a whole ecosystem, support from A to Z.”",
+            "name": "Annabelle Sadet",
+            "role": "Human Resources Manager, Mobiapps"
+          },
+          {
+            "aria": "Video testimonial from Xavier Maire, Kanoma",
+            "play": "Play the video testimonial from Xavier Maire",
+            "q": "“There is a genuine sense of commitment at WEL, beyond a mere rubber stamp.”",
+            "name": "Xavier Maire",
+            "role": "Founder, Kanoma"
+          }
+        ]
+      },
+      "words": {
+        "st": "In the words of certified companies",
+        "h2": "What they <span class=\"it v\">take away from it</span>",
+        "items": [
+          {
+            "q": "“It matters to me to be able to give something back to women who are building their careers, and to bring this issue of workplace equality to a strategic level in the company.”",
+            "name": "Clémentine Chevrier",
+            "role": "HR Manager, Valeuriad"
+          },
+          {
+            "q": "“When Eugénie offered us this WEL certification, we really did not hesitate: for us, it was really the opportunity to get started and to take concrete action.”",
+            "name": "Annabelle Sadet",
+            "role": "Human Resources Manager, Mobiapps"
+          },
+          {
+            "q": "“WEL allows us to make sure that, over time, our initiatives and the way we operate do not erode.”",
+            "name": "Stéphane Maisonneuve",
+            "role": "Deputy Managing Director, Valeuriad"
+          },
+          {
+            "q": "“We really appreciated the support offered throughout the certification process: there is a genuine sense of commitment at WEL.”",
+            "name": "Cassandre Guillet",
+            "role": "HR, Inclusion and Diversity Manager, Kanoma"
+          },
+          {
+            "q": "“The idea is not just to get a stamp saying we have a label; it is to be able to progress together with an outside perspective.”",
+            "name": "Xavier Maire",
+            "role": "Founder, Kanoma"
+          },
+          {
+            "q": "“A particularly interesting and dynamic format, thanks to the games and role-plays on offer. You come away with a clear view of the subject.”",
+            "name": "Nabila Hocquard",
+            "role": "Communications & Marketing Manager, Mobiapps"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "Presentation of the WEL certificate at La Cité des Congrès de Nantes",
+          "k": "LABEL PRESENTATION · LA CITÉ DES CONGRÈS DE NANTES",
+          "q": "“The support provided by the WEL label teams enabled us, in record time, to obtain a diagnostic and an action plan perfectly tailored to our organisation.”",
+          "name": "Arnaud Guibret",
+          "role": "Human Resources Manager, La Cité des Congrès de Nantes"
+        },
+        {
+          "alt": "The Prolaser team",
+          "k": "PROLASER · INDUSTRY",
+          "q": "“WEL combines expertise, clear teaching and attentive listening to move our project forward effectively. A high-quality collaboration that we recommend.”",
+          "name": "Jean-Marc Aubineau",
+          "role": "Founder and Managing Director, Prolaser"
+        }
+      ],
+      "list": {
+        "st": "Certified companies",
+        "h2": "They hold <span class=\"it v\">the WEL label</span>",
+        "badge": "WEL certified",
+        "items": [
+          {
+            "name": "La Cité des Congrès de Nantes",
+            "sector": "· Events",
+            "d": "A structured action plan to strengthen gender equality at every level of the organisation."
+          },
+          {
+            "name": "Mobiapps",
+            "sector": "· Technology",
+            "d": "HR practices assessed and improved across the four pillars of the WEL framework."
+          },
+          {
+            "name": "Kanoma",
+            "sector": "· Consulting & data",
+            "d": "A measurable approach to workplace equality, from diagnostic to action plan."
+          },
+          {
+            "name": "Exponantes Le Parc",
+            "sector": "· Events",
+            "d": "Workplace equality built into the heart of team and career management."
+          },
+          {
+            "name": "Prolaser",
+            "sector": "· Industry",
+            "d": "A concrete commitment to increasing the share of women and advancing career paths."
+          },
+          {
+            "name": "Valeuriad",
+            "sector": "· Consulting",
+            "d": "Certified practices to measure and promote gender equality day to day."
+          }
+        ]
+      },
+      "cta": {
+        "h2": "Join the companies advancing <span class=\"it\">workplace equality</span>.",
+        "p": "Test your eligibility in a few minutes or talk to us about your approach.",
+        "btn1": "I want to be Welbellised",
+        "btn2": "Test my eligibility"
+      }
+    },
+    "contact": {
+      "role": "CEO of WEL",
+      "quote": "“It is not gender that should determine opportunities, but talent. Our role is to structure the conditions so that this promise becomes a reality.”",
+      "elig": {
+        "t": "Not yet sure whether you are eligible?",
+        "p": "Take the test in a few minutes before writing to us.",
+        "btn": "Test my eligibility"
+      }
+    },
+    "elig": {
+      "st": "Eligibility test",
+      "steps": [
+        "Company",
+        "Questionnaire",
+        "Contact"
+      ],
+      "stepOf": "STEP {{n}} OF {{total}}",
+      "errors": {
+        "companyName": "Please enter your company name",
+        "employeeCount": "Please enter the number of employees",
+        "conventionCollective": "Please enter your collective bargaining agreement",
+        "contactEmail": "Please enter a valid email"
+      }
     }
   }
 }

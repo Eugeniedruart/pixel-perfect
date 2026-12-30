@@ -30,7 +30,7 @@ const StepContact = ({ form }: StepContactProps) => {
         <label className="wfld">
           {t("eligibilite.contactEmail")}
           <input className="win" {...register("contactEmail")} type="email" placeholder={t("eligibilite.contactEmailPh")} autoComplete="email" aria-invalid={!!errors.contactEmail} />
-          {errors.contactEmail && <span className="werr">{errors.contactEmail.message}</span>}
+          {errors.contactEmail && <span className="werr">{t("v2.elig.errors.contactEmail", { defaultValue: errors.contactEmail.message })}</span>}
         </label>
         <label className="wfld">
           {t("eligibilite.contactFonction")}

@@ -20,18 +20,18 @@ const StepSiret = ({ form }: StepSiretProps) => {
       <label className="wfld">
         {t("eligibilite.companyName")}
         <input className="win" {...register("companyName")} placeholder={t("eligibilite.companyNamePh")} aria-invalid={!!errors.companyName} />
-        {errors.companyName && <span className="werr">{errors.companyName.message}</span>}
+        {errors.companyName && <span className="werr">{t("v2.elig.errors.companyName", { defaultValue: errors.companyName.message })}</span>}
       </label>
       <div className="g2" style={{ gap: 16 }}>
         <label className="wfld">
           {t("eligibilite.employeeCount")}
           <input className="win" {...register("employeeCount")} placeholder={t("eligibilite.employeeCountPh")} aria-invalid={!!errors.employeeCount} />
-          {errors.employeeCount && <span className="werr">{errors.employeeCount.message}</span>}
+          {errors.employeeCount && <span className="werr">{t("v2.elig.errors.employeeCount", { defaultValue: errors.employeeCount.message })}</span>}
         </label>
         <label className="wfld">
           {t("eligibilite.convention")}
           <input className="win" {...register("conventionCollective")} placeholder={t("eligibilite.conventionPh")} aria-invalid={!!errors.conventionCollective} />
-          {errors.conventionCollective && <span className="werr">{errors.conventionCollective.message}</span>}
+          {errors.conventionCollective && <span className="werr">{t("v2.elig.errors.conventionCollective", { defaultValue: errors.conventionCollective.message })}</span>}
         </label>
       </div>
     </>
