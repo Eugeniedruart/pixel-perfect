@@ -24,6 +24,7 @@ export type Database = {
           last_name: string
           message: string | null
         }
+        ComputedFields: never
         Insert: {
           company?: string | null
           created_at?: string
@@ -65,6 +66,7 @@ export type Database = {
           q_remuneration_actions: string | null
           q_remuneration_mesure: string | null
         }
+        ComputedFields: never
         Insert: {
           company_name: string
           contact_email?: string | null
