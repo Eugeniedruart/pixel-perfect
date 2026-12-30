@@ -87,9 +87,9 @@ export const routeDefinitions: RouteDefinition[] = [
           "4 pilares, 3 etapas y 3 años de acompañamiento: una metodología exigente, ajustada a las prioridades de RR. HH., para la igualdad profesional.",
       },
       de: {
-        title: "Methodik des Labels | WEL – Women Equity Label",
+        title: "Methodik des Gleichstellungslabels | WEL",
         description:
-          "Die WEL-Methodik: Analyse, Auswertung, Zertifizierung und Aktionsplan für Fortschritte bei der beruflichen Gleichstellung.",
+          "4 Säulen, 3 Schritte und 3 Jahre Begleitung: eine anspruchsvolle Methodik, abgestimmt auf HR-Prioritäten, für die berufliche Gleichstellung.",
       },
       sv: {
         title: "Märkningens metod | WEL – Women Equity Label",
@@ -117,9 +117,9 @@ export const routeDefinitions: RouteDefinition[] = [
           "¿Está su empresa preparada para el sello WEL? Responda a unas preguntas sobre los 4 pilares y reciba un primer informe de elegibilidad.",
       },
       de: {
-        title: "Testen Sie Ihre Eignung | WEL – Women Equity Label",
+        title: "Eignungstest für das Gleichstellungslabel | WEL",
         description:
-          "Prüfen Sie in wenigen Minuten, ob Ihre Organisation für das WEL-Label für berufliche Gleichstellung infrage kommt.",
+          "Ist Ihr Unternehmen bereit für das WEL-Label? Beantworten Sie einige Fragen zu den 4 Säulen und erhalten Sie einen ersten Eignungsbericht.",
       },
       sv: {
         title: "Testa er behörighet | WEL – Women Equity Label",
@@ -147,9 +147,9 @@ export const routeDefinitions: RouteDefinition[] = [
           "Valeuriad, Mobiapps, Kanoma, La Cité des Congrès de Nantes, Prolaser, Exponantes: descubra las empresas certificadas WEL y sus testimonios en vídeo.",
       },
       de: {
-        title: "WEL-zertifizierte Unternehmen – Women Equity Label",
+        title: "WEL-zertifizierte Unternehmen – Gleichstellung | WEL",
         description:
-          "Entdecken Sie die von WEL zertifizierten Unternehmen: Organisationen, die berufliche Gleichstellung messen, strukturieren und voranbringen.",
+          "Valeuriad, Mobiapps, Kanoma, La Cité des Congrès de Nantes, Prolaser, Exponantes: die WEL-zertifizierten Unternehmen und ihre Video-Erfahrungsberichte.",
       },
       sv: {
         title: "WEL-certifierade företag – Women Equity Label",
@@ -177,9 +177,9 @@ export const routeDefinitions: RouteDefinition[] = [
           "¿Un proyecto de certificación, formación o conferencia sobre igualdad entre mujeres y hombres? Escríbanos y nuestro equipo le responderá rápidamente.",
       },
       de: {
-        title: "Kontakt | WEL – Women Equity Label",
+        title: "Kontakt – Label für berufliche Gleichstellung | WEL",
         description:
-          "Sprechen Sie mit dem WEL-Team über Zertifizierung und Begleitung zur beruflichen Gleichstellung.",
+          "Ein Zertifizierungs-, Schulungs- oder Vortragsprojekt zur Gleichstellung von Frauen und Männern? Schreiben Sie uns, unser Team meldet sich rasch.",
       },
       sv: {
         title: "Kontakt | WEL – Women Equity Label",
@@ -207,9 +207,9 @@ export const routeDefinitions: RouteDefinition[] = [
           "Aviso legal del sitio Women Equity Label: editor, alojamiento, propiedad intelectual, datos personales, cookies y derecho aplicable.",
       },
       de: {
-        title: "Impressum | WEL – Women Equity Label",
+        title: "Impressum | WEL",
         description:
-          "Impressum von womenequitylabel.fr: Herausgeber, Hosting, geistiges Eigentum und Kontakt von WEL – Women Equity Label.",
+          "Impressum der Website Women Equity Label: Herausgeber, Hosting, geistiges Eigentum, personenbezogene Daten, Cookies und anwendbares Recht.",
       },
       sv: {
         title: "Juridisk information | WEL – Women Equity Label",

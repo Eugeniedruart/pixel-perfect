@@ -721,10 +721,10 @@
       "closeMenu": "Menü schließen",
       "nav": {
         "label": "Das Label",
-        "benchmark": "Der Benchmark",
-        "conseil": "Die Beratung",
-        "formations": "Die Schulungen",
-        "conferences": "Die Vorträge",
+        "benchmark": "Benchmark",
+        "conseil": "Beratung",
+        "formations": "Schulungen",
+        "conferences": "Vorträge",
         "ressources": "Ressourcen"
       }
     },
@@ -864,7 +864,17 @@
             "d": "Index de l'égalité, loi Rixain (französisches Gesetz über Geschlechterquoten in Führungspositionen), CSRD, europäische Richtlinie."
           }
         ],
-        "cta": "Ich möchte Welbellisiert werden"
+        "cta": "Ich möchte Welbellisiert werden",
+        "subs": [
+          "Frauen in Führungspositionen",
+          "Entgeltunterschiede",
+          "Inklusive Kultur und Prävention",
+          "Elternschaft und Flexibilität"
+        ],
+        "support": {
+          "t": "Eine langfristige Begleitung",
+          "d": "Diagnose, Aktionsplan, dann 3 Jahre Label und Begleitung."
+        }
       },
       "offers": {
         "st": "Unsere Angebote",
@@ -1090,6 +1100,9 @@
         "p": "Der Benchmark stellt fest, wo Sie in den 4 Säulen stehen. Die fortgeschrittensten Unternehmen und Einheiten können sich anschließend direkt um das WEL-Label bewerben.",
         "btn1": "30 Min. Austausch buchen",
         "btn2": "Das Label entdecken"
+      },
+      "quote": {
+        "q": "„Wir müssen Abstand gewinnen, um einen Blick von außen zu bekommen, ins Handeln zu kommen und bei diesen Themen zur Tat zu schreiten.“"
       }
     },
     "conseil": {
@@ -3135,6 +3148,311 @@
       "text": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
       "home": "Zurück zur Startseite",
       "formations": "Unsere Schulungen ansehen"
+    },
+    "methodo": {
+      "st": "Methodik",
+      "h1": "Eine anspruchsvolle Methodik, <span class=\"it v\">abgestimmt auf Ihre Prioritäten</span>",
+      "lead": "Ein rigoroses, strukturiertes Vorgehen, ausgerichtet an den französischen und europäischen Anforderungen. Wir kennen die Prioritäten und den Terminkalender von HR-Teams: Die Methodik passt sich Ihrer Organisation an, nicht umgekehrt.",
+      "facts": [
+        {
+          "t": "Ein anspruchsvoller Referenzrahmen",
+          "d": "4 Säulen, dokumentierte Nachweise"
+        },
+        {
+          "t": "Eine abgestimmte Methodik",
+          "d": "auf Ihre Organisation und Ihre HR-Prioritäten"
+        },
+        {
+          "t": "Eine nachhaltige Begleitung",
+          "d": "während der 3 Jahre des Labels"
+        }
+      ],
+      "btn1": "Meine Eignung testen",
+      "btn2": "30 Min. Austausch buchen",
+      "pillars": {
+        "st": "Der Referenzrahmen",
+        "h2": "Die <span class=\"it v\">4 Säulen</span> im Zentrum der WEL-Methode",
+        "p": "Vier grundlegende Dimensionen, die alle Themen der beruflichen Gleichstellung abdecken.",
+        "items": [
+          {
+            "t": "Governance",
+            "d": "Vertretung von Frauen in leitenden Führungspositionen, in Geschäftsleitungen (COMEX) und in Verwaltungsräten."
+          },
+          {
+            "t": "Entgeltgleichheit",
+            "d": "Analyse der Entgeltunterschiede und der Praktiken der Entgeltgleichheit."
+          },
+          {
+            "t": "Bekämpfung von Sexismus und Belästigung",
+            "d": "Bewertung der Präventionsmaßnahmen und der inklusiven Kultur."
+          },
+          {
+            "t": "Vereinbarkeit von Privat- und Berufsleben",
+            "d": "Maßnahmen zu Flexibilität, Elternschaft und Wohlbefinden am Arbeitsplatz."
+          }
+        ]
+      },
+      "steps": {
+        "st": "Ihre Zertifizierung",
+        "h2": "Werden Sie zur Referenz <span class=\"it v\">in 3 Schritten</span>",
+        "p": "Das Label wird ab einer Punktzahl von 80/100 vergeben.",
+        "items": [
+          {
+            "week": "WOCHE 1",
+            "t": "Die Diagnose",
+            "items": [
+              "50 Fragen zu den 4 Säulen",
+              "Analyse der dokumentierten Nachweise",
+              "Zeitaufwand: ab 2 × ½ Tag vor Ort"
+            ]
+          },
+          {
+            "week": "WOCHE 6",
+            "t": "Die Zertifizierung",
+            "sub": "Übergebene Ergebnisse, unabhängig von der Punktzahl:",
+            "items": [
+              "Benchmark",
+              "Aktionsplan mit Rückwärtsplanung und Zugang zum WEL-Ökosystem",
+              "Leitfaden innovativer Maßnahmen",
+              "Begleitung bei der Ausarbeitung und Umsetzung Ihres accord égalité (Betriebsvereinbarung zur beruflichen Gleichstellung)",
+              "Das WEL-Label, 3 Jahre gültig, ab einer Punktzahl von 80/100"
+            ]
+          },
+          {
+            "week": "WOCHE 8",
+            "t": "Die Arbeitgebermarke",
+            "sub": "Zusätzlich, ab 80/100:",
+            "items": [
+              "Videointerviews mit Ihren Beschäftigten und Führungskräften",
+              "Kommunikationskit: Pressemitteilung, Social-Media-Material und Nutzungsrecht am Logo",
+              "Pressearbeit auf Anfrage",
+              "Zugang zu den Veranstaltungen und Treffen des WEL-Netzwerks"
+            ]
+          }
+        ]
+      },
+      "quotes": {
+        "st": "Sie haben es erlebt",
+        "h2": "Die Zertifizierung, <span class=\"it v\">erzählt von unseren Kunden</span>",
+        "items": [
+          {
+            "q": "„Diese Zertifizierung war nicht nur ein Aktionsplan: Sie war auch ein ganzes Ökosystem, eine Begleitung von A bis Z.“",
+            "name": "Annabelle Sadet",
+            "role": "Leiterin Personalwesen, Mobiapps"
+          },
+          {
+            "q": "„Eine Initiative mit WEL durchzuführen, ermöglicht es uns, alle Beschäftigten des Unternehmens und alle unsere Partner zu Zeugen der Qualität unseres Vorgehens zu machen.“",
+            "name": "Stéphane Maisonneuve",
+            "role": "Stellvertretender Geschäftsführer, Valeuriad"
+          }
+        ]
+      },
+      "space": {
+        "st": "Was Sie erhalten",
+        "h2": "Ihr <span class=\"it v\">Kundenbereich</span> online",
+        "p": "Übergeben bei der Ergebnispräsentation, um Ihr Vorgehen während der 3 Jahre des Labels zu steuern.",
+        "items": [
+          "Gesamtpunktzahl und Ergebnisse je Säule",
+          "Benchmark: Ihre Position gegenüber den zertifizierten Unternehmen und Ihrer Branche",
+          "Online nachverfolgter Aktionsplan",
+          "Leitfaden innovativer Maßnahmen",
+          "Dokumente und Kommunikationskit"
+        ],
+        "videoAria": "Animierte Vorstellung des WEL-Kundenbereichs",
+        "note": "Video · 36 s · Beispiel zur Veranschaulichung, fiktive Daten."
+      },
+      "legal": {
+        "st": "Konformität & Glaubwürdigkeit",
+        "h": "Ein Referenzrahmen im Einklang mit den <span class=\"it v\">gesetzlichen Anforderungen</span>",
+        "items": [
+          "Ausgerichtet an den französischen Gesetzen (Index Égalité, der in Frankreich verpflichtende Gleichstellungsindex; loi Rixain, französisches Gesetz über Geschlechterquoten in Führungspositionen) und den europäischen Richtlinien",
+          "Nur gesetzeskonforme Unternehmen können zertifiziert werden",
+          "Ergänzend zum Index Égalité Professionnelle"
+        ]
+      },
+      "beyond": {
+        "st": "Über die Konformität hinaus",
+        "h": "<span class=\"it\" style=\"color:#B9B4F5\">Konkrete Maßnahmen</span> würdigen",
+        "p": "WEL würdigt das Engagement der Unternehmen, unabhängig von Branche und betrieblichen Gegebenheiten, indem die konkret umgesetzten Initiativen anerkannt werden, auch dann, wenn bestimmte Gleichgewichte strukturell schwerer zu erreichen sind."
+      },
+      "xavier": {
+        "alt": "Xavier Maire",
+        "q": "„Bei WEL gibt es ein echtes Verständnis von Engagement, das über den bloßen Stempel hinausgeht.“",
+        "who": "<b style=\"color:#27276D\">Xavier Maire</b> · Gründer, Kanoma",
+        "link": "Zertifizierte Unternehmen ansehen →"
+      },
+      "price": {
+        "st": "Preise",
+        "p": "Ab <strong style=\"font-size:26px;color:#27276D\">4 900 € zzgl. MwSt.</strong>, angepasst an die Größe der Organisation und den Umfang der Diagnose.",
+        "btn": "Broschüre anfordern"
+      },
+      "cta": {
+        "h2": "Ist Ihre Organisation bereit für das <span class=\"it\">WEL-Label</span>?",
+        "p": "Testen Sie Ihre Eignung in wenigen Minuten oder buchen wir 30 Minuten Austausch.",
+        "btn1": "Meine Eignung testen",
+        "btn2": "30 Min. Austausch buchen"
+      }
+    },
+    "labeled": {
+      "st": "Das WEL-Label in Aktion",
+      "h1": "Sie haben Gleichstellung <span class=\"it v\">Wirklichkeit werden lassen</span>",
+      "lead": "Sie haben die berufliche Gleichstellung in ihrer Organisation gemessen, strukturiert und vorangebracht. Entdecken Sie die Unternehmen, die das WEL-Label erhalten haben, und was sie darüber sagen.",
+      "videos": {
+        "st": "Video-Erfahrungsberichte",
+        "h2": "Sie erzählen von ihrer <span class=\"it v\">Zertifizierung</span>",
+        "items": [
+          {
+            "aria": "Video-Erfahrungsbericht von Clémentine Chevrier, Valeuriad",
+            "q": "„Das WEL-Label war für uns die Gelegenheit, unser Engagement sichtbar zu machen, intern wie extern.“",
+            "name": "Clémentine Chevrier",
+            "role": "HR-Verantwortliche, Valeuriad"
+          },
+          {
+            "aria": "Video-Erfahrungsbericht von Stéphane Maisonneuve, Valeuriad",
+            "play": "Video-Erfahrungsbericht von Stéphane Maisonneuve abspielen",
+            "q": "„Eine Initiative mit WEL durchzuführen, bewahrt uns davor, uns auf unseren Lorbeeren auszuruhen, und hält unseren Maßnahmen einen Spiegel vor.“",
+            "name": "Stéphane Maisonneuve",
+            "role": "Stellvertretender Geschäftsführer, Valeuriad"
+          },
+          {
+            "aria": "Video-Erfahrungsbericht von Annabelle Sadet, Mobiapps",
+            "q": "„Diese Zertifizierung war nicht nur ein Aktionsplan: Sie war auch ein ganzes Ökosystem, eine Begleitung von A bis Z.“",
+            "name": "Annabelle Sadet",
+            "role": "Leiterin Personalwesen, Mobiapps"
+          },
+          {
+            "aria": "Video-Erfahrungsbericht von Xavier Maire, Kanoma",
+            "play": "Video-Erfahrungsbericht von Xavier Maire abspielen",
+            "q": "„Bei WEL gibt es ein echtes Verständnis von Engagement, das über den bloßen Stempel hinausgeht.“",
+            "name": "Xavier Maire",
+            "role": "Gründer, Kanoma"
+          }
+        ]
+      },
+      "words": {
+        "st": "Stimmen zertifizierter Unternehmen",
+        "h2": "Was sie <span class=\"it v\">daraus mitnehmen</span>",
+        "items": [
+          {
+            "q": "„Es ist mir wichtig, den Frauen, die ihre Karriere aufbauen, etwas zurückgeben zu können und dieses Thema der beruflichen Gleichstellung im Unternehmen auf eine strategische Ebene zu heben.“",
+            "name": "Clémentine Chevrier",
+            "role": "HR-Verantwortliche, Valeuriad"
+          },
+          {
+            "q": "„Als Eugénie uns diese WEL-Zertifizierung vorschlug, haben wir wirklich nicht gezögert: Für uns war es wirklich die Gelegenheit, loszulegen und konkrete Maßnahmen zu ergreifen.“",
+            "name": "Annabelle Sadet",
+            "role": "Leiterin Personalwesen, Mobiapps"
+          },
+          {
+            "q": "„WEL ermöglicht es uns sicherzustellen, dass unsere Initiativen und unsere Arbeitsweise im Laufe der Zeit nicht nachlassen.“",
+            "name": "Stéphane Maisonneuve",
+            "role": "Stellvertretender Geschäftsführer, Valeuriad"
+          },
+          {
+            "q": "„Wir haben die Begleitung im Rahmen der Zertifizierung sehr geschätzt: Bei WEL gibt es ein echtes Verständnis von Engagement.“",
+            "name": "Cassandre Guillet",
+            "role": "HR-Verantwortliche, Inklusion und Diversität, Kanoma"
+          },
+          {
+            "q": "„Es geht nicht nur darum, einen Stempel zu haben, um sagen zu können, dass man ein Label hat, sondern darum, mit einem Blick von außen gemeinsam voranzukommen.“",
+            "name": "Xavier Maire",
+            "role": "Gründer, Kanoma"
+          },
+          {
+            "q": "„Ein besonders interessantes und dynamisches Format, dank der Spiele und Rollenspiele. Man geht mit einem klaren Blick auf das Thema heraus.“",
+            "name": "Nabila Hocquard",
+            "role": "Leiterin Kommunikation & Marketing, Mobiapps"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "Übergabe des WEL-Zertifikats in La Cité des Congrès de Nantes",
+          "k": "ÜBERGABE DES LABELS · LA CITÉ DES CONGRÈS DE NANTES",
+          "q": "„Die Begleitung durch die Teams des WEL-Labels hat es uns ermöglicht, in Rekordzeit eine Diagnose und einen Aktionsplan zu erhalten, die genau auf unsere Organisation zugeschnitten sind.“",
+          "name": "Arnaud Guibret",
+          "role": "Leiter Personalwesen, La Cité des Congrès de Nantes"
+        },
+        {
+          "alt": "Das Prolaser-Team",
+          "k": "PROLASER · INDUSTRIE",
+          "q": "„WEL verbindet Fachwissen, Didaktik und Zuhören, um unser Projekt wirksam voranzubringen. Eine Zusammenarbeit von hoher Qualität, die wir empfehlen.“",
+          "name": "Jean-Marc Aubineau",
+          "role": "Geschäftsführender Gründer, Prolaser"
+        }
+      ],
+      "list": {
+        "st": "Die zertifizierten Unternehmen",
+        "h2": "Sie tragen <span class=\"it v\">das WEL-Label</span>",
+        "badge": "WEL-zertifiziert",
+        "items": [
+          {
+            "name": "La Cité des Congrès de Nantes",
+            "sector": "· Veranstaltungen",
+            "d": "Ein strukturierter Aktionsplan zur Stärkung der Gleichstellung von Frauen und Männern auf allen Ebenen der Organisation."
+          },
+          {
+            "name": "Mobiapps",
+            "sector": "· Technologie",
+            "d": "HR-Praktiken, bewertet und verbessert entlang der vier Säulen des WEL-Referenzrahmens."
+          },
+          {
+            "name": "Kanoma",
+            "sector": "· Beratung & Daten",
+            "d": "Ein messbarer Ansatz für berufliche Gleichstellung, von der Diagnose bis zum Aktionsplan."
+          },
+          {
+            "name": "Exponantes Le Parc",
+            "sector": "· Veranstaltungen",
+            "d": "Berufliche Gleichstellung im Zentrum des Team- und Karrieremanagements."
+          },
+          {
+            "name": "Prolaser",
+            "sector": "· Industrie",
+            "d": "Ein konkretes Engagement für einen höheren Frauenanteil und die Entwicklung der beruflichen Laufbahnen."
+          },
+          {
+            "name": "Valeuriad",
+            "sector": "· Beratung",
+            "d": "Zertifizierte Praktiken, um die Gleichstellung von Frauen und Männern im Alltag zu messen und zu fördern."
+          }
+        ]
+      },
+      "cta": {
+        "h2": "Schließen Sie sich den Unternehmen an, die <span class=\"it\">die berufliche Gleichstellung</span> voranbringen.",
+        "p": "Testen Sie Ihre Eignung in wenigen Minuten oder sprechen Sie mit uns über Ihr Vorhaben.",
+        "btn1": "Ich möchte Welbellisiert werden",
+        "btn2": "Meine Eignung testen"
+      }
+    },
+    "contact": {
+      "role": "CEO von WEL",
+      "quote": "„Nicht das Geschlecht soll über Chancen entscheiden, sondern das Talent. Unsere Rolle ist es, die Rahmenbedingungen zu schaffen, damit dieses Versprechen Realität wird.“",
+      "elig": {
+        "t": "Noch nicht sicher, ob Sie geeignet sind?",
+        "p": "Machen Sie den Test in wenigen Minuten, bevor Sie uns schreiben.",
+        "btn": "Meine Eignung testen"
+      }
+    },
+    "elig": {
+      "st": "Eignungstest",
+      "steps": [
+        "Unternehmen",
+        "Fragebogen",
+        "Kontakt"
+      ],
+      "stepOf": "SCHRITT {{n}} VON {{total}}",
+      "errors": {
+        "companyName": "Bitte geben Sie den Namen Ihres Unternehmens ein",
+        "employeeCount": "Bitte geben Sie die Anzahl der Mitarbeitenden ein",
+        "conventionCollective": "Bitte geben Sie Ihren Tarifvertrag ein",
+        "contactEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein"
+      }
+    },
+    "legal": {
+      "st": "Rechtliche Informationen",
+      "h1": "Impressum – <span class=\"it v\">Women Equity Label</span>",
+      "body": "<p><strong>Website:</strong> <a class=\"w2-a\" href=\"https://womenequitylabel.fr\" target=\"_blank\" rel=\"noopener noreferrer\">https://womenequitylabel.fr</a><br><strong>Firmenname:</strong> Women Equity Label<br><strong>Rechtsform:</strong> SASU (Société par actions simplifiée unipersonnelle, vereinfachte Ein-Personen-Aktiengesellschaft französischen Rechts)<br><strong>SIREN:</strong> 992783894<br><strong>Verantwortliche für die Veröffentlichung:</strong> Eugénie Druart</p>\n<h2>Hosting</h2><p>Die Website wird gehostet von Lovable Labs Incorporated, 1111B S Governors Ave, Dover, Delaware, USA – lovable.dev</p>\n<h2>1. Zweck der Website</h2><p>Die Website Women Equity Label dient dazu, über das Label, seine Methodik, seine Leistungen und das Engagement der Unternehmen für die berufliche Gleichstellung von Frauen und Männern zu informieren.</p><p>Die auf der Website veröffentlichten Informationen dienen zu Informationszwecken und können jederzeit aktualisiert oder geändert werden.</p>\n<h2>2. Geistiges Eigentum</h2><p>Sämtliche Elemente der Website (Texte, Bilder, Logos, Videos, Icons, Layout usw.) sind durch das Recht des geistigen Eigentums geschützt. Sofern nicht anders angegeben, sind sie ausschließliches Eigentum von Women Equity Label.</p><p>Jede vollständige oder teilweise Vervielfältigung, Verbreitung, Änderung oder Bearbeitung eines Elements der Website ohne vorherige schriftliche Genehmigung ist strengstens untersagt.</p>\n<h2>3. Schutz personenbezogener Daten</h2><p>Die Website hält die Datenschutz-Grundverordnung (DSGVO – Verordnung (EU) 2016/679) ein.</p><h3>Erhobene Daten</h3><p>Die Website kann über die Kontakt- oder Anmeldeformulare personenbezogene Daten erheben (Name, E-Mail, Unternehmen, Funktion usw.).</p><h3>Zweck der Verarbeitung</h3><p>Personenbezogene Daten werden ausschließlich verarbeitet, um Kontaktanfragen zu beantworten, Anmeldungen zu verwalten oder über die Leistungen von Women Equity Label zu informieren.</p><h3>Speicherdauer</h3><p>Personenbezogene Daten werden nur so lange gespeichert, wie es für den Zweck erforderlich ist, für den sie erhoben wurden.</p><h3>Rechte der Nutzerinnen und Nutzer</h3><p>Gemäß der DSGVO haben Nutzerinnen und Nutzer ein Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung ihrer personenbezogenen Daten.</p><p>Nutzerinnen und Nutzer, die der Ansicht sind, dass ihre Rechte nicht gewahrt werden, können eine Beschwerde bei der CNIL einreichen (Commission nationale de l'informatique et des libertés, französische Datenschutzbehörde – <a class=\"w2-a\" href=\"https://www.cnil.fr\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.cnil.fr</a>).</p>\n<h2>4. Cookies</h2><p>Die Website kann Cookies zu statistischen oder funktionalen Zwecken oder zur Reichweitenmessung verwenden. Nutzerinnen und Nutzer können ihren Browser so einstellen, dass Cookies abgelehnt werden oder dass sie beim Setzen eines Cookies benachrichtigt werden.</p><p>Ohne Einwilligung werden keine personenbezogenen Daten an Dritte weitergegeben.</p>\n<h2>5. Haftung</h2><p>Women Equity Label bemüht sich, richtige und aktuelle Informationen bereitzustellen. Das Unternehmen kann jedoch nicht garantieren, dass sämtliche Informationen der Website frei von Fehlern, Auslassungen oder Ungenauigkeiten sind.</p><p>Das Unternehmen haftet nicht:</p><ul><li>für vorübergehende Unterbrechungen des Zugangs zur Website,</li><li>für mittelbare Schäden, die aus der Nutzung der Website oder ihrer Inhalte entstehen,</li><li>oder für externe Links, die zu Websites Dritter führen.</li></ul>\n<h2>6. Externe Links</h2><p>Die Website kann Hyperlinks zu externen Websites enthalten. Women Equity Label haftet nicht für die Inhalte, die Datenschutzrichtlinien oder die Praktiken dieser Websites Dritter.</p>\n<h2>7. Anwendbares Recht</h2><p>Dieses Impressum unterliegt französischem Recht. Für alle Streitigkeiten im Zusammenhang mit der Nutzung der Website sind gemäß den geltenden Verfahrensvorschriften die französischen Gerichte zuständig.</p>\n<h2>8. Kontakt</h2><p>Bei Fragen oder Anliegen zu dieser Website wenden Sie sich bitte an:</p><p><strong>Eugénie Druart</strong> – Women Equity Label</p>"
     }
   }
 }
