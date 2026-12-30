@@ -16,7 +16,7 @@ const LOGOS = [
 /** Mur de vidéos, dans l'ordre de la maquette. `click` : photo remplacée par la vidéo au clic. */
 const VIDEOS: { video: string; poster: string; click?: boolean; pos?: string }[] = [
   { video: "/v2/7092ed935859f1087cc92e9674b5e354.mp4", poster: "/v2/6a1a1ba0cf655a9b05afce9b9f4cc5cf.jpg" },
-  { video: "/v2/31ac5b5b6ac2f940c9c28dd366d99f1f.mp4", poster: "/v2/stephane-maisonneuve.jpg", click: true, pos: "center 8%" },
+  { video: "/v2/31ac5b5b6ac2f940c9c28dd366d99f1f.mp4", poster: "/v2/stephane-maisonneuve-169.jpg", click: true, pos: "center" },
   { video: "/v2/4121b0c137795d0207dc5c77be4ef338.mp4", poster: "/v2/3fa35594fde30bc65f0df7d2a8147a7a.jpg" },
   { video: kanomaVideo.url, poster: "/v2/eff59aa59a0828646e0f21113c0a70b6.jpg", click: true },
 ];
