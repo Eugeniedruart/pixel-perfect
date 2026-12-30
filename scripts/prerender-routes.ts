@@ -124,7 +124,7 @@ export const routeDefinitions: RouteDefinition[] = [
       sv: {
         title: "Behörighetstest för jämställdhetsmärkningen | WEL",
         description:
-          "Är ditt företag redo för WEL-märkningen? Svara på några frågor om de 4 pelarna och få en första behörighetsrapport.",
+          "Är ert företag redo för WEL-märkningen? Svara på några frågor om de 4 pelarna och få en första behörighetsrapport.",
       },
     },
   },
@@ -274,7 +274,7 @@ export const routeDefinitions: RouteDefinition[] = [
       sv: {
         title: "Hantering av cookies | WEL – Women Equity Label",
         description:
-          "Hantering av cookies på womenequitylabel.fr: cookies som används, ändamål och hur du ställer in dina preferenser.",
+          "Hantering av cookies på womenequitylabel.fr: cookies som används, ändamål och hur ni ställer in era preferenser.",
       },
     },
   },
@@ -289,7 +289,7 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Benchmark zur Gleichstellung von Frauen und Männern | WEL",
       description: "Verorten Sie Ihr Unternehmen gegenüber seiner Branche oder messen Sie die Praktiken Ihres Netzwerks: ein Gleichstellungs-Benchmark für gezielte Maßnahmen." },
     { title: "Benchmark för jämställdhet mellan kvinnor och män | WEL",
-      description: "Se var ditt företag står i sin bransch eller mät praxis i ditt nätverk: en jämställdhetsbenchmark för att rikta dina åtgärder rätt." }
+      description: "Se var ert företag står i sin bransch eller mät praxis i ert nätverk: en jämställdhetsbenchmark för att rikta era åtgärder rätt." }
   ),
   frOnly(
     "/conseil",
@@ -302,7 +302,7 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Beratung zur beruflichen Gleichstellung | WEL",
       description: "Gleichstellungsvereinbarung, Entgelttransparenz, Frauen in Führungspositionen, Prävention von Sexismus: Beratungsprojekte zu Ihren Themen." },
     { title: "Rådgivning inom jämställdhet i arbetslivet | WEL",
-      description: "Jämställdhetsavtal, lönetransparens, kvinnor i ledande befattningar, förebyggande av sexism: rådgivningsuppdrag inriktade på dina frågor." }
+      description: "Jämställdhetsavtal, lönetransparens, kvinnor i ledande befattningar, förebyggande av sexism: rådgivningsuppdrag inriktade på era frågor." }
   ),
   frOnly(
     "/formations",
@@ -315,7 +315,7 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Schulungen zu Gleichstellung und Sexismus | WEL",
       description: "Schulungen, Workshops und Spiele zur Sensibilisierung Ihrer Teams: Alltagssexismus, Belästigung, Vorurteile, Frauengesundheit, Elternschaft." },
     { title: "Utbildningar om jämställdhet och sexism | WEL",
-      description: "Utbildningar, workshoppar och spel för dina team: vardagssexism, kontaktperson för trakasserier, fördomar, kvinnors hälsa, föräldraskap." }
+      description: "Utbildningar, workshoppar och spel för era team: vardagssexism, kontaktperson för trakasserier, fördomar, kvinnors hälsa, föräldraskap." }
   ),
   frOnly(
     "/formations/sexisme-ordinaire",
@@ -328,7 +328,7 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Schulung Alltagssexismus im Unternehmen | WEL",
       description: "Normalisierte sexistische Verhaltensweisen erkennen, ihre Auswirkungen verstehen und reagieren können: eine Schulung zum Alltagssexismus für Ihre Teams." },
     { title: "Utbildning om vardagssexism i företag | WEL",
-      description: "Upptäcka normaliserade sexistiska beteenden, förstå deras effekter och kunna reagera: en utbildning om vardagssexism för dina team." }
+      description: "Upptäcka normaliserade sexistiska beteenden, förstå deras effekter och kunna reagera: en utbildning om vardagssexism för era team." }
   ),
   frOnly(
     "/formations/referent-harcelement",
@@ -432,7 +432,7 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Rubbelkarten zur Gleichstellung | WEL",
       description: "Rubbelkarten, um Vorurteile abzubauen, zum Thema Ihrer Wahl: von WEL moderiert oder zur Selbstbedienung." },
     { title: "Skraplotter om jämställdhet | WEL",
-      description: "Skraplotter för att bryta ner fördomar, om det tema du väljer: som aktivitet ledd av WEL eller som självbetjäning." }
+      description: "Skraplotter för att bryta ner fördomar, om det tema ni väljer: som aktivitet ledd av WEL eller som självbetjäning." }
   ),
   frOnly(
     "/formations/oser-ou-ne-pas-oser",
@@ -510,7 +510,7 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Geschlechtersensibles DUERP | WEL",
       description: "Die spezifischen Risiken für Frauen und Männer in Ihr DUERP integrieren, das in Frankreich vorgeschriebene Dokument zur Gefährdungsbeurteilung." },
     { title: "Könsmedvetet DUERP: kön i riskbedömningen | WEL",
-      description: "Integrera de risker som är specifika för kvinnor och för män i ditt DUERP, det i Frankrike obligatoriska dokumentet för riskbedömning i arbetet." }
+      description: "Integrera de risker som är specifika för kvinnor och för män i ert DUERP, det i Frankrike obligatoriska dokumentet för riskbedömning i arbetet." }
   ),
   frOnly(
     "/formations/parentalite",
@@ -575,7 +575,7 @@ export const routeDefinitions: RouteDefinition[] = [
     { title: "Ressourcen zur beruflichen Gleichstellung | WEL",
       description: "Artikel, Analysen, Leitfaden zur Elternschaft und IPEP®: Ressourcen, um die Gleichstellung von Frauen und Männern in Ihrer Organisation voranzubringen." },
     { title: "Resurser om jämställdhet i arbetslivet | WEL",
-      description: "Artiklar, analyser, föräldraskapsguide och IPEP®: resurser för att främja jämställdhet mellan kvinnor och män i din organisation." }
+      description: "Artiklar, analyser, föräldraskapsguide och IPEP®: resurser för att främja jämställdhet mellan kvinnor och män i er organisation." }
   ),
   frOnly(
     "/ressources/directive-transparence-salariale",
