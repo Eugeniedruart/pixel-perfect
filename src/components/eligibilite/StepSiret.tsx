@@ -25,7 +25,7 @@ const StepSiret = ({ form }: StepSiretProps) => {
       <div className="g2" style={{ gap: 16 }}>
         <label className="wfld">
           {t("eligibilite.employeeCount")}
-          <input className="win" {...register("employeeCount")} placeholder={t("eligibilite.employeeCountPh")} aria-invalid={!!errors.employeeCount} />
+          <input className="win" inputMode="numeric" {...register("employeeCount")} placeholder={t("eligibilite.employeeCountPh")} aria-invalid={!!errors.employeeCount} />
           {errors.employeeCount && <span className="werr">{t("v2.elig.errors.employeeCount", { defaultValue: errors.employeeCount.message })}</span>}
         </label>
         <label className="wfld">

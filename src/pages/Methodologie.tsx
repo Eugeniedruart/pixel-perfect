@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import { HeartHandshake, ShieldCheck, SlidersHorizontal } from "lucide-react";
 import Footer from "@/components/Footer";
 import Carousel from "@/components/v2/Carousel";
+import ClickVideo from "@/components/v2/ClickVideo";
 
 const FACT_ICONS = [ShieldCheck, SlidersHorizontal, HeartHandshake];
 const PILLAR_COLORS = ["#5F5FD3", "#1A9E8F", "#D99A00", "#D9578A"];
@@ -123,7 +124,7 @@ const Methodologie = () => {
             <figure key={i} className="wcard" style={{ margin: 0, padding: 28, gap: 16, borderRadius: 24, display: "flex", flexDirection: "column" }}>
               <p className="it lead" style={{ color: "#27276D" }}>{quote.q}</p>
               <figcaption style={{ display: "flex", alignItems: "center", gap: 14, marginTop: "auto" }}>
-                <img src={`/v2/${QUOTE_PHOTOS[i]}`} alt="" loading="lazy" style={{ width: 56, height: 56, borderRadius: "50%", objectFit: "cover", objectPosition: "center 30%", flex: "none" }} />
+                <img src={`/v2/${QUOTE_PHOTOS[i]}`} alt="" loading="lazy" className="ava" style={{ width: 56, height: 56, borderRadius: "50%", objectFit: "cover", objectPosition: "center 30%", flex: "none" }} />
                 <span style={{ fontSize: 14.5, lineHeight: 1.4 }}>
                   <b style={{ color: "#27276D" }}>{quote.name}</b>
                   <br />
@@ -146,16 +147,7 @@ const Methodologie = () => {
             <Checks items={arr<string>("space.items")} />
           </div>
           <div style={{ flex: "1 1 560px", display: "flex", flexDirection: "column", gap: 8, minWidth: 0 }}>
-            <video
-              controls
-              playsInline
-              preload="metadata"
-              poster="/v2/espace-client-poster.jpg"
-              aria-label={t(k("space.videoAria"))}
-              style={{ width: "100%", aspectRatio: "16 / 9", borderRadius: 24, boxShadow: "0 16px 40px rgba(39,39,109,.16)", background: "#FFFFFF", display: "block" }}
-            >
-              <source src="/v2/92efecc8fc5353180bbf03294843edfd.mp4" type="video/mp4" />
-            </video>
+            <ClickVideo video="/v2/92efecc8fc5353180bbf03294843edfd.mp4" poster="/v2/espace-client-poster.jpg" alt={t(k("space.videoAria"))} style={{ boxShadow: "0 16px 40px rgba(39,39,109,.16)", background: "#FFFFFF" }} />
             <span style={{ fontSize: 12, color: "#8A8484" }}>{t(k("space.note"))}</span>
           </div>
         </div>

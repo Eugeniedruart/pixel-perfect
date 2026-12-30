@@ -151,7 +151,7 @@ const Eligibilite = () => {
           {currentStep === 2 && <StepQuestionnaire form={form} />}
           {currentStep === 3 && <StepContact form={form} onSkip={handleSkipContact} />}
 
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12, justifyContent: currentStep > 1 ? "space-between" : "flex-end", marginTop: currentStep === 2 ? 8 : 0 }}>
+          <div className="w2-steps-nav" style={{ display: "flex", flexWrap: "wrap", gap: 12, justifyContent: currentStep > 1 ? "space-between" : "flex-end", marginTop: currentStep === 2 ? 8 : 0 }}>
             {currentStep > 1 && (
               <button type="button" className="btn" onClick={handlePrevious} style={{ background: "#FFFFFF", color: "#363232", border: "1.5px solid #D6D0CA" }}>
                 ← {t("eligibilite.previous")}

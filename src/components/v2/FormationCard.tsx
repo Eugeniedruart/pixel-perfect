@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Carousel from "@/components/v2/Carousel";
+import { v2img } from "@/lib/v2img";
 
 export type CardText = { tag: string; title: string; desc: string; dur: string; aud: string; place?: string };
 
@@ -13,8 +14,8 @@ type Props = { card: CardText; img: string; to: string; more: string; badge?: st
 
 /** Carte formation / thème de conférence de la maquette v2. */
 export const FormationCard = ({ card, img, to, more, badge }: Props) => (
-  <Link className="fcard" to={to}>
-    <img className="fcard-img" src={`/v2/${img}`} alt="" loading="lazy" />
+  <Link className="fcard fc" to={to}>
+    <img className="fcard-img" {...v2img(img, "(max-width: 640px) 110px, (max-width: 900px) 50vw, 400px")} alt="" loading="lazy" width={640} height={360} />
     <span className="tag">{card.tag}</span>
     <h3>{card.title}</h3>
     <p>{card.desc}</p>
@@ -49,7 +50,7 @@ export const TestedSection = ({ padding }: { padding: string }) => {
             <blockquote style={{ margin: 0, fontSize: 16, lineHeight: 1.5 }}>{item.q}</blockquote>
             <figcaption style={{ fontSize: 14, display: "flex", alignItems: "center", gap: 12, marginTop: "auto" }}>
               {PHOTOS[item.name] && (
-                <img src={`/v2/${PHOTOS[item.name]}`} alt="" loading="lazy" style={{ width: 52, height: 52, borderRadius: "50%", objectFit: "cover", objectPosition: "center 30%", flex: "none" }} />
+                <img src={`/v2/${PHOTOS[item.name]}`} alt="" loading="lazy" className="ava" style={{ width: 52, height: 52, borderRadius: "50%", objectFit: "cover", objectPosition: "center 30%", flex: "none" }} />
               )}
               <span><b>{item.name}</b><br />{item.role}</span>
             </figcaption>

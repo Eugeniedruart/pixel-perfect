@@ -4,6 +4,8 @@ import { useTranslation } from "react-i18next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Carousel from "@/components/v2/Carousel";
+import ClickVideo from "@/components/v2/ClickVideo";
+import { v2img } from "@/lib/v2img";
 
 const img = (name: string) => `/v2/${name}`;
 
@@ -93,9 +95,11 @@ const Index = () => {
   const testimonialCards = testimonials.map((item, i) => (
     <figure className="w2-tm" key={i}>
       <img
-        src={img(TESTIMONIAL_IMAGES[i].src)}
+        {...v2img(TESTIMONIAL_IMAGES[i].src, "(max-width: 640px) 85vw, (max-width: 1024px) 50vw, 400px")}
         alt={item.alt}
         loading="lazy"
+        width={600}
+        height={400}
         style={{ objectPosition: TESTIMONIAL_IMAGES[i].pos }}
       />
       <figcaption>
@@ -311,7 +315,7 @@ const Index = () => {
           <Carousel className="w2-offers">
             {offers.map((offer, i) => (
               <article className={`w2-offer${OFFERS[i].star ? " star" : ""}`} key={i}>
-                <img src={img(OFFERS[i].src)} alt={offer.alt} loading="lazy" />
+                <img {...v2img(OFFERS[i].src, "(max-width: 640px) 85vw, (max-width: 1024px) 50vw, 300px")} alt={offer.alt} loading="lazy" width={640} height={360} />
                 {OFFERS[i].star && <span className="badge">{t("v2.home.offers.badge")}</span>}
                 <div className="body">
                   <h3>{offer.title}</h3>
@@ -337,9 +341,7 @@ const Index = () => {
           <p dangerouslySetInnerHTML={html("v2.home.video.intro")} />
         </div>
         <div className="w2-video-frame">
-          <video controls preload="metadata" playsInline poster={img("4d67e3c0113e21d9c5fd3316d8f81e22.jpg")}>
-            <source src={img("4121b0c137795d0207dc5c77be4ef338.mp4")} type="video/mp4" />
-          </video>
+          <ClickVideo video={img("4121b0c137795d0207dc5c77be4ef338.mp4")} poster={img("4d67e3c0113e21d9c5fd3316d8f81e22.jpg")} alt={`${t("v2.home.video.st")} – ${annabelle?.name ?? ""}`} />
         </div>
         <blockquote className="w2-bq">
           <p className="it">{t("v2.home.video.quote")}</p>

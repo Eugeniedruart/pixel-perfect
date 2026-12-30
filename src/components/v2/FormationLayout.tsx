@@ -4,6 +4,8 @@ import { useTranslation } from "react-i18next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { FORMATION_IMG, FORMATION_PAGES } from "@/lib/formations";
+import { v2img } from "@/lib/v2img";
+import Carousel from "@/components/v2/Carousel";
 
 type Page = {
   crumb: string;
@@ -123,10 +125,10 @@ const FormationLayout = ({ slug }: { slug: string }) => {
 
       <section className="w2-sec sp" style={{ padding: "64px 24px 0", display: "flex", flexDirection: "column", gap: 20 }}>
         <h2 className="h2p b" style={{ fontSize: 32 }}>{c("related")}</h2>
-        <div className="g3" style={{ gap: 20 }}>
+        <Carousel className="g3" style={{ gap: 20 }}>
           {related.map((s) => (
             <Link key={s} to={`/formations/${s}`} className="wcard" style={{ textDecoration: "none", color: "#363232", borderRadius: 24, overflow: "hidden", display: "flex", flexDirection: "column" }}>
-              <img src={`/v2/${FORMATION_IMG[s]}`} alt="" loading="lazy" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }} />
+              <img {...v2img(FORMATION_IMG[s], "(max-width: 640px) 85vw, (max-width: 900px) 50vw, 400px")} alt="" loading="lazy" width={640} height={360} style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover" }} />
               <div style={{ padding: 20, display: "flex", flexDirection: "column", gap: 8 }}>
                 <span className="tag">{page.relatedTags?.[s] ?? t(`v2.formationPages.cards.${s}.tag`)}</span>
                 <b style={{ fontSize: 19 }}>{t(`v2.formationPages.cards.${s}.title`)}</b>
@@ -134,7 +136,7 @@ const FormationLayout = ({ slug }: { slug: string }) => {
               </div>
             </Link>
           ))}
-        </div>
+        </Carousel>
       </section>
 
       <section className="w2-sec sp spb" style={{ padding: "64px 24px" }}>

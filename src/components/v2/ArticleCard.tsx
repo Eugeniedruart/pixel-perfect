@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { articleImg } from "@/lib/articles";
+import { v2img } from "@/lib/v2img";
 
 type Props = { slug: string; featured?: boolean; withDesc?: boolean; tag?: string };
 
@@ -23,8 +24,8 @@ const ArticleCard = ({ slug, featured, withDesc, tag }: Props) => {
     </>
   );
   return (
-    <Link className={`fcard acard${featured ? " feat" : ""}`} to={`/ressources/${slug}`}>
-      <img src={`/v2/${articleImg(slug)}`} alt={k("alt")} loading="lazy" />
+    <Link className={`fcard acard${featured ? " feat" : " fc"}`} to={`/ressources/${slug}`}>
+      <img {...v2img(articleImg(slug), featured ? "(max-width: 900px) 100vw, 620px" : "(max-width: 640px) 110px, (max-width: 900px) 50vw, 400px")} alt={k("alt")} loading="lazy" width={640} height={400} />
       {featured ? <div className="in">{body}</div> : body}
     </Link>
   );

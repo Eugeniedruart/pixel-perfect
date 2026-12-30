@@ -69,6 +69,19 @@ export default {
           ring: "hsl(var(--sidebar-ring))",
         },
       },
+      // Échelle fluide partagée avec src/index.css (variables --fs-* et --sp-*).
+      fontSize: {
+        h1: ["var(--fs-h1)", { lineHeight: "1.12", letterSpacing: "-0.01em" }],
+        h2: ["var(--fs-h2)", { lineHeight: "1.15", letterSpacing: "-0.01em" }],
+        h3: ["var(--fs-h3)", { lineHeight: "1.25", letterSpacing: "-0.01em" }],
+        body: ["var(--fs-body)", { lineHeight: "1.55" }],
+        eyebrow: ["var(--fs-eyebrow)", { letterSpacing: "0.12em" }],
+        stat: ["var(--fs-stat)", { lineHeight: "1" }],
+      },
+      spacing: {
+        section: "var(--sp-section)",
+        gutter: "var(--sp-x)",
+      },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",

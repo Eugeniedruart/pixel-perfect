@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import ClickVideo from "@/components/v2/ClickVideo";
 
 type TopCard = { tag: string; title: string; quote: string; items: string[]; cta: string };
 
@@ -14,7 +15,7 @@ const TOP = [
 const cell: CSSProperties = { padding: "14px 16px", fontSize: 15.5, borderTop: "1px solid #EAE6FC" };
 const colHead: CSSProperties = { textAlign: "left", padding: "18px 16px", fontSize: 18, color: "#27276D" };
 const kicker: CSSProperties = { fontSize: 14, letterSpacing: ".15em", textTransform: "uppercase", fontWeight: 700 };
-const videoStyle: CSSProperties = { width: "100%", maxWidth: 960, alignSelf: "center", aspectRatio: "16 / 9", borderRadius: 24, background: "#FFF6ED", display: "block" };
+const videoStyle: CSSProperties = { width: "100%", maxWidth: 960, alignSelf: "center", background: "#FFF6ED" };
 
 const Benchmark = () => {
   const { t } = useTranslation();
@@ -68,7 +69,7 @@ const Benchmark = () => {
           </div>
           <h2 className="h2p b" style={{ fontSize: 36 }} dangerouslySetInnerHTML={html("sect.h2")} />
           <p style={{ margin: 0, fontSize: 18, lineHeight: 1.5, maxWidth: 820 }}>{t(k("sect.p"))}</p>
-          <video src="/v2/c84d3d0aa3b2af8d6dd80d6831292f66.mp4" controls muted playsInline preload="metadata" aria-label={t(k("sect.videoAria"))} style={{ ...videoStyle, boxShadow: "0 6px 20px rgba(54,50,50,.12)" }} />
+          <ClickVideo video="/v2/c84d3d0aa3b2af8d6dd80d6831292f66.mp4" poster="/v2/benchmark-sectoriel-poster.jpg" muted alt={t(k("sect.videoAria"))} style={{ ...videoStyle, boxShadow: "0 6px 20px rgba(54,50,50,.12)" }} />
           <div className="g3" style={{ gap: 20 }}>
             {steps.map((step, i) => (
               <div key={i} className="wcard" style={{ borderRadius: 24, padding: 26, display: "flex", flexDirection: "column", gap: 8 }}>
@@ -115,14 +116,14 @@ const Benchmark = () => {
               </div>
             ))}
           </div>
-          <video src="/v2/59ae3e030fb2d4c791031fc806051f75.mp4" controls muted playsInline preload="metadata" aria-label={t(k("net.videoAria"))} style={videoStyle} />
+          <ClickVideo video="/v2/59ae3e030fb2d4c791031fc806051f75.mp4" poster="/v2/benchmark-reseau-poster.jpg" muted alt={t(k("net.videoAria"))} style={videoStyle} />
         </div>
       </section>
 
       <section className="w2-sec sp" style={{ padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 20 }}>
         <div className="st">{t(k("table.st"))}</div>
         <h2 className="h2p b" style={{ fontSize: 36 }} dangerouslySetInnerHTML={html("table.h2")} />
-        <div className="wcard" style={{ borderRadius: 24, overflow: "hidden" }}>
+        <div className="wcard w2-cmp" style={{ borderRadius: 24, overflow: "hidden" }}>
           <table style={{ width: "100%", borderCollapse: "collapse" }}>
             <thead>
               <tr>
@@ -135,8 +136,8 @@ const Benchmark = () => {
               {rows.map((row, i) => (
                 <tr key={i}>
                   <th scope="row" style={{ textAlign: "left", padding: "14px 16px", fontSize: 14, color: "#4141B5", width: "18%", borderTop: "1px solid #EAE6FC" }}>{row.h}</th>
-                  <td style={cell}>{row.a}</td>
-                  <td style={cell}>{row.b}</td>
+                  <td style={cell} data-l={t(k("table.colA"))}>{row.a}</td>
+                  <td style={cell} data-l={t(k("table.colB"))}>{row.b}</td>
                 </tr>
               ))}
             </tbody>
@@ -170,7 +171,7 @@ const Benchmark = () => {
           <figure className="wcard" style={{ margin: 0, padding: 28, gap: 16, borderRadius: 24, display: "flex", flexDirection: "column" }}>
             <p className="it" style={{ margin: 0, fontSize: 22, lineHeight: 1.5, color: "#27276D" }}>{t(k("quote.q"))}</p>
             <figcaption style={{ display: "flex", alignItems: "center", gap: 14, marginTop: "auto" }}>
-              <img src="/v2/35d82c472928f2c8f3ceca38c156af9f.jpg" alt="" loading="lazy" style={{ width: 56, height: 56, borderRadius: "50%", objectFit: "cover", objectPosition: "center 30%", flex: "none" }} />
+              <img src="/v2/35d82c472928f2c8f3ceca38c156af9f.jpg" alt="" loading="lazy" className="ava" style={{ width: 56, height: 56, borderRadius: "50%", objectFit: "cover", objectPosition: "center 30%", flex: "none" }} />
               <span style={{ fontSize: 14.5, lineHeight: 1.4 }}><b style={{ color: "#27276D" }}>{annabelle?.name}</b><br />{annabelle?.role}</span>
             </figcaption>
           </figure>

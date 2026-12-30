@@ -250,7 +250,7 @@ const Conseil = () => {
           <div role="img" aria-label={t(k("quote.starsAria"))} style={{ color: "#F2B705", fontSize: 22, letterSpacing: 4 }}>★★★★★</div>
           <blockquote className="it" style={{ margin: 0, fontSize: 24, lineHeight: 1.45, color: "#27276D" }}>{t(k("quote.q"))}</blockquote>
           <figcaption style={{ fontSize: 15, display: "flex", alignItems: "center", gap: 14 }}>
-            <img src="/v2/c232ead7511da9156a24ccd3a3eac278.jpg" alt="" loading="lazy" style={{ width: 56, height: 56, borderRadius: "50%", objectFit: "cover", objectPosition: "center 30%", flex: "none" }} />
+            <img src="/v2/c232ead7511da9156a24ccd3a3eac278.jpg" alt="" loading="lazy" className="ava" style={{ width: 56, height: 56, borderRadius: "50%", objectFit: "cover", objectPosition: "center 30%", flex: "none" }} />
             <span><b>{arnaud?.name}</b><br />{arnaud?.role}</span>
           </figcaption>
         </figure>

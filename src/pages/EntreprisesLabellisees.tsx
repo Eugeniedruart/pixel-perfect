@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { type CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Carousel from "@/components/v2/Carousel";
+import ClickVideo from "@/components/v2/ClickVideo";
 import kanomaVideo from "@/assets/testimonials/kanoma-video.mp4.asset.json";
 
 const LOGOS = [
@@ -47,35 +48,6 @@ const LIST_LOGOS: (string | null)[] = [
 const sec: CSSProperties = { padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 32 };
 const headC: CSSProperties = { display: "flex", flexDirection: "column", gap: 14, alignItems: "center", textAlign: "center" };
 const h2s: CSSProperties = { fontSize: 44, lineHeight: 1.12, color: "#363232" };
-const frame: CSSProperties = { width: "100%", aspectRatio: "16 / 9", objectFit: "cover", borderRadius: 22, display: "block" };
-
-/** Photo avec bouton lecture : au clic, la vidéo prend la place de la photo et démarre. */
-const ClickToPlay = ({ video, poster, pos, alt, playLabel }: { video: string; poster: string; pos?: string; alt: string; playLabel: string }) => {
-  const [playing, setPlaying] = useState(false);
-  const ref = useRef<HTMLVideoElement>(null);
-
-  useEffect(() => {
-    if (!playing || !ref.current) return;
-    ref.current.focus();
-    ref.current.play().catch(() => undefined);
-  }, [playing]);
-
-  if (playing) {
-    return <video ref={ref} src={video} poster={poster} controls playsInline autoPlay aria-label={alt} style={{ ...frame, background: "#27276D" }} />;
-  }
-  return (
-    <div style={{ position: "relative" }}>
-      <img src={poster} alt={alt} loading="lazy" style={{ ...frame, objectPosition: pos }} />
-      <button type="button" className="w2-play" aria-label={playLabel} onClick={() => setPlaying(true)}>
-        <span>
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true">
-            <path d="M8 5v14l11-7z" />
-          </svg>
-        </span>
-      </button>
-    </div>
-  );
-};
 
 const EntreprisesLabellisees = () => {
   const { t } = useTranslation();
@@ -124,11 +96,7 @@ const EntreprisesLabellisees = () => {
               const v = VIDEOS[start + j];
               return (
                 <figure key={item.aria} style={{ margin: 0, display: "flex", flexDirection: "column", gap: 14, minWidth: 0 }}>
-                  {v.click ? (
-                    <ClickToPlay video={v.video} poster={v.poster} pos={v.pos} alt={item.aria} playLabel={item.play ?? item.aria} />
-                  ) : (
-                    <video src={v.video} poster={v.poster} controls playsInline preload="none" aria-label={item.aria} style={{ ...frame, background: "#27276D" }} />
-                  )}
+                  <ClickVideo video={v.video} poster={v.poster} pos={v.pos} alt={item.aria} playLabel={item.play ?? item.aria} />
                   {quote(item)}
                 </figure>
               );
@@ -147,7 +115,7 @@ const EntreprisesLabellisees = () => {
             <figure key={i} className="wcard" style={{ margin: 0, padding: 28, gap: 16, borderRadius: 24, display: "flex", flexDirection: "column" }}>
               <p className="it" style={{ margin: 0, fontSize: 18, lineHeight: 1.5, color: "#27276D" }}>{item.q}</p>
               <figcaption style={{ display: "flex", alignItems: "center", gap: 14, marginTop: "auto" }}>
-                <img src={`/v2/${WORD_PHOTOS[i].src}`} alt="" loading="lazy" style={{ width: 56, height: 56, borderRadius: "50%", objectFit: "cover", objectPosition: WORD_PHOTOS[i].pos, flex: "none" }} />
+                <img src={`/v2/${WORD_PHOTOS[i].src}`} alt="" loading="lazy" className="ava" style={{ width: 56, height: 56, borderRadius: "50%", objectFit: "cover", objectPosition: WORD_PHOTOS[i].pos, flex: "none" }} />
                 <span style={{ fontSize: 14.5, lineHeight: 1.4 }}>
                   <b style={{ color: "#27276D" }}>{item.name}</b>
                   <br />
