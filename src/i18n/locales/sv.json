@@ -865,7 +865,17 @@
             "d": "Index de l'égalité, loi Rixain (fransk lag om könskvotering i ledande befattningar), CSRD, EU-direktivet."
           }
         ],
-        "cta": "Jag vill bli Welbelliserad"
+        "cta": "Jag vill bli Welbelliserad",
+        "subs": [
+          "Kvinnor i ledande befattningar",
+          "Löneskillnader",
+          "Inkluderande kultur och förebyggande",
+          "Föräldraskap och flexibilitet"
+        ],
+        "support": {
+          "t": "Ett långsiktigt stöd",
+          "d": "Diagnos, handlingsplan och därefter 3 år av märkning och uppföljning."
+        }
       },
       "offers": {
         "st": "Våra erbjudanden",
@@ -1091,6 +1101,9 @@
         "p": "Benchmarken fastställer var du står inom de 4 pelarna. De företag och enheter som kommit längst kan sedan ansöka direkt om WEL-märkningen.",
         "btn1": "Boka 30 min samtal",
         "btn2": "Upptäck märkningen"
+      },
+      "quote": {
+        "q": "”Vi behöver ta ett steg tillbaka, för att få en blick utifrån, komma i gång och gå till handling i de här frågorna.”"
       }
     },
     "conseil": {
@@ -3136,6 +3149,311 @@
       "text": "Sidan du söker finns inte eller har flyttats.",
       "home": "Tillbaka till startsidan",
       "formations": "Se våra utbildningar"
+    },
+    "methodo": {
+      "st": "Metodik",
+      "h1": "En krävande metodik, <span class=\"it v\">anpassad efter dina prioriteringar</span>",
+      "lead": "Ett rigoröst och strukturerat arbetssätt i linje med franska och europeiska krav. Vi känner till HR-teamens prioriteringar och agenda: metodiken anpassar sig efter din organisation, inte tvärtom.",
+      "facts": [
+        {
+          "t": "En krävande referensram",
+          "d": "4 pelare, dokumenterade belägg"
+        },
+        {
+          "t": "En anpassad metodik",
+          "d": "efter din organisation och dina HR-prioriteringar"
+        },
+        {
+          "t": "Ett varaktigt stöd",
+          "d": "under märkningens 3 år"
+        }
+      ],
+      "btn1": "Testa min behörighet",
+      "btn2": "Boka 30 min samtal",
+      "pillars": {
+        "st": "Referensramen",
+        "h2": "De <span class=\"it v\">4 pelarna</span> i kärnan av WEL-metoden",
+        "p": "Fyra grundläggande dimensioner som täcker alla frågor om jämställdhet i arbetslivet.",
+        "items": [
+          {
+            "t": "Styrning",
+            "d": "Kvinnors representation i ledande chefsbefattningar, i ledningsgrupper (COMEX) och i styrelser."
+          },
+          {
+            "t": "Lika lön",
+            "d": "Analys av löneskillnader och av arbetet för lika lön."
+          },
+          {
+            "t": "Kampen mot sexism och trakasserier",
+            "d": "Utvärdering av de förebyggande åtgärderna och av den inkluderande kulturen."
+          },
+          {
+            "t": "Balans mellan privatliv och arbetsliv",
+            "d": "Policyer för flexibilitet, föräldraskap och välbefinnande på arbetet."
+          }
+        ]
+      },
+      "steps": {
+        "st": "Din märkning",
+        "h2": "Bli referensen <span class=\"it v\">i 3 steg</span>",
+        "p": "Märkningen tilldelas vid ett betyg på minst 80/100.",
+        "items": [
+          {
+            "week": "VECKA 1",
+            "t": "Diagnosen",
+            "items": [
+              "50 frågor om de 4 pelarna",
+              "Analys av dokumenterade belägg",
+              "Tidsåtgång: från 2 × ½ dag på plats"
+            ]
+          },
+          {
+            "week": "VECKA 6",
+            "t": "Märkningen",
+            "sub": "Leveranser som överlämnas, oavsett betyg:",
+            "items": [
+              "Benchmark",
+              "Handlingsplan med bakåtplanering och tillgång till WEL:s ekosystem",
+              "Guide till innovativa åtgärder",
+              "Stöd i att utforma och genomföra din accord égalité (företagsavtal om jämställdhet i arbetslivet)",
+              "WEL-märkningen, giltig i 3 år, vid ett betyg från 80/100"
+            ]
+          },
+          {
+            "week": "VECKA 8",
+            "t": "Arbetsgivarvarumärket",
+            "sub": "Dessutom, från 80/100:",
+            "items": [
+              "Videointervjuer med dina anställda och din ledning",
+              "Kommunikationskit: pressmeddelande, material för sociala medier och rätt att använda logotypen",
+              "PR på begäran",
+              "Tillgång till WEL-nätverkets evenemang och träffar"
+            ]
+          }
+        ]
+      },
+      "quotes": {
+        "st": "De har upplevt det",
+        "h2": "Märkningen, <span class=\"it v\">berättad av våra kunder</span>",
+        "items": [
+          {
+            "q": "”Den här märkningen var inte bara en handlingsplan: det var också ett helt ekosystem, ett stöd från A till Ö.”",
+            "name": "Annabelle Sadet",
+            "role": "HR-ansvarig, Mobiapps"
+          },
+          {
+            "q": "”Att driva ett initiativ med WEL gör att vi kan ta alla företagets anställda och alla våra partner till vittnen på kvaliteten i vårt arbete.”",
+            "name": "Stéphane Maisonneuve",
+            "role": "Vice vd, Valeuriad"
+          }
+        ]
+      },
+      "space": {
+        "st": "Det här får du",
+        "h2": "Ditt <span class=\"it v\">kundutrymme</span> online",
+        "p": "Överlämnas vid resultatpresentationen, för att styra ditt arbete under märkningens 3 år.",
+        "items": [
+          "Totalbetyg och resultat per pelare",
+          "Benchmark: din position jämfört med de certifierade företagen och din bransch",
+          "Handlingsplan som följs upp online",
+          "Guide till innovativa åtgärder",
+          "Dokument och kommunikationskit"
+        ],
+        "videoAria": "Animerad presentation av WEL:s kundutrymme",
+        "note": "Video · 36 s · Illustrativt exempel, fiktiva uppgifter."
+      },
+      "legal": {
+        "st": "Regelefterlevnad & trovärdighet",
+        "h": "En referensram i linje med <span class=\"it v\">lagkraven</span>",
+        "items": [
+          "I linje med fransk lag (Index Égalité, Frankrikes obligatoriska jämställdhetsindex; loi Rixain, fransk lag om könskvotering i ledande befattningar) och EU-direktiven",
+          "Endast företag som följer lagen kan certifieras",
+          "Kompletterar Index Égalité Professionnelle"
+        ]
+      },
+      "beyond": {
+        "st": "Bortom regelefterlevnaden",
+        "h": "Lyfta fram <span class=\"it\" style=\"color:#B9B4F5\">konkreta åtgärder</span>",
+        "p": "WEL lyfter fram företagens engagerade arbete, oavsett bransch och operativa förutsättningar, genom att erkänna de konkreta initiativ som har genomförts, även när vissa balanser är strukturellt svårare att uppnå."
+      },
+      "xavier": {
+        "alt": "Xavier Maire",
+        "q": "”Hos WEL finns ett genuint engagemang, bortom den enkla stämpeln.”",
+        "who": "<b style=\"color:#27276D\">Xavier Maire</b> · Grundare, Kanoma",
+        "link": "Se de certifierade företagen →"
+      },
+      "price": {
+        "st": "Priser",
+        "p": "Från <strong style=\"font-size:26px;color:#27276D\">4 900 € exkl. moms</strong>, anpassat efter organisationens storlek och diagnosens omfattning.",
+        "btn": "Beställ broschyren"
+      },
+      "cta": {
+        "h2": "Är din organisation redo för <span class=\"it\">WEL-märkningen</span>?",
+        "p": "Testa din behörighet på några minuter eller låt oss boka 30 minuters samtal.",
+        "btn1": "Testa min behörighet",
+        "btn2": "Boka 30 min samtal"
+      }
+    },
+    "labeled": {
+      "st": "WEL-märkningen i praktiken",
+      "h1": "De har gjort jämställdheten till <span class=\"it v\">verklighet</span>",
+      "lead": "De har mätt, strukturerat och utvecklat jämställdheten i arbetslivet i sin organisation. Upptäck företagen som har fått WEL-märkningen, och vad de säger om den.",
+      "videos": {
+        "st": "Kundröster på video",
+        "h2": "De berättar om sin <span class=\"it v\">märkning</span>",
+        "items": [
+          {
+            "aria": "Videovittnesmål från Clémentine Chevrier, Valeuriad",
+            "q": "”WEL-märkningen var för oss ett tillfälle att lyfta fram vårt engagemang, både internt och externt.”",
+            "name": "Clémentine Chevrier",
+            "role": "HR-ansvarig, Valeuriad"
+          },
+          {
+            "aria": "Videovittnesmål från Stéphane Maisonneuve, Valeuriad",
+            "play": "Spela upp videovittnesmålet från Stéphane Maisonneuve",
+            "q": "”Att driva ett initiativ med WEL gör att vi inte vilar på våra lagrar och att vi får en spegel av våra insatser.”",
+            "name": "Stéphane Maisonneuve",
+            "role": "Vice vd, Valeuriad"
+          },
+          {
+            "aria": "Videovittnesmål från Annabelle Sadet, Mobiapps",
+            "q": "”Den här märkningen var inte bara en handlingsplan: det var också ett helt ekosystem, ett stöd från A till Ö.”",
+            "name": "Annabelle Sadet",
+            "role": "HR-ansvarig, Mobiapps"
+          },
+          {
+            "aria": "Videovittnesmål från Xavier Maire, Kanoma",
+            "play": "Spela upp videovittnesmålet från Xavier Maire",
+            "q": "”Hos WEL finns ett genuint engagemang, bortom den enkla stämpeln.”",
+            "name": "Xavier Maire",
+            "role": "Grundare, Kanoma"
+          }
+        ]
+      },
+      "words": {
+        "st": "Röster från certifierade företag",
+        "h2": "Det här <span class=\"it v\">tar de med sig</span>",
+        "items": [
+          {
+            "q": "”Det är viktigt för mig att kunna ge tillbaka till kvinnor som bygger sin karriär, och att lyfta frågan om jämställdhet i arbetslivet till en strategisk nivå i företaget.”",
+            "name": "Clémentine Chevrier",
+            "role": "HR-ansvarig, Valeuriad"
+          },
+          {
+            "q": "”När Eugénie föreslog den här WEL-märkningen tvekade vi verkligen inte: det var verkligen ett tillfälle för oss att komma igång och få konkreta åtgärder på plats.”",
+            "name": "Annabelle Sadet",
+            "role": "HR-ansvarig, Mobiapps"
+          },
+          {
+            "q": "”WEL gör att vi kan försäkra oss om att våra initiativ och vårt sätt att arbeta inte urholkas med tiden.”",
+            "name": "Stéphane Maisonneuve",
+            "role": "Vice vd, Valeuriad"
+          },
+          {
+            "q": "”Vi uppskattade verkligen det stöd som ingår i märkningen: hos WEL finns ett genuint engagemang.”",
+            "name": "Cassandre Guillet",
+            "role": "HR-ansvarig, inkludering och mångfald, Kanoma"
+          },
+          {
+            "q": "”Tanken är inte bara att få en stämpel som säger att vi har en märkning, utan att kunna utvecklas tillsammans med hjälp av ett utifrånperspektiv.”",
+            "name": "Xavier Maire",
+            "role": "Grundare, Kanoma"
+          },
+          {
+            "q": "”Ett särskilt intressant och dynamiskt format, tack vare spelen och rollspelen som erbjöds. Man går därifrån med en tydlig bild av ämnet.”",
+            "name": "Nabila Hocquard",
+            "role": "Kommunikations- och marknadsansvarig, Mobiapps"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "Överlämning av WEL-certifikatet på La Cité des Congrès de Nantes",
+          "k": "ÖVERLÄMNING AV MÄRKNINGEN · LA CITÉ DES CONGRÈS DE NANTES",
+          "q": "”Stödet från WEL-märkningens team gjorde att vi på rekordtid fick en diagnos och en handlingsplan som var helt anpassade till vår organisation.”",
+          "name": "Arnaud Guibret",
+          "role": "HR-ansvarig, La Cité des Congrès de Nantes"
+        },
+        {
+          "alt": "Prolasers team",
+          "k": "PROLASER · INDUSTRI",
+          "q": "”WEL förenar expertis, pedagogik och lyhördhet för att effektivt driva vårt projekt framåt. Ett samarbete av hög kvalitet som vi rekommenderar.”",
+          "name": "Jean-Marc Aubineau",
+          "role": "Vd och grundare, Prolaser"
+        }
+      ],
+      "list": {
+        "st": "De certifierade företagen",
+        "h2": "De bär <span class=\"it v\">WEL-märkningen</span>",
+        "badge": "WEL-certifierat",
+        "items": [
+          {
+            "name": "La Cité des Congrès de Nantes",
+            "sector": "· Evenemang",
+            "d": "En strukturerad handlingsplan för att stärka jämställdheten mellan kvinnor och män på alla nivåer i organisationen."
+          },
+          {
+            "name": "Mobiapps",
+            "sector": "· Teknik",
+            "d": "HR-praxis utvärderad och förbättrad enligt de fyra pelarna i WEL:s referensram."
+          },
+          {
+            "name": "Kanoma",
+            "sector": "· Rådgivning & data",
+            "d": "Ett mätbart arbetssätt för jämställdhet i arbetslivet, från diagnos till handlingsplan."
+          },
+          {
+            "name": "Exponantes Le Parc",
+            "sector": "· Evenemang",
+            "d": "Jämställdhet i arbetslivet integrerad i kärnan av hur team och karriärer leds."
+          },
+          {
+            "name": "Prolaser",
+            "sector": "· Industri",
+            "d": "Ett konkret engagemang för en högre andel kvinnor och för utvecklingen av yrkesbanorna."
+          },
+          {
+            "name": "Valeuriad",
+            "sector": "· Rådgivning",
+            "d": "Certifierad praxis för att mäta och lyfta fram jämställdheten mellan kvinnor och män i vardagen."
+          }
+        ]
+      },
+      "cta": {
+        "h2": "Anslut dig till företagen som driver <span class=\"it\">jämställdheten i arbetslivet</span> framåt.",
+        "p": "Testa din behörighet på några minuter eller prata med oss om ditt arbete.",
+        "btn1": "Jag vill bli Welbelliserad",
+        "btn2": "Testa min behörighet"
+      }
+    },
+    "contact": {
+      "role": "Vd för WEL",
+      "quote": "”Det är inte könet som ska avgöra möjligheterna, utan talangen. Vår roll är att strukturera villkoren så att detta löfte blir verklighet.”",
+      "elig": {
+        "t": "Ännu inte säker på din behörighet?",
+        "p": "Gör testet på några minuter innan du skriver till oss.",
+        "btn": "Testa min behörighet"
+      }
+    },
+    "elig": {
+      "st": "Behörighetstest",
+      "steps": [
+        "Företag",
+        "Frågeformulär",
+        "Kontakt"
+      ],
+      "stepOf": "STEG {{n}} AV {{total}}",
+      "errors": {
+        "companyName": "Vänligen ange företagets namn",
+        "employeeCount": "Vänligen ange antalet anställda",
+        "conventionCollective": "Vänligen ange ert kollektivavtal",
+        "contactEmail": "Vänligen ange en giltig e-postadress"
+      }
+    },
+    "legal": {
+      "st": "Juridisk information",
+      "h1": "Juridisk information – <span class=\"it v\">Women Equity Label</span>",
+      "body": "<p><strong>Webbplats:</strong> <a class=\"w2-a\" href=\"https://womenequitylabel.fr\" target=\"_blank\" rel=\"noopener noreferrer\">https://womenequitylabel.fr</a><br><strong>Företagsnamn:</strong> Women Equity Label<br><strong>Bolagsform:</strong> SASU (Société par actions simplifiée unipersonnelle, förenklat aktiebolag med en enda ägare enligt fransk rätt)<br><strong>SIREN:</strong> 992783894<br><strong>Ansvarig utgivare:</strong> Eugénie Druart</p>\n<h2>Webbhotell</h2><p>Webbplatsen driftas av Lovable Labs Incorporated, 1111B S Governors Ave, Dover, Delaware, USA – lovable.dev</p>\n<h2>1. Webbplatsens syfte</h2><p>Webbplatsen Women Equity Label syftar till att informera om märkningen, dess metodik, dess tjänster och företagens åtaganden för jämställdhet mellan kvinnor och män i arbetslivet.</p><p>Informationen som publiceras på webbplatsen tillhandahålls i informationssyfte och kan när som helst uppdateras eller ändras.</p>\n<h2>2. Immateriella rättigheter</h2><p>Allt innehåll på webbplatsen (texter, bilder, logotyper, videor, ikoner, layout osv.) skyddas av immaterialrätten. Om inget annat anges tillhör det uteslutande Women Equity Label.</p><p>All återgivning, spridning, ändring eller bearbetning, helt eller delvis, av något av webbplatsens innehåll utan föregående skriftligt tillstånd är strängt förbjuden.</p>\n<h2>3. Skydd av personuppgifter</h2><p>Webbplatsen följer den allmänna dataskyddsförordningen (GDPR – förordning (EU) 2016/679).</p><h3>Insamlade uppgifter</h3><p>Webbplatsen kan samla in personuppgifter via kontakt- eller anmälningsformulären (namn, e-post, företag, befattning osv.).</p><h3>Behandlingens ändamål</h3><p>Personuppgifterna behandlas enbart för att besvara kontaktförfrågningar, hantera anmälningar eller informera om Women Equity Labels tjänster.</p><h3>Lagringstid</h3><p>Personuppgifterna sparas endast så länge som krävs för det ändamål de samlades in för.</p><h3>Användarnas rättigheter</h3><p>I enlighet med GDPR har användarna rätt till tillgång, rättelse, radering och begränsning av behandlingen av sina personuppgifter.</p><p>Användare som anser att deras rättigheter inte respekteras kan lämna in ett klagomål till CNIL (Commission nationale de l'informatique et des libertés, den franska dataskyddsmyndigheten – <a class=\"w2-a\" href=\"https://www.cnil.fr\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.cnil.fr</a>).</p>\n<h2>4. Cookies</h2><p>Webbplatsen kan använda cookies för statistik, funktion eller besöksmätning. Användarna kan ställa in sin webbläsare så att den nekar cookies eller varnar när en cookie placeras.</p><p>Inga personuppgifter lämnas ut till tredje part utan samtycke.</p>\n<h2>5. Ansvar</h2><p>Women Equity Label strävar efter att tillhandahålla korrekt och aktuell information. Bolaget kan dock inte garantera att all information på webbplatsen är fri från fel, utelämnanden eller felaktigheter.</p><p>Bolaget kan inte hållas ansvarigt för:</p><ul><li>tillfälliga avbrott i åtkomsten till webbplatsen,</li><li>indirekta skador till följd av användningen av webbplatsen eller dess innehåll,</li><li>eller externa länkar som leder till tredje parts webbplatser.</li></ul>\n<h2>6. Externa länkar</h2><p>Webbplatsen kan innehålla hyperlänkar till externa webbplatser. Women Equity Label kan inte hållas ansvarigt för innehållet, integritetspolicyerna eller praxisen på dessa tredjepartswebbplatser.</p>\n<h2>7. Tillämplig lag</h2><p>Denna juridiska information regleras av fransk rätt. Alla tvister som rör användningen av webbplatsen ska avgöras av franska domstolar, i enlighet med tillämpliga processregler.</p>\n<h2>8. Kontakt</h2><p>För frågor eller förfrågningar om denna webbplats, kontakta:</p><p><strong>Eugénie Druart</strong> – Women Equity Label</p>"
     }
   }
 }

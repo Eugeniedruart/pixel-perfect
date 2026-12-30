@@ -92,9 +92,9 @@ export const routeDefinitions: RouteDefinition[] = [
           "4 Säulen, 3 Schritte und 3 Jahre Begleitung: eine anspruchsvolle Methodik, abgestimmt auf HR-Prioritäten, für die berufliche Gleichstellung.",
       },
       sv: {
-        title: "Märkningens metod | WEL – Women Equity Label",
+        title: "Metodik för jämställdhetsmärkningen | WEL",
         description:
-          "Upptäck WEL:s metod: kartläggning, analys, certifiering och handlingsplan för att utveckla jämställdheten i arbetslivet.",
+          "4 pelare, 3 steg och 3 års stöd: en krävande metodik, anpassad efter HR-prioriteringarna, för jämställdhet i arbetslivet.",
       },
     },
   },
@@ -122,9 +122,9 @@ export const routeDefinitions: RouteDefinition[] = [
           "Ist Ihr Unternehmen bereit für das WEL-Label? Beantworten Sie einige Fragen zu den 4 Säulen und erhalten Sie einen ersten Eignungsbericht.",
       },
       sv: {
-        title: "Testa er behörighet | WEL – Women Equity Label",
+        title: "Behörighetstest för jämställdhetsmärkningen | WEL",
         description:
-          "Kontrollera på några minuter om er organisation är behörig för WEL-märkningen för jämställdhet i arbetslivet.",
+          "Är ditt företag redo för WEL-märkningen? Svara på några frågor om de 4 pelarna och få en första behörighetsrapport.",
       },
     },
   },
@@ -152,9 +152,9 @@ export const routeDefinitions: RouteDefinition[] = [
           "Valeuriad, Mobiapps, Kanoma, La Cité des Congrès de Nantes, Prolaser, Exponantes: die WEL-zertifizierten Unternehmen und ihre Video-Erfahrungsberichte.",
       },
       sv: {
-        title: "WEL-certifierade företag – Women Equity Label",
+        title: "WEL-certifierade företag – jämställdhet | WEL",
         description:
-          "Upptäck de WEL-certifierade företagen: organisationer som mäter, strukturerar och utvecklar jämställdheten i arbetslivet.",
+          "Valeuriad, Mobiapps, Kanoma, La Cité des Congrès de Nantes, Prolaser, Exponantes: upptäck de WEL-certifierade företagen och deras videovittnesmål.",
       },
     },
   },
@@ -182,9 +182,9 @@ export const routeDefinitions: RouteDefinition[] = [
           "Ein Zertifizierungs-, Schulungs- oder Vortragsprojekt zur Gleichstellung von Frauen und Männern? Schreiben Sie uns, unser Team meldet sich rasch.",
       },
       sv: {
-        title: "Kontakt | WEL – Women Equity Label",
+        title: "Kontakt – märkning för jämställdhet i arbetslivet | WEL",
         description:
-          "Prata med WEL-teamet om certifiering och stöd för jämställdhet i arbetslivet.",
+          "Ett projekt för märkning, utbildning eller föreläsning om jämställdhet mellan kvinnor och män? Skriv till oss, så återkommer vårt team snabbt.",
       },
     },
   },
@@ -212,9 +212,9 @@ export const routeDefinitions: RouteDefinition[] = [
           "Impressum der Website Women Equity Label: Herausgeber, Hosting, geistiges Eigentum, personenbezogene Daten, Cookies und anwendbares Recht.",
       },
       sv: {
-        title: "Juridisk information | WEL – Women Equity Label",
+        title: "Juridisk information | WEL",
         description:
-          "Juridisk information för womenequitylabel.fr: utgivare, webbhotell, immateriella rättigheter och kontakt för WEL.",
+          "Juridisk information för webbplatsen Women Equity Label: utgivare, webbhotell, immateriella rättigheter, personuppgifter, cookies och tillämplig lag.",
       },
     },
   },
