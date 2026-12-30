@@ -72,7 +72,7 @@
     "eyebrow": "Diagnosen i 4 pelare",
     "title1": "En",
     "title2": "skräddarsydd diagnos",
-    "intro": "En <strong>diagnos strukturerad kring 4 pelare</strong>, analyserad av våra experter för att förankra ert engagemang i en hållbar utveckling.",
+    "intro": "En <strong>diagnos strukturerad kring 4 pelare</strong>, analyserad av våra experter för att förankra ditt engagemang i en hållbar utveckling.",
     "pillars": [
       {
         "title": "Styrning",
@@ -96,7 +96,7 @@
     "eyebrow": "Vår process",
     "title1": "En objektiv",
     "title2": "metod",
-    "subtitle": "Ett noggrant tillvägagångssätt anpassat till er storlek och bransch.",
+    "subtitle": "Ett noggrant tillvägagångssätt anpassat till din storlek och bransch.",
     "steps": [
       {
         "title": "Diagnos",
@@ -104,7 +104,7 @@
       },
       {
         "title": "Analys",
-        "description": "Noggrann granskning av era svar."
+        "description": "Noggrann granskning av dina svar."
       },
       {
         "title": "Märkning",
@@ -112,7 +112,7 @@
       },
       {
         "title": "Handlingsplan",
-        "description": "En färdplan med en konkret 5-års retroplanering anpassad till era utmaningar."
+        "description": "En färdplan med en konkret 5-års retroplanering anpassad till dina utmaningar."
       }
     ]
   },
@@ -120,10 +120,10 @@
     "eyebrow": "Våra lösningar",
     "title1": "Skräddarsydda",
     "title2": "lösningar",
-    "subtitle": "Anpassade till er mognadsnivå inom jämställdhet K/M.",
+    "subtitle": "Anpassade till din mognadsnivå inom jämställdhet K/M.",
     "labellisation": {
       "title": "Märkning",
-      "desc": "Diagnos, utvärdering och certifiering av era metoder inom yrkesmässig jämställdhet."
+      "desc": "Diagnos, utvärdering och certifiering av dina metoder inom yrkesmässig jämställdhet."
     },
     "conseil": {
       "title": "Rådgivning",
@@ -133,8 +133,8 @@
   },
   "cta": {
     "quote": "WEL, den första etiketten för att kön inte längre ska påverka<br/>yrkeskarriärer.",
-    "title": "Redo att få er märkning?",
-    "desc": "Utvärdera era metoder, identifiera era hävstänger och få en erkänd märkning.",
+    "title": "Redo att få din märkning?",
+    "desc": "Utvärdera dina metoder, identifiera dina hävstänger och få en erkänd märkning.",
     "footer": "Diagnos · Stöd · Hållbar strategi"
   },
   "faq": {
@@ -143,11 +143,11 @@
     "items": [
       {
         "q": "Har jag rätt att använda logotypen?",
-        "a": "Ja, när ni är certifierade får ni rätt att använda WEL-logotypen i er kommunikation enligt villkoren i ert märkningsavtal."
+        "a": "Ja, när du är certifierad får du rätt att använda WEL-logotypen i din kommunikation enligt villkoren i ditt märkningsavtal."
       },
       {
         "q": "Vilka dokument måste jag tillhandahålla?",
-        "a": "De nödvändiga dokumenten beror på företagets storlek och bransch. Vårt team vägleder er i varje steg."
+        "a": "De nödvändiga dokumenten beror på företagets storlek och bransch. Vårt team vägleder dig i varje steg."
       },
       {
         "q": "Hur garanterar ni sekretessen?",
@@ -183,8 +183,8 @@
         "href": "/eligibilite"
       }
     ],
-    "ctaTitle": "Redo att få er WEL-märkning?",
-    "ctaDesc": "Utvärdera era metoder och få en erkänd märkning.",
+    "ctaTitle": "Redo att få din WEL-märkning?",
+    "ctaDesc": "Utvärdera dina metoder och få en erkänd märkning.",
     "ctaButton": "Jag vill bli Welbelliserad",
     "legal": {
       "contact": "Kontakt",
@@ -196,7 +196,7 @@
   "contact": {
     "back": "Tillbaka till startsidan",
     "title1": "Låt oss tala",
-    "title2": "om era projekt",
+    "title2": "om dina projekt",
     "subtitle": "Fyll i formuläret nedan så återkommer vårt team snabbt.",
     "firstName": "Förnamn",
     "firstNamePh": "Ditt förnamn",
@@ -207,7 +207,7 @@
     "email": "Yrkesmässig e-post",
     "emailPh": "du@foretag.com",
     "message": "Meddelande",
-    "messagePh": "Beskriv ert projekt eller ställ frågor till oss...",
+    "messagePh": "Beskriv ditt projekt eller ställ frågor till oss...",
     "submit": "Skicka min förfrågan",
     "submitting": "Skickar...",
     "errorTitle": "Fel",
@@ -215,7 +215,7 @@
     "errorEmail": "Vänligen ange en giltig e-postadress.",
     "errorGeneric": "Ett fel har uppstått. Försök igen.",
     "successTitle": "Tack!",
-    "successDesc": "Er förfrågan har skickats. Vi återkommer snabbt."
+    "successDesc": "Din förfrågan har skickats. Vi återkommer snabbt."
   },
   "methodologie": {
     "eyebrow": "Metodik",
@@ -287,7 +287,7 @@
       {
         "num": "02",
         "title": "Diagnos på plats",
-        "desc": "WEL-teamens insats i er organisation för en strukturerad diagnos."
+        "desc": "WEL-teamens insats i din organisation för en strukturerad diagnos."
       },
       {
         "num": "03",
@@ -316,11 +316,11 @@
     "impacts": [
       {
         "title": "Icke-finansiell värdering",
-        "desc": "Strukturera och objektivisera era ESG-åtaganden."
+        "desc": "Strukturera och objektivisera dina ESG-åtaganden."
       },
       {
         "title": "Stärkt ESG-strategi",
-        "desc": "Integrera yrkesmässig jämställdhet i er hållbarhetsrapportering."
+        "desc": "Integrera yrkesmässig jämställdhet i din hållbarhetsrapportering."
       },
       {
         "title": "Fördel vid upphandlingar",
@@ -330,23 +330,23 @@
     "resultsEyebrow": "Leveranser",
     "resultsTitle1": "Konkreta",
     "resultsTitle2": "resultat",
-    "resultsSubtitle": "Vid processens slut får ni operativa leveranser för att strukturera och värdera ert engagemang.",
+    "resultsSubtitle": "Vid processens slut får du operativa leveranser för att strukturera och värdera ditt engagemang.",
     "results": [
       {
         "title": "Personlig handlingsplan",
-        "desc": "En strukturerad, prioriterad plan anpassad till era utmaningar, med konkreta åtgärder och tidsplan för att gå framåt effektivt."
+        "desc": "En strukturerad, prioriterad plan anpassad till dina utmaningar, med konkreta åtgärder och tidsplan för att gå framåt effektivt."
       },
       {
         "title": "Rapport med icke-finansiella indikatorer",
-        "desc": "En tydlig sammanfattning av er prestation inom yrkesmässig jämställdhet, för att styra er strategi och värdera era åtaganden."
+        "desc": "En tydlig sammanfattning av din prestation inom yrkesmässig jämställdhet, för att styra din strategi och värdera dina åtaganden."
       },
       {
         "title": "Kommunikationskit",
-        "desc": "Nyckelelement för att värdera er process internt och externt, i linje med er positionering."
+        "desc": "Nyckelelement för att värdera din process internt och externt, i linje med din positionering."
       },
       {
         "title": "Partnerekosystem",
-        "desc": "Tillgång till engagerade aktörer (utbildning, stöd, medvetandegörande) för att konkret genomföra era åtgärder."
+        "desc": "Tillgång till engagerade aktörer (utbildning, stöd, medvetandegörande) för att konkret genomföra dina åtgärder."
       }
     ],
     "pricingEyebrow": "Prissättning",
@@ -365,12 +365,12 @@
     "labelTitle1": "WEL-",
     "labelTitle2": "märkningen",
     "labelTagline": "En hävstång för transformation.",
-    "labelIntro": "Utvärdera era metoder. Erkänna era åtaganden. Förankra er i en hållbar utvecklingsbana.",
+    "labelIntro": "Utvärdera dina metoder. Erkänna dina åtaganden. Förankra dig i en hållbar utvecklingsbana.",
     "labelBullets": [
       "Strukturerad diagnos, 4 konkreta pelare",
       "Mätbara kriterier, inte deklarativa",
       "Erkännande som värderar handling",
-      "Tillgång för era upphandlingar och ESG"
+      "Tillgång för dina upphandlingar och ESG"
     ],
     "labelCta": "Upptäck metodiken",
     "labelTimelineEyebrow": "Processen",
@@ -390,7 +390,7 @@
       {
         "week": "Vecka 8",
         "title": "Arbetsgivarvarumärke",
-        "desc": "Kommunikationskit, intervjuer och synliggörande av ert engagemang."
+        "desc": "Kommunikationskit, intervjuer och synliggörande av ditt engagemang."
       }
     ],
     "labelAccess": "WEL-märkning och tillgång till ekosystemet gäller i 3 år",
@@ -442,7 +442,7 @@
       "Deltagande workshop — halvdag",
       "Chefsutbildning — halvdag"
     ],
-    "trainingCustom": "Varje format anpassas efter era utmaningar.",
+    "trainingCustom": "Varje format anpassas efter dina utmaningar.",
     "trainingBudgetTitle": "En delad budget",
     "trainingBudgetText": "Utbildningsbudgeten kan bäras av HR, CSR, Kommunikation eller Affärsutveckling.",
     "trainingTestimonialQuote": "Jag fick möjlighet att delta i heldagsutbildningen om trakasserier och sexism på arbetsplatsen och är mycket positiv. Insatsen var särskilt intressant och dynamisk, inte minst tack vare de olika spelen och övningarna. Efter dagen lämnar man med en mycket tydlig bild och god kunskap om ämnet.",
@@ -465,7 +465,7 @@
     "missionsTitle1": "Rådgivnings-",
     "missionsTitle2": "uppdrag",
     "missionsTagline": "Förvandla avsikter till handlingar.",
-    "missionsIntro": "Strategi, diagnoser, handlingsplaner, kommunikation – vi stödjer er i varje steg.",
+    "missionsIntro": "Strategi, diagnoser, handlingsplaner, kommunikation – vi stödjer dig i varje steg.",
     "missionsTags": [
       "Strategi",
       "Efterlevnad",
@@ -499,15 +499,15 @@
     "approche": [
       {
         "title": "På fältet",
-        "text": "Ingen frånkopplad teori. Vi kommer till er, vi lyssnar, vi observerar."
+        "text": "Ingen frånkopplad teori. Vi kommer till dig, vi lyssnar, vi observerar."
       },
       {
-        "title": "Med era team",
+        "title": "Med dina team",
         "text": "Vi arbetar med dem som driver företaget, nära fältet."
       },
       {
-        "title": "I er takt",
-        "text": "Varje företag är annorlunda. Vårt tillvägagångssätt anpassas till er verklighet."
+        "title": "I din takt",
+        "text": "Varje företag är annorlunda. Vårt tillvägagångssätt anpassas till din verklighet."
       },
       {
         "title": "För konkreta resultat",
@@ -515,20 +515,20 @@
       }
     ],
     "ctaEyebrow": "Låt oss prata",
-    "ctaTitle1": "Låt oss diskutera er",
+    "ctaTitle1": "Låt oss diskutera din",
     "ctaTitle2": "process",
-    "ctaSubtitle": "Varje organisation är unik. Låt oss diskutera era utmaningar.",
+    "ctaSubtitle": "Varje organisation är unik. Låt oss diskutera dina utmaningar.",
     "ctaButton": "Kontakta oss",
-    "labelBudgetNote": "Märkningen kan finansieras via era budgetar för kommunikation, CSR eller arbetsgivarvarumärke."
+    "labelBudgetNote": "Märkningen kan finansieras via dina budgetar för kommunikation, CSR eller arbetsgivarvarumärke."
   },
   "eligibilite": {
-    "headerTitle1": "Testa er",
+    "headerTitle1": "Testa din",
     "headerTitle2": "behörighet",
     "headerExit": "Avsluta",
     "stepLabel": "Steg",
-    "siretTitle1": "Berätta för oss om ert",
+    "siretTitle1": "Berätta för oss om ditt",
     "siretTitle2": "företag",
-    "siretSubtitle": "Denna information hjälper oss att bedöma er behörighet",
+    "siretSubtitle": "Denna information hjälper oss att bedöma din behörighet",
     "companyName": "Företagets namn",
     "companyNamePh": "T.ex.: Dupont & Associés",
     "employeeCount": "Antal anställda",
@@ -537,10 +537,10 @@
     "conventionPh": "T.ex.: Nationellt kollektivavtal för metallindustrin",
     "qTitle1": "WEL",
     "qTitle2": "behörighetstest",
-    "qSubtitle": "Utvärdera er mognadsnivå på några minuter och identifiera era utvecklingsområden.",
+    "qSubtitle": "Utvärdera din mognadsnivå på några minuter och identifiera dina utvecklingsområden.",
     "pillarLabel": "Pelare",
     "answerRequired": "Vänligen besvara denna fråga",
-    "engagementQuestion": "Är ni redo att strukturera en process under de kommande 12 månaderna?",
+    "engagementQuestion": "Är du redo att strukturera en process under de kommande 12 månaderna?",
     "yesNo": {
       "oui": "Ja",
       "non": "Nej",
@@ -560,28 +560,28 @@
     "pillars": [
       {
         "title": "Löneskillnad",
-        "q1": "Har ni mätt löneskillnaden mellan kvinnor och män?",
+        "q1": "Har du mätt löneskillnaden mellan kvinnor och män?",
         "q2": "Har åtgärder vidtagits för att minska den?"
       },
       {
         "title": "Styrning",
-        "q1": "Hur stor är andelen kvinnor i era ledande organ?",
-        "q2": "Har ni definierade mångfaldsmål?"
+        "q1": "Hur stor är andelen kvinnor i dina ledande organ?",
+        "q2": "Har du definierade mångfaldsmål?"
       },
       {
         "title": "Förebyggande & kultur",
-        "q1": "Har ni infört åtgärder för att förebygga sexism / sexuellt våld?",
+        "q1": "Har du infört åtgärder för att förebygga sexism / sexuellt våld?",
         "q2": "Är medarbetarna utbildade i dessa ämnen?"
       },
       {
         "title": "Balans & arbetsvillkor",
-        "q1": "Erbjuder ni åtgärder som främjar balans mellan arbete och privatliv?",
-        "q2": "Har ni specifika policyer (återgång efter mammaledighet, pappaledighet osv.)?"
+        "q1": "Erbjuder du åtgärder som främjar balans mellan arbete och privatliv?",
+        "q2": "Har du specifika policyer (återgång efter mammaledighet, pappaledighet osv.)?"
       }
     ],
     "contactTitle1": "Det är snart",
     "contactTitle2": "klart!",
-    "contactSubtitle": "Ange en kontakt så ni får en första behörighetsrapport",
+    "contactSubtitle": "Ange en kontakt så du får en första behörighetsrapport",
     "contactNom": "Efternamn",
     "contactNomPh": "Ditt efternamn",
     "contactPrenom": "Förnamn",
@@ -592,17 +592,17 @@
     "contactFonctionPh": "Din funktion",
     "previous": "Föregående",
     "next": "Nästa",
-    "submit": "Upptäck er behörighet",
+    "submit": "Upptäck din behörighet",
     "errorToast": "Ett fel uppstod vid sändningen.",
     "errorTitle": "Fel",
     "result": {
       "title1": "Tack, vi har tagit emot",
-      "title2": "ert",
+      "title2": "ditt",
       "title3": "behörighetstest!",
-      "intro": "Våra team analyserar för närvarande era svar och återkommer snabbt med anpassade rekommendationer.",
+      "intro": "Våra team analyserar för närvarande dina svar och återkommer snabbt med anpassade rekommendationer.",
       "cta": "Jag vill bli Welbelliserad",
       "back": "Tillbaka till startsidan",
-      "contactEyebrow": "Er personliga WEL-kontakt",
+      "contactEyebrow": "Din personliga WEL-kontakt",
       "contactQuote": "Det är inte könet som ska bestämma möjligheterna, utan talangen.<br/>Vår roll är att strukturera villkoren så att detta löfte blir verklighet.",
       "contactName": "Eugénie Druart",
       "contactRole": "Vd för WEL",
@@ -927,7 +927,7 @@
           },
           {
             "q": "Vad kostar märkningen?",
-            "a": "Från 4 900 € HT (exkl. moms). Priset beror sedan på antalet anställda och omfattningen: vi tar fram ett skräddarsytt förslag till dig."
+            "a": "Från 4 900 € exkl. moms. Priset beror sedan på antalet anställda och omfattningen: vi tar fram ett skräddarsytt förslag till dig."
           },
           {
             "q": "Hur länge gäller märkningen?",
@@ -3446,7 +3446,7 @@
       "errors": {
         "companyName": "Vänligen ange företagets namn",
         "employeeCount": "Vänligen ange antalet anställda",
-        "conventionCollective": "Vänligen ange ert kollektivavtal",
+        "conventionCollective": "Vänligen ange ditt kollektivavtal",
         "contactEmail": "Vänligen ange en giltig e-postadress"
       }
     },
