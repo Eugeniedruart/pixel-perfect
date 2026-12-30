@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 const PILLAR_COLORS = ["#5F5FD3", "#1A9E8F", "#D99A00", "#D9578A"];
-const QUOTE_PHOTOS = ["35d82c472928f2c8f3ceca38c156af9f.jpg", "8fef177db370e89134897c8422012485.jpg"];
+const QUOTE_PHOTOS = ["35d82c472928f2c8f3ceca38c156af9f.jpg", "stephane-maisonneuve.jpg"];
 const STEP_STYLES = [
   { bg: "#F3F0FD", fg: "#363232", title: "#27276D", week: "#4141B5", sub: "#27276D", check: "#4141B5", numBg: "#FFFFFF", numFg: "#27276D" },
   { bg: "#EAE6FC", fg: "#363232", title: "#27276D", week: "#4141B5", sub: "#27276D", check: "#4141B5", numBg: "#FFFFFF", numFg: "#27276D" },

@@ -21,7 +21,7 @@ const TESTIMONIAL_IMAGES = [
   { src: "280ec9ffc7d6ede15e37d36f8251d67d.jpg", pos: "center 30%" },
   { src: "01f1c84da2af8b18952bd8d977b3fae9.jpg", pos: "center 25%" },
   { src: "d52f1719cf7863d24aeebe765f261602.jpg", pos: "center 25%" },
-  { src: "8fef177db370e89134897c8422012485.jpg", pos: "center 30%" },
+  { src: "stephane-maisonneuve.jpg", pos: "center 30%" },
   { src: "c6039c3906d9c9e3bf27c831b1d8e8c4.jpg", pos: "center center" },
   { src: "c818f70e9225dcc420745de837c3df19.jpg", pos: "center 60%" },
   { src: "35d82c472928f2c8f3ceca38c156af9f.jpg", pos: "center center" },

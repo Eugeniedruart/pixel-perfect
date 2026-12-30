@@ -16,7 +16,7 @@ const LOGOS = [
 /** Mur de vidéos, dans l'ordre de la maquette. `click` : photo remplacée par la vidéo au clic. */
 const VIDEOS: { video: string; poster: string; click?: boolean; pos?: string }[] = [
   { video: "/v2/7092ed935859f1087cc92e9674b5e354.mp4", poster: "/v2/6a1a1ba0cf655a9b05afce9b9f4cc5cf.jpg" },
-  { video: "/v2/31ac5b5b6ac2f940c9c28dd366d99f1f.mp4", poster: "/v2/8fef177db370e89134897c8422012485.jpg", click: true, pos: "center 30%" },
+  { video: "/v2/31ac5b5b6ac2f940c9c28dd366d99f1f.mp4", poster: "/v2/stephane-maisonneuve.jpg", click: true, pos: "center 8%" },
   { video: "/v2/4121b0c137795d0207dc5c77be4ef338.mp4", poster: "/v2/3fa35594fde30bc65f0df7d2a8147a7a.jpg" },
   { video: kanomaVideo.url, poster: "/v2/eff59aa59a0828646e0f21113c0a70b6.jpg", click: true },
 ];
@@ -24,7 +24,7 @@ const VIDEOS: { video: string; poster: string; click?: boolean; pos?: string }[]
 const WORD_PHOTOS = [
   { src: "280ec9ffc7d6ede15e37d36f8251d67d.jpg", pos: "center 30%" },
   { src: "35d82c472928f2c8f3ceca38c156af9f.jpg", pos: "center 30%" },
-  { src: "8fef177db370e89134897c8422012485.jpg", pos: "center 30%" },
+  { src: "stephane-maisonneuve.jpg", pos: "center 30%" },
   { src: "d52f1719cf7863d24aeebe765f261602.jpg", pos: "center 30%" },
   { src: "01f1c84da2af8b18952bd8d977b3fae9.jpg", pos: "center 25%" },
   { src: "c6039c3906d9c9e3bf27c831b1d8e8c4.jpg", pos: "center 30%" },
