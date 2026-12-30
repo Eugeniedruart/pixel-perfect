@@ -1,11 +1,6 @@
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Label } from "@/components/ui/label";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { supabase } from "@/integrations/supabase/client";
@@ -69,52 +64,67 @@ const Contact = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="w2 w2-page p40">
       <Header />
-      <section className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-20">
-        <Link to="/" className="inline-flex items-center gap-2 text-xs sm:text-sm text-muted-foreground hover:text-foreground mb-6 md:mb-8">
-          <ArrowLeft className="h-4 w-4" /> {t("contact.back")}
-        </Link>
 
-        <h1 className="text-2xl sm:text-4xl font-bold text-foreground mb-2">
-          {t("contact.title1")} <span className="font-serif-display italic font-normal">{t("contact.title2")}</span>
+      <section className="w2-sec" style={{ padding: "48px 24px 24px", display: "flex", flexDirection: "column", gap: 20, alignItems: "center", textAlign: "center" }}>
+        <div className="st">{t("nav.contact")}</div>
+        <h1 className="h1p" style={{ fontSize: 60, maxWidth: 900 }}>
+          {t("contact.title1")} <span className="it v">{t("contact.title2")}</span>
         </h1>
-        <p className="text-xs sm:text-base text-muted-foreground mb-6 md:mb-10">
-          {t("contact.subtitle")}
-        </p>
-
-        <form className="space-y-4 md:space-y-6" onSubmit={handleSubmit}>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div className="space-y-2">
-              <Label htmlFor="firstName" className="text-xs md:text-sm">{t("contact.firstName")}</Label>
-              <Input id="firstName" name="firstName" placeholder={t("contact.firstNamePh")} required maxLength={200} className="h-10 md:h-11 text-sm" />
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="lastName" className="text-xs md:text-sm">{t("contact.lastName")}</Label>
-              <Input id="lastName" name="lastName" placeholder={t("contact.lastNamePh")} required maxLength={200} className="h-10 md:h-11 text-sm" />
-            </div>
-          </div>
-
-          <div className="space-y-2">
-            <Label htmlFor="company" className="text-xs md:text-sm">{t("contact.company")}</Label>
-            <Input id="company" name="company" placeholder={t("contact.companyPh")} maxLength={300} className="h-10 md:h-11 text-sm" />
-          </div>
-
-          <div className="space-y-2">
-            <Label htmlFor="email" className="text-xs md:text-sm">{t("contact.email")}</Label>
-            <Input id="email" name="email" type="email" placeholder={t("contact.emailPh")} required maxLength={320} className="h-10 md:h-11 text-sm" />
-          </div>
-
-          <div className="space-y-2">
-            <Label htmlFor="message" className="text-xs md:text-sm">{t("contact.message")}</Label>
-            <Textarea id="message" name="message" placeholder={t("contact.messagePh")} rows={4} maxLength={5000} className="text-sm" />
-          </div>
-
-          <Button type="submit" size="lg" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 h-11 md:h-12" disabled={loading}>
-            {loading ? t("contact.submitting") : t("contact.submit")}
-          </Button>
-        </form>
+        <p className="lead" style={{ maxWidth: 760 }}>{t("contact.subtitle")}</p>
       </section>
+
+      <section className="w2-sec" style={{ padding: "32px 24px 72px", display: "flex", flexWrap: "wrap", gap: 28, alignItems: "flex-start" }}>
+        <form className="wcard pad48" onSubmit={handleSubmit} style={{ borderRadius: 24, padding: 40, display: "flex", flexDirection: "column", gap: 18, flex: "1 1 520px", minWidth: 0, boxSizing: "border-box" }}>
+          <div className="g2" style={{ gap: 16 }}>
+            <label className="wfld">
+              {t("contact.firstName")} *
+              <input className="win" name="firstName" placeholder={t("contact.firstNamePh")} required maxLength={200} autoComplete="given-name" />
+            </label>
+            <label className="wfld">
+              {t("contact.lastName")} *
+              <input className="win" name="lastName" placeholder={t("contact.lastNamePh")} required maxLength={200} autoComplete="family-name" />
+            </label>
+          </div>
+          <label className="wfld">
+            {t("contact.company")}
+            <input className="win" name="company" placeholder={t("contact.companyPh")} maxLength={300} autoComplete="organization" />
+          </label>
+          <label className="wfld">
+            {t("contact.email")} *
+            <input className="win" name="email" type="email" placeholder={t("contact.emailPh")} required maxLength={320} autoComplete="email" />
+          </label>
+          <label className="wfld">
+            {t("contact.message")} *
+            <textarea className="win" name="message" placeholder={t("contact.messagePh")} rows={4} maxLength={5000} />
+          </label>
+          <button type="submit" className="btn b-violet" disabled={loading} style={{ alignSelf: "flex-start" }}>
+            {loading ? t("contact.submitting") : t("contact.submit")}
+          </button>
+        </form>
+
+        <aside style={{ flex: "1 1 380px", display: "flex", flexDirection: "column", gap: 20, minWidth: 0 }}>
+          <div style={{ background: "#27276D", color: "#FFFFFF", borderRadius: 28, padding: 32, display: "flex", flexDirection: "column", gap: 18 }}>
+            <span className="st" style={{ color: "#EAE6FC" }}>{t("eligibilite.result.contactEyebrow")}</span>
+            <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
+              <img src="/v2/01f67f845a8cd0531e06a158e16a6f41.jpg" alt="Eugénie Druart" style={{ width: 76, height: 76, borderRadius: "50%", objectFit: "cover", flex: "none" }} />
+              <span style={{ fontSize: 16, lineHeight: 1.4 }}>
+                <b style={{ fontSize: 20 }}>Eugénie Druart</b>
+                <br />
+                {t("v2.contact.role")}
+              </span>
+            </div>
+            <p className="it" style={{ margin: 0, fontSize: 17, lineHeight: 1.6, color: "#EAE6FC" }}>{t("v2.contact.quote")}</p>
+          </div>
+          <div style={{ background: "#F3F0FD", borderRadius: 24, padding: 26, display: "flex", flexDirection: "column", gap: 10 }}>
+            <b style={{ fontSize: 18, color: "#27276D" }}>{t("v2.contact.elig.t")}</b>
+            <span style={{ fontSize: 16, lineHeight: 1.5 }}>{t("v2.contact.elig.p")}</span>
+            <Link className="btn" to="/eligibilite" style={{ background: "#FFFFFF", color: "#4141B5", border: "1.5px solid #D6D0CA", alignSelf: "flex-start" }}>{t("v2.contact.elig.btn")}</Link>
+          </div>
+        </aside>
+      </section>
+
       <Footer />
     </div>
   );

@@ -102,9 +102,9 @@ export const routeDefinitions: RouteDefinition[] = [
     path: "/eligibilite",
     meta: {
       fr: {
-        title: "Testez votre éligibilité | WEL – Women Equity Label",
+        title: "Test d'éligibilité au label égalité femmes-hommes | WEL",
         description:
-          "Vérifiez en quelques minutes si votre organisation est éligible au label WEL pour l'égalité professionnelle femmes-hommes.",
+          "Votre entreprise est-elle prête pour le label WEL ? Répondez à quelques questions sur les 4 piliers et recevez un premier rapport d'éligibilité.",
       },
       en: {
         title: "Test your eligibility | WEL – Women Equity Label",
@@ -162,9 +162,9 @@ export const routeDefinitions: RouteDefinition[] = [
     path: "/contact",
     meta: {
       fr: {
-        title: "Contact | WEL – Women Equity Label",
+        title: "Contact – label égalité professionnelle | WEL",
         description:
-          "Échangez avec l'équipe WEL sur la labellisation et l'accompagnement à l'égalité professionnelle.",
+          "Un projet de labellisation, de formation ou de conférence sur l'égalité femmes-hommes ? Écrivez-nous, notre équipe vous recontacte rapidement.",
       },
       en: {
         title: "Contact | WEL – Women Equity Label",
@@ -192,9 +192,9 @@ export const routeDefinitions: RouteDefinition[] = [
     path: "/mentions-legales",
     meta: {
       fr: {
-        title: "Mentions légales | WEL – Women Equity Label",
+        title: "Mentions légales | WEL",
         description:
-          "Mentions légales du site womenequitylabel.fr : éditeur, hébergement, propriété intellectuelle et contact de WEL – Women Equity Label.",
+          "Mentions légales du site Women Equity Label : éditeur, propriété intellectuelle, données personnelles, cookies et droit applicable.",
       },
       en: {
         title: "Legal notice | WEL – Women Equity Label",

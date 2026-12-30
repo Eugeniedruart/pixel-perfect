@@ -1,5 +1,4 @@
 import { UseFormReturn } from "react-hook-form";
-import { Input } from "@/components/ui/input";
 import { useTranslation } from "react-i18next";
 import type { EligibiliteFormData } from "@/lib/eligibilite-schema";
 
@@ -12,43 +11,30 @@ const StepSiret = ({ form }: StepSiretProps) => {
   const { t } = useTranslation();
 
   return (
-    <div>
-      <h2 className="text-2xl sm:text-4xl font-bold text-foreground mb-2">
-        {t("eligibilite.siretTitle1")}{" "}
-        <span className="font-serif-display italic font-normal text-primary">
-          {t("eligibilite.siretTitle2")}
-        </span>
+    <>
+      <h2 className="h2p b" style={{ fontSize: 34 }}>
+        {t("eligibilite.siretTitle1")} <span className="it v">{t("eligibilite.siretTitle2")}</span>
       </h2>
-      <p className="text-muted-foreground mb-8">
-        {t("eligibilite.siretSubtitle")}
-      </p>
+      <p style={{ margin: 0, fontSize: 17, color: "#6B6666" }}>{t("eligibilite.siretSubtitle")}</p>
 
-      <div className="space-y-6">
-        <div>
-          <label className="block text-sm font-semibold text-foreground mb-2">
-            {t("eligibilite.companyName")}
-          </label>
-          <Input {...register("companyName")} placeholder={t("eligibilite.companyNamePh")} />
-          {errors.companyName && <p className="text-sm text-destructive mt-1">{errors.companyName.message}</p>}
-        </div>
-
-        <div>
-          <label className="block text-sm font-semibold text-foreground mb-2">
-            {t("eligibilite.employeeCount")}
-          </label>
-          <Input {...register("employeeCount")} placeholder={t("eligibilite.employeeCountPh")} />
-          {errors.employeeCount && <p className="text-sm text-destructive mt-1">{errors.employeeCount.message}</p>}
-        </div>
-
-        <div>
-          <label className="block text-sm font-semibold text-foreground mb-2">
-            {t("eligibilite.convention")}
-          </label>
-          <Input {...register("conventionCollective")} placeholder={t("eligibilite.conventionPh")} />
-          {errors.conventionCollective && <p className="text-sm text-destructive mt-1">{errors.conventionCollective.message}</p>}
-        </div>
+      <label className="wfld">
+        {t("eligibilite.companyName")}
+        <input className="win" {...register("companyName")} placeholder={t("eligibilite.companyNamePh")} aria-invalid={!!errors.companyName} />
+        {errors.companyName && <span className="werr">{errors.companyName.message}</span>}
+      </label>
+      <div className="g2" style={{ gap: 16 }}>
+        <label className="wfld">
+          {t("eligibilite.employeeCount")}
+          <input className="win" {...register("employeeCount")} placeholder={t("eligibilite.employeeCountPh")} aria-invalid={!!errors.employeeCount} />
+          {errors.employeeCount && <span className="werr">{errors.employeeCount.message}</span>}
+        </label>
+        <label className="wfld">
+          {t("eligibilite.convention")}
+          <input className="win" {...register("conventionCollective")} placeholder={t("eligibilite.conventionPh")} aria-invalid={!!errors.conventionCollective} />
+          {errors.conventionCollective && <span className="werr">{errors.conventionCollective.message}</span>}
+        </label>
       </div>
-    </div>
+    </>
   );
 };
 

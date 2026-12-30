@@ -1,11 +1,9 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { Button } from "@/components/ui/button";
-import EligibiliteHeader from "@/components/eligibilite/EligibiliteHeader";
-import StepIndicator from "@/components/eligibilite/StepIndicator";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import StepSiret from "@/components/eligibilite/StepSiret";
 import StepQuestionnaire from "@/components/eligibilite/StepQuestionnaire";
 import StepContact from "@/components/eligibilite/StepContact";
@@ -97,47 +95,76 @@ const Eligibilite = () => {
     setCurrentStep((s) => s + 1);
   };
 
+  // Ramène le haut de la carte à l'écran quand on change d'étape.
+  const cardRef = useRef<HTMLDivElement>(null);
+  const firstRender = useRef(true);
+  useEffect(() => {
+    if (firstRender.current) { firstRender.current = false; return; }
+    if (currentStep > TOTAL_STEPS) { window.scrollTo(0, 0); return; }
+    cardRef.current?.scrollIntoView({ block: "start" });
+  }, [currentStep]);
+
   const handlePrevious = () => setCurrentStep((s) => Math.max(1, s - 1));
   const handleSkipContact = () => setCurrentStep(TOTAL_STEPS + 1);
 
   if (currentStep === TOTAL_STEPS + 1) {
     return (
       <div>
-        <EligibiliteHeader />
+        <Header />
         <ResultScreen data={form.getValues()} />
       </div>
     );
   }
 
+  const stepNames = t("v2.elig.steps", { returnObjects: true }) as string[];
+
   return (
-    <div className="min-h-screen flex flex-col bg-background">
-      <EligibiliteHeader />
+    <div className="w2 w2-page p40">
+      <Header />
 
-      <div className="flex-1 flex flex-col max-w-2xl mx-auto w-full px-4 sm:px-8 lg:px-10 py-8">
-        <StepIndicator currentStep={currentStep} totalSteps={TOTAL_STEPS} />
+      <section className="w2-sec" style={{ padding: "48px 24px 24px", display: "flex", flexDirection: "column", gap: 20, alignItems: "center", textAlign: "center" }}>
+        <div className="st">{t("v2.elig.st")}</div>
+        <h1 className="h1p" style={{ fontSize: 60, maxWidth: 900 }}>
+          {t("eligibilite.headerTitle1")} <span className="it v">{t("eligibilite.headerTitle2")}</span>
+        </h1>
+        <p className="lead" style={{ maxWidth: 760 }}>{t("eligibilite.qSubtitle")}</p>
+        <ol aria-label={t("v2.elig.st")} style={{ margin: "12px 0 0", padding: 0, listStyle: "none", display: "flex", alignItems: "center", justifyContent: "center", gap: 10, flexWrap: "wrap" }}>
+          {stepNames.map((name, i) => {
+            const on = i + 1 <= currentStep;
+            return (
+              <li key={name} aria-current={i + 1 === currentStep ? "step" : undefined} style={{ display: "inline-flex", alignItems: "center", gap: 10 }}>
+                {i > 0 && <span aria-hidden="true" style={{ width: 40, height: 2, background: "#D6D0CA" }} />}
+                <span style={{ display: "inline-flex", alignItems: "center", gap: 8, fontSize: 15, fontWeight: 700, color: on ? "#27276D" : "#8A8484" }}>
+                  <span className="numc" style={{ width: 34, height: 34, fontSize: 16, background: on ? "#4141B5" : "#EAE6FC", color: on ? "#FFFFFF" : "#27276D" }}>{i + 1}</span>
+                  {name}
+                </span>
+              </li>
+            );
+          })}
+        </ol>
+      </section>
 
-        <div className="flex-1">
+      <section style={{ boxSizing: "border-box", maxWidth: 908, margin: "0 auto", padding: "24px 24px 80px", display: "flex", flexDirection: "column", gap: 28 }}>
+        <div ref={cardRef} className="wcard pad48" style={{ borderRadius: 24, padding: 40, display: "flex", flexDirection: "column", gap: currentStep === 2 ? 14 : 18, scrollMarginTop: 24 }}>
+          <span style={{ fontSize: 13, letterSpacing: ".12em", color: "#4141B5", fontWeight: 700 }}>{t("v2.elig.stepOf", { n: currentStep, total: TOTAL_STEPS })}</span>
           {currentStep === 1 && <StepSiret form={form} />}
           {currentStep === 2 && <StepQuestionnaire form={form} />}
           {currentStep === 3 && <StepContact form={form} onSkip={handleSkipContact} />}
-        </div>
 
-        <div className="flex flex-wrap items-center gap-3 sm:gap-4 mt-10 pb-8">
-          {currentStep > 1 && (
-            <Button type="button" variant="outline" onClick={handlePrevious} className="h-11 gap-2">
-              <ArrowLeft className="h-4 w-4" /> {t("eligibilite.previous")}
-            </Button>
-          )}
-          <Button
-            type="button"
-            onClick={handleNext}
-            className="h-11 bg-primary text-primary-foreground hover:bg-primary/90 gap-2"
-          >
-            {currentStep === TOTAL_STEPS ? t("eligibilite.submit") : t("eligibilite.next")}
-            <ArrowRight className="h-4 w-4" />
-          </Button>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 12, justifyContent: currentStep > 1 ? "space-between" : "flex-end", marginTop: currentStep === 2 ? 8 : 0 }}>
+            {currentStep > 1 && (
+              <button type="button" className="btn" onClick={handlePrevious} style={{ background: "#FFFFFF", color: "#363232", border: "1.5px solid #D6D0CA" }}>
+                ← {t("eligibilite.previous")}
+              </button>
+            )}
+            <button type="button" className={`btn ${currentStep === TOTAL_STEPS ? "b-violet-l" : "b-violet"}`} onClick={handleNext}>
+              {currentStep === TOTAL_STEPS ? t("eligibilite.submit") : `${t("eligibilite.next")} →`}
+            </button>
+          </div>
         </div>
-      </div>
+      </section>
+
+      <Footer />
     </div>
   );
 };

@@ -9,18 +9,12 @@ interface StepQuestionnaireProps {
 type AnswerOption = { label: string; value: string };
 
 const OptionButton = ({ option, isSelected, onSelect }: { option: AnswerOption; isSelected: boolean; onSelect: () => void }) => (
-  <button
-    type="button"
-    onClick={onSelect}
-    className={`min-h-[44px] px-4 py-2 rounded-lg text-sm font-medium border transition-all ${
-      isSelected
-        ? "bg-primary text-primary-foreground border-primary shadow-sm"
-        : "bg-background text-foreground border-border hover:border-primary/40 hover:bg-accent/30"
-    }`}
-  >
+  <button type="button" onClick={onSelect} aria-pressed={isSelected} className={`wopt${isSelected ? " on" : ""}`}>
     {option.label}
   </button>
 );
+
+const qLabel = { fontSize: 17, color: "#27276D", fontWeight: 500 } as const;
 
 const StepQuestionnaire = ({ form }: StepQuestionnaireProps) => {
   const { setValue, watch, formState: { errors } } = form;
@@ -68,55 +62,39 @@ const StepQuestionnaire = ({ form }: StepQuestionnaireProps) => {
   ];
 
   return (
-    <div className="space-y-2">
-      <h2 className="text-xl sm:text-3xl font-bold text-foreground mb-1">
-        {t("eligibilite.qTitle1")}{" "}
-        <span className="font-serif-display italic font-normal text-primary">{t("eligibilite.qTitle2")}</span>
+    <>
+      <h2 className="h2p b" style={{ fontSize: 34 }}>
+        {t("eligibilite.qTitle1")} <span className="it v">{t("eligibilite.qTitle2")}</span>
       </h2>
-      <p className="text-muted-foreground mb-8 text-sm">{t("eligibilite.qSubtitle")}</p>
+      <p style={{ margin: 0, fontSize: 17, color: "#6B6666" }}>{t("eligibilite.qSubtitle")}</p>
 
-      {pillars.map((pillar, idx) => (
-        <div key={pillar.num}>
-          <div className="flex items-center gap-3 mb-1 mt-2">
-            <div className="flex items-center justify-center w-8 h-8 rounded-full bg-primary/10">
-              <span className="text-xs font-bold text-primary">{pillar.num}</span>
-            </div>
-            <div>
-              <p className="text-xs font-semibold tracking-wider uppercase text-primary">
-                {t("eligibilite.pillarLabel")} {pillar.num}
-              </p>
-              <p className="text-base font-bold text-foreground">{pillar.title}</p>
-            </div>
-          </div>
-
-          <div className="ml-0 sm:ml-4 border-l-2 border-primary/15 pl-4 sm:pl-6">
-            {pillar.questions.map((q) => (
-              <div key={q.field} className="py-4">
-                <p className="text-sm font-medium text-foreground mb-3">{q.label}</p>
-                <div className="flex flex-wrap gap-2">
-                  {q.options.map((opt) => (
-                    <OptionButton
-                      key={opt.value}
-                      option={opt}
-                      isSelected={watch(q.field) === opt.value}
-                      onSelect={() => setValue(q.field, opt.value, { shouldValidate: true })}
-                    />
-                  ))}
-                </div>
-                {errors[q.field] && (
-                  <p className="text-xs text-destructive mt-2">{t("eligibilite.answerRequired")}</p>
-                )}
+      {pillars.map((pillar) => (
+        <div key={pillar.num} style={{ display: "flex", flexDirection: "column", gap: 14, padding: "22px 0", borderTop: "1px solid #EAE6FC" }}>
+          <span style={{ fontSize: 13, letterSpacing: ".12em", color: "#4141B5", fontWeight: 700, textTransform: "uppercase" }}>
+            {t("eligibilite.pillarLabel")} {pillar.num} · {pillar.title}
+          </span>
+          {pillar.questions.map((q) => (
+            <div key={q.field} role="group" aria-label={q.label} style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+              <b style={qLabel}>{q.label}</b>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+                {q.options.map((opt) => (
+                  <OptionButton
+                    key={opt.value}
+                    option={opt}
+                    isSelected={watch(q.field) === opt.value}
+                    onSelect={() => setValue(q.field, opt.value, { shouldValidate: true })}
+                  />
+                ))}
               </div>
-            ))}
-          </div>
-
-          {idx < pillars.length - 1 && <div className="h-px bg-border my-4" />}
+              {errors[q.field] && <span className="werr">{t("eligibilite.answerRequired")}</span>}
+            </div>
+          ))}
         </div>
       ))}
 
-      <div className="mt-8 rounded-xl border-2 border-primary/30 bg-primary/[0.03] p-6">
-        <p className="text-sm font-medium text-foreground mb-4">{t("eligibilite.engagementQuestion")}</p>
-        <div className="flex flex-wrap gap-2">
+      <div role="group" aria-label={t("eligibilite.engagementQuestion")} style={{ display: "flex", flexDirection: "column", gap: 10, padding: "22px 0 0", borderTop: "1px solid #EAE6FC" }}>
+        <b style={qLabel}>{t("eligibilite.engagementQuestion")}</b>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
           {engagementOptions.map((opt) => (
             <OptionButton
               key={opt.value}
@@ -126,11 +104,9 @@ const StepQuestionnaire = ({ form }: StepQuestionnaireProps) => {
             />
           ))}
         </div>
-        {errors.q_engagement_12mois && (
-          <p className="text-xs text-destructive mt-2">{t("eligibilite.answerRequired")}</p>
-        )}
+        {errors.q_engagement_12mois && <span className="werr">{t("eligibilite.answerRequired")}</span>}
       </div>
-    </div>
+    </>
   );
 };
 

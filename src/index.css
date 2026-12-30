@@ -542,3 +542,23 @@
 .w2 .pad48{padding:28px 22px!important}
 }
 @media (prefers-reduced-motion:reduce){.w2 .mcard{transition:none}}
+
+/* ===== WEL v2 – Contact / Éligibilité / Mentions légales ===== */
+.w2 button.btn{border:0;cursor:pointer;font-family:inherit}
+.w2 button.btn[disabled]{opacity:.7;cursor:default}
+.w2 .wfld{display:flex;flex-direction:column;gap:6px;min-width:0;font-size:15px;font-weight:700;color:#27276D}
+.w2 .win{box-sizing:border-box;width:100%;min-height:48px;border:1.5px solid #E2DEF0;border-radius:14px;padding:11px 16px;font:inherit;font-weight:400;font-size:16px;line-height:1.4;color:#363232;background:#FFFFFF}
+.w2 .win::placeholder{color:#8A8484}
+.w2 .win:focus-visible{outline:2px solid #6666D9;outline-offset:1px}
+.w2 .win[aria-invalid="true"]{border-color:#C52221}
+.w2 textarea.win{min-height:140px;padding:13px 16px;resize:vertical}
+.w2 .werr{font-size:13.5px;font-weight:400;color:#C52221}
+.w2 .wopt{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 18px;border-radius:999px;border:1.5px solid #E2DEF0;background:#FFFFFF;font:inherit;font-size:15px;color:#363232;cursor:pointer}
+.w2 .wopt:hover{border-color:#6666D9}
+.w2 .wopt.on{background:#4141B5;border-color:#4141B5;color:#FFFFFF}
+.w2 .wopt:focus-visible{outline:2px solid #6666D9;outline-offset:2px}
+.w2 .legal h2{font-size:24px;font-weight:700;color:#27276D;margin:36px 0 10px}
+.w2 .legal h3{font-size:17px;font-weight:700;color:#27276D;margin:18px 0 6px}
+.w2 .legal p,.w2 .legal li{font-size:16.5px;line-height:1.65;margin:0 0 10px}
+.w2 .legal ul{margin:0 0 10px;padding-left:22px;list-style:disc}
+.w2 .legal a{overflow-wrap:anywhere}
