@@ -3146,6 +3146,282 @@
       "text": "La page que vous cherchez n'existe pas ou a été déplacée.",
       "home": "Retour à l'accueil",
       "formations": "Voir nos formations"
+    },
+    "methodo": {
+      "st": "Méthodologie",
+      "h1": "Une méthodologie exigeante, <span class=\"it v\">ajustée à vos priorités</span>",
+      "lead": "Une démarche rigoureuse, structurée et alignée aux exigences françaises et européennes. Nous connaissons les priorités et l'agenda des équipes RH : la méthodologie s'adapte à votre organisation, pas l'inverse.",
+      "facts": [
+        {
+          "t": "Un référentiel exigeant",
+          "d": "4 piliers, des preuves documentaires"
+        },
+        {
+          "t": "Une méthodologie ajustée",
+          "d": "à votre organisation et à vos priorités RH"
+        },
+        {
+          "t": "Un accompagnement durable",
+          "d": "pendant les 3 ans du label"
+        }
+      ],
+      "btn1": "Tester mon éligibilité",
+      "btn2": "Réserver 30 min d'échange",
+      "pillars": {
+        "st": "Le référentiel",
+        "h2": "Les <span class=\"it v\">4 piliers</span> au cœur de la méthode WEL",
+        "p": "Quatre dimensions fondamentales couvrant l'ensemble des enjeux de l'égalité professionnelle.",
+        "items": [
+          {
+            "t": "La gouvernance",
+            "d": "Représentation des femmes aux postes de cadres dirigeants, au sein des comités exécutifs (COMEX) et des conseils d'administration."
+          },
+          {
+            "t": "L'égalité salariale",
+            "d": "Analyse des écarts de rémunération et des pratiques d'égalité salariale."
+          },
+          {
+            "t": "La lutte contre le sexisme et le harcèlement",
+            "d": "Évaluation des dispositifs de prévention et de la culture inclusive."
+          },
+          {
+            "t": "L'équilibre vie personnelle – vie professionnelle",
+            "d": "Politiques de flexibilité, parentalité et bien-être au travail."
+          }
+        ]
+      },
+      "steps": {
+        "st": "Votre labellisation",
+        "h2": "Devenez la référence <span class=\"it v\">en 3 étapes</span>",
+        "p": "Obtention du label pour toute note supérieure ou égale à 80/100.",
+        "items": [
+          {
+            "week": "SEMAINE 1",
+            "t": "Le diagnostic",
+            "items": [
+              "50 questions sur les 4 piliers",
+              "Analyse des preuves documentaires",
+              "Temps requis : à partir de 2 × ½ journée sur site"
+            ]
+          },
+          {
+            "week": "SEMAINE 6",
+            "t": "La labellisation",
+            "sub": "Livrables remis, quelle que soit la note :",
+            "items": [
+              "Benchmark",
+              "Plan d'action avec rétroplanning et accès à l'écosystème WEL",
+              "Guide des actions innovantes",
+              "Accompagnement à la rédaction et à la mise en œuvre de votre accord égalité",
+              "Le label WEL, valable 3 ans, pour toute note à partir de 80/100"
+            ]
+          },
+          {
+            "week": "SEMAINE 8",
+            "t": "La marque employeur",
+            "sub": "En plus, dès 80/100 :",
+            "items": [
+              "Vidéos interview de vos salariés et dirigeants",
+              "Kit de communication : CP, supports réseaux sociaux et droit d'usage du logo",
+              "RP sur demande",
+              "Accès aux événements et rencontres du réseau WEL"
+            ]
+          }
+        ]
+      },
+      "quotes": {
+        "st": "Ils l'ont vécu",
+        "h2": "La labellisation, <span class=\"it v\">racontée par nos clients</span>",
+        "items": [
+          {
+            "q": "« Cette labellisation, ce n'était pas qu'un plan d'action : c'était aussi tout un écosystème, un accompagnement de A à Z. »",
+            "name": "Annabelle Sadet",
+            "role": "Responsable des ressources humaines, Mobiapps"
+          },
+          {
+            "q": "« Conduire une initiative avec WEL nous permet de prendre à témoin l'ensemble des salariés de l'entreprise et l'ensemble de nos partenaires sur la qualité de notre démarche. »",
+            "name": "Stéphane Maisonneuve",
+            "role": "Dirigeant adjoint, Valeuriad"
+          }
+        ]
+      },
+      "space": {
+        "st": "Ce que vous obtenez",
+        "h2": "Votre <span class=\"it v\">espace client</span> en ligne",
+        "p": "Remis lors de la restitution, pour piloter votre démarche pendant les 3 ans du label.",
+        "items": [
+          "Note globale et résultats par pilier",
+          "Benchmark : votre position face aux entreprises labellisées et à votre secteur",
+          "Plan d'action suivi en ligne",
+          "Guide des actions innovantes",
+          "Documents et kit de communication"
+        ],
+        "videoAria": "Présentation animée de l'espace client WEL",
+        "note": "Vidéo · 36 s · Exemple illustratif, données fictives."
+      },
+      "legal": {
+        "st": "Conformité & crédibilité",
+        "h": "Un référentiel aligné aux <span class=\"it v\">exigences légales</span>",
+        "items": [
+          "Aligné aux lois françaises (Index Égalité, loi Rixain) et directives européennes",
+          "Seules les entreprises conformes peuvent être labellisées",
+          "Complémentaire à l'Index Égalité Professionnelle"
+        ]
+      },
+      "beyond": {
+        "st": "Au-delà de la conformité",
+        "h": "Valoriser les <span class=\"it\" style=\"color:#B9B4F5\">actions concrètes</span>",
+        "p": "WEL valorise les démarches engagées des entreprises, quels que soient leur secteur et leurs réalités opérationnelles, en reconnaissant les initiatives concrètes mises en œuvre, y compris lorsque certains équilibres sont structurellement plus difficiles à atteindre."
+      },
+      "xavier": {
+        "alt": "Xavier Maire",
+        "q": "« Il y a une véritable notion d'engagement chez WEL, au-delà du simple coup de tampon. »",
+        "who": "<b style=\"color:#27276D\">Xavier Maire</b> · Fondateur, Kanoma",
+        "link": "Voir les entreprises labellisées →"
+      },
+      "price": {
+        "st": "Tarification",
+        "p": "À partir de <strong style=\"font-size:26px;color:#27276D\">4 900 € HT</strong>, ajusté en fonction de la taille de l'organisation et du périmètre du diagnostic.",
+        "btn": "Demander la brochure"
+      },
+      "cta": {
+        "h2": "Votre organisation est-elle prête pour le <span class=\"it\">label WEL</span> ?",
+        "p": "Testez votre éligibilité en quelques minutes ou réservons 30 minutes d'échange.",
+        "btn1": "Tester mon éligibilité",
+        "btn2": "Réserver 30 min d'échange"
+      }
+    },
+    "labeled": {
+      "st": "Le label WEL en action",
+      "h1": "Elles ont fait de l'égalité <span class=\"it v\">une réalité</span>",
+      "lead": "Elles ont mesuré, structuré et fait progresser l'égalité professionnelle dans leur organisation. Découvrez les entreprises qui ont obtenu le label WEL, et ce qu'elles en disent.",
+      "videos": {
+        "st": "Témoignages vidéo",
+        "h2": "Ils racontent leur <span class=\"it v\">labellisation</span>",
+        "items": [
+          {
+            "aria": "Témoignage vidéo de Clémentine Chevrier, Valeuriad",
+            "q": "« Le label WEL, c'était l'occasion pour nous de mettre en lumière notre engagement, que ce soit en interne ou à l'externe. »",
+            "name": "Clémentine Chevrier",
+            "role": "Responsable RH, Valeuriad"
+          },
+          {
+            "aria": "Témoignage vidéo de Stéphane Maisonneuve, Valeuriad",
+            "play": "Lire le témoignage vidéo de Stéphane Maisonneuve",
+            "q": "« Conduire une initiative avec WEL nous permet d'éviter de nous reposer sur nos lauriers, et d'avoir un miroir de nos actions. »",
+            "name": "Stéphane Maisonneuve",
+            "role": "Dirigeant adjoint, Valeuriad"
+          },
+          {
+            "aria": "Témoignage vidéo d'Annabelle Sadet, Mobiapps",
+            "q": "« Cette labellisation, ce n'était pas qu'un plan d'action : c'était aussi tout un écosystème, un accompagnement de A à Z. »",
+            "name": "Annabelle Sadet",
+            "role": "Responsable des ressources humaines, Mobiapps"
+          },
+          {
+            "aria": "Témoignage vidéo de Xavier Maire, Kanoma",
+            "play": "Lire le témoignage vidéo de Xavier Maire",
+            "q": "« Il y a une véritable notion d'engagement chez WEL, au-delà du simple coup de tampon. »",
+            "name": "Xavier Maire",
+            "role": "Fondateur, Kanoma"
+          }
+        ]
+      },
+      "words": {
+        "st": "Paroles de labellisées",
+        "h2": "Ce qu'elles <span class=\"it v\">en retiennent</span>",
+        "items": [
+          {
+            "q": "« C'est important pour moi de pouvoir rendre la pareille aux femmes qui construisent leur carrière, et de porter à un niveau stratégique dans l'entreprise ce sujet de l'égalité professionnelle. »",
+            "name": "Clémentine Chevrier",
+            "role": "Responsable RH, Valeuriad"
+          },
+          {
+            "q": "« Quand Eugénie nous a proposé cette labellisation WEL, on n'a vraiment pas hésité : c'était vraiment pour nous l'occasion de se lancer et d'avoir des actions concrètes. »",
+            "name": "Annabelle Sadet",
+            "role": "Responsable des ressources humaines, Mobiapps"
+          },
+          {
+            "q": "« WEL nous permet de nous assurer que, dans le temps, nos initiatives et notre fonctionnement ne s'érodent pas. »",
+            "name": "Stéphane Maisonneuve",
+            "role": "Dirigeant adjoint, Valeuriad"
+          },
+          {
+            "q": "« Nous avons beaucoup apprécié l'accompagnement proposé dans la labellisation : il y a une véritable notion d'engagement chez WEL. »",
+            "name": "Cassandre Guillet",
+            "role": "Responsable RH, inclusion et diversité, Kanoma"
+          },
+          {
+            "q": "« L'idée, ce n'est pas juste d'avoir un tampon pour dire qu'on a un label, c'est de pouvoir progresser ensemble avec un apport extérieur. »",
+            "name": "Xavier Maire",
+            "role": "Fondateur, Kanoma"
+          },
+          {
+            "q": "« Format particulièrement intéressant et dynamique, grâce aux jeux et mises en situation proposés. On ressort avec une vision claire du sujet. »",
+            "name": "Nabila Hocquard",
+            "role": "Responsable communication & marketing, Mobiapps"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "alt": "Remise du certificat WEL à la Cité des Congrès de Nantes",
+          "k": "REMISE DU LABEL · LA CITÉ DES CONGRÈS DE NANTES",
+          "q": "« L'accompagnement mené par les équipes du label WEL nous a permis, en un temps record, d'obtenir un diagnostic et un plan d'actions parfaitement ciblés à notre organisation. »",
+          "name": "Arnaud Guibret",
+          "role": "Responsable des ressources humaines, La Cité des Congrès de Nantes"
+        },
+        {
+          "alt": "L'équipe Prolaser",
+          "k": "PROLASER · INDUSTRIE",
+          "q": "« WEL allie expertise, pédagogie et écoute pour faire avancer efficacement notre projet. Une collaboration de grande qualité que nous recommandons. »",
+          "name": "Jean-Marc Aubineau",
+          "role": "Dirigeant fondateur, Prolaser"
+        }
+      ],
+      "list": {
+        "st": "Les entreprises labellisées",
+        "h2": "Elles portent <span class=\"it v\">le label WEL</span>",
+        "badge": "Labellisée WEL",
+        "items": [
+          {
+            "name": "La Cité des Congrès de Nantes",
+            "sector": "· Événementiel",
+            "d": "Un plan d'action structuré pour renforcer l'égalité femmes-hommes à tous les niveaux de l'organisation."
+          },
+          {
+            "name": "Mobiapps",
+            "sector": "· Technologies",
+            "d": "Des pratiques RH évaluées et améliorées sur les quatre piliers du référentiel WEL."
+          },
+          {
+            "name": "Kanoma",
+            "sector": "· Conseil & data",
+            "d": "Une démarche mesurable d'égalité professionnelle, du diagnostic au plan d'action."
+          },
+          {
+            "name": "Exponantes Le Parc",
+            "sector": "· Événementiel",
+            "d": "L'égalité professionnelle intégrée au cœur de la gestion des équipes et des carrières."
+          },
+          {
+            "name": "Prolaser",
+            "sector": "· Industrie",
+            "d": "Un engagement concret pour la féminisation et la progression des parcours professionnels."
+          },
+          {
+            "name": "Valeuriad",
+            "sector": "· Conseil",
+            "d": "Des pratiques certifiées pour mesurer et valoriser l'égalité femmes-hommes au quotidien."
+          }
+        ]
+      },
+      "cta": {
+        "h2": "Rejoignez les entreprises qui font progresser <span class=\"it\">l'égalité professionnelle</span>.",
+        "p": "Testez votre éligibilité en quelques minutes ou échangez avec nous sur votre démarche.",
+        "btn1": "Je veux être Welbellisé",
+        "btn2": "Tester mon éligibilité"
+      }
     }
   }
 }

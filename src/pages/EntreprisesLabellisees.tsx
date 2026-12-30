@@ -1,287 +1,213 @@
-import { useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import CTASection from "@/components/CTASection";
-import { useTranslation } from "react-i18next";
-import { Play } from "lucide-react";
-import citeCongres from "@/assets/clients/cite-congres-nantes.png.asset.json";
-import mobiapps from "@/assets/clients/mobiapps.png.asset.json";
-import kanoma from "@/assets/clients/kanoma.png.asset.json";
-import exponantes from "@/assets/clients/exponantes.png.asset.json";
-import prolaser from "@/assets/clients/prolaser.png.asset.json";
-import valeuriad from "@/assets/clients/valeuriad.png.asset.json";
-import citePhoto from "@/assets/testimonials/cite-photo.jpg.asset.json";
-import valeuriadPhoto from "@/assets/testimonials/valeuriad-photo.jpg.asset.json";
 import kanomaVideo from "@/assets/testimonials/kanoma-video.mp4.asset.json";
-import mobiappsVideo from "@/assets/testimonials/mobiapps-video.mp4.asset.json";
-import kanomaPoster from "@/assets/testimonials/kanoma-poster.jpg.asset.json";
-import mobiappsPoster from "@/assets/testimonials/mobiapps-poster.jpg.asset.json";
-import certifiedBadge from "@/assets/wel-certified-logo-dark.png.asset.json";
 
-const companyLogos: Record<string, string> = {
-  cite: citeCongres.url,
-  mobiapps: mobiapps.url,
-  kanoma: kanoma.url,
-  exponantes: exponantes.url,
-  prolaser: prolaser.url,
-  valeuriad: valeuriad.url,
-};
+const LOGOS = [
+  { src: "d257dbc86282e68b290b5406a72cab68.png", name: "La Cité des Congrès de Nantes" },
+  { src: "e216b83489d1019843a5207254f74f98.png", name: "Mobiapps" },
+  { src: "790976f71d1f92b644e80dd57ced3a4e.png", name: "Kanoma" },
+  { src: "e1163bb298ffe862c5bff6f3531e4583.png", name: "Prolaser" },
+  { src: "004f4d32f3465e90c048dc63cac92f41.png", name: "Valeuriad" },
+];
 
-const logoSizes: Record<string, string> = {
-  cite: "max-h-12 max-w-[150px]",
-  mobiapps: "max-h-8 max-w-[130px]",
-  kanoma: "max-h-10 max-w-[130px]",
-  exponantes: "max-h-12 max-w-[150px]",
-  prolaser: "max-h-16 max-w-[170px]",
-  valeuriad: "max-h-12 max-w-[150px]",
-};
+/** Mur de vidéos, dans l'ordre de la maquette. `click` : photo remplacée par la vidéo au clic. */
+const VIDEOS: { video: string; poster: string; click?: boolean; pos?: string }[] = [
+  { video: "/v2/7092ed935859f1087cc92e9674b5e354.mp4", poster: "/v2/6a1a1ba0cf655a9b05afce9b9f4cc5cf.jpg" },
+  { video: "/v2/31ac5b5b6ac2f940c9c28dd366d99f1f.mp4", poster: "/v2/8fef177db370e89134897c8422012485.jpg", click: true, pos: "center 30%" },
+  { video: "/v2/4121b0c137795d0207dc5c77be4ef338.mp4", poster: "/v2/3fa35594fde30bc65f0df7d2a8147a7a.jpg" },
+  { video: kanomaVideo.url, poster: "/v2/eff59aa59a0828646e0f21113c0a70b6.jpg", click: true },
+];
 
-const companyWebsites: Record<string, string> = {
-  cite: "https://www.lacite-nantes.fr",
-  mobiapps: "https://www.mobiapps.fr",
-  kanoma: "https://www.kanoma.fr",
-  exponantes: "https://www.exponantes.com",
-  prolaser: "https://www.pro-laser.fr",
-  valeuriad: "https://www.valeuriad.fr",
-};
+const WORD_PHOTOS = [
+  { src: "280ec9ffc7d6ede15e37d36f8251d67d.jpg", pos: "center 30%" },
+  { src: "35d82c472928f2c8f3ceca38c156af9f.jpg", pos: "center 30%" },
+  { src: "8fef177db370e89134897c8422012485.jpg", pos: "center 30%" },
+  { src: "d52f1719cf7863d24aeebe765f261602.jpg", pos: "center 30%" },
+  { src: "01f1c84da2af8b18952bd8d977b3fae9.jpg", pos: "center 25%" },
+  { src: "c6039c3906d9c9e3bf27c831b1d8e8c4.jpg", pos: "center 30%" },
+];
+const BIG_PHOTOS = [
+  { src: "d82587e967de9a052ed19417c5c990ee.jpg", pos: "center 40%" },
+  { src: "c818f70e9225dcc420745de837c3df19.jpg", pos: undefined },
+];
+/** Logos des cartes ; `null` : nom en toutes lettres (Exponantes). */
+const LIST_LOGOS: (string | null)[] = [
+  "d257dbc86282e68b290b5406a72cab68.png",
+  "e216b83489d1019843a5207254f74f98.png",
+  "790976f71d1f92b644e80dd57ced3a4e.png",
+  null,
+  "e1163bb298ffe862c5bff6f3531e4583.png",
+  "004f4d32f3465e90c048dc63cac92f41.png",
+];
 
-const companyPhotos: Record<string, string> = {
-  cite: citePhoto.url,
-  valeuriad: valeuriadPhoto.url,
-};
+const sec: CSSProperties = { padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 32 };
+const headC: CSSProperties = { display: "flex", flexDirection: "column", gap: 14, alignItems: "center", textAlign: "center" };
+const h2s: CSSProperties = { fontSize: 44, lineHeight: 1.12, color: "#363232" };
+const frame: CSSProperties = { width: "100%", aspectRatio: "16 / 9", objectFit: "cover", borderRadius: 22, display: "block" };
 
-const companyVideos: Record<string, string> = {
-  kanoma: kanomaVideo.url,
-  mobiapps: mobiappsVideo.url,
-};
-
-const companyVideoPosters: Record<string, string> = {
-  kanoma: kanomaPoster.url,
-  mobiapps: mobiappsPoster.url,
-};
-
-const companyVideoCaptions: Record<string, string> = {
-  kanoma: "Xavier Maire — Fondateur, Kanoma",
-  mobiapps: "Annabelle Sadet — Responsable des Ressources Humaines, Mobiapps",
-};
-
-interface Company {
-  key: string;
-  name: string;
-  sector: string;
-  text: string;
-  labelDate?: string;
-  quote?: string;
-  quoteAuthor?: string;
-  quoteRole?: string;
-  mediaType?: "photo" | "video" | null;
-  mediaPlaceholder?: boolean;
-}
-
-/** Video thumbnail that only loads the video file once the visitor clicks play. */
-const VideoTestimonial = ({ company }: { company: Company }) => {
+/** Photo avec bouton lecture : au clic, la vidéo prend la place de la photo et démarre. */
+const ClickToPlay = ({ video, poster, pos, alt, playLabel }: { video: string; poster: string; pos?: string; alt: string; playLabel: string }) => {
   const [playing, setPlaying] = useState(false);
-  const src = companyVideos[company.key];
-  const poster = companyVideoPosters[company.key];
-  const caption = companyVideoCaptions[company.key];
+  const ref = useRef<HTMLVideoElement>(null);
 
+  useEffect(() => {
+    if (!playing || !ref.current) return;
+    ref.current.focus();
+    ref.current.play().catch(() => undefined);
+  }, [playing]);
+
+  if (playing) {
+    return <video ref={ref} src={video} poster={poster} controls playsInline autoPlay aria-label={alt} style={{ ...frame, background: "#27276D" }} />;
+  }
   return (
-    <figure className="m-0">
-      <div className="overflow-hidden rounded-xl border border-border bg-foreground">
-        {playing ? (
-          <video
-            src={src}
-            poster={poster}
-            controls
-            autoPlay
-            preload="metadata"
-            playsInline
-            className="aspect-video w-full object-cover"
-          />
-        ) : (
-          <button
-            type="button"
-            onClick={() => setPlaying(true)}
-            aria-label={`Lire le témoignage vidéo de ${company.name}`}
-            className="group relative block aspect-video w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-          >
-            <img
-              src={poster}
-              alt={`Témoignage vidéo – ${company.name}`}
-              loading="lazy"
-              className="absolute inset-0 h-full w-full object-cover"
-            />
-            <span className="absolute inset-0 bg-foreground/25 transition-colors group-hover:bg-foreground/40" />
-            <span className="absolute inset-0 flex items-center justify-center">
-              <span className="flex h-14 w-14 items-center justify-center rounded-full bg-background/90 text-primary shadow-md transition-transform group-hover:scale-105">
-                <Play className="h-6 w-6 fill-current" />
-              </span>
-            </span>
-          </button>
-        )}
-      </div>
-      {caption && (
-        <figcaption className="mt-2 text-xs font-medium text-muted-foreground">
-          {caption}
-        </figcaption>
-      )}
-    </figure>
-  );
-};
-
-const PhotoTestimonial = ({ company }: { company: Company }) => (
-  <img
-    src={companyPhotos[company.key]}
-    alt={`Remise du label WEL à l'équipe de ${company.name}`}
-    loading="lazy"
-    className="aspect-[4/3] w-full rounded-xl border border-border object-cover"
-  />
-);
-
-const Quote = ({ company }: { company: Company }) => (
-  <blockquote className="mt-4">
-    <p
-      className="font-serif-display italic text-sm text-foreground leading-relaxed"
-      style={{ fontFamily: "'Libre Caslon Text', serif", fontStyle: "italic" }}
-    >
-      « {company.quote} »
-    </p>
-    {company.quoteAuthor && (
-      <footer className="mt-2 text-sm">
-        <span className="font-semibold text-foreground">{company.quoteAuthor}</span>
-        {company.quoteRole && (
-          <span className="text-muted-foreground"> — {company.quoteRole}</span>
-        )}
-      </footer>
-    )}
-  </blockquote>
-);
-
-const CompanyCard = ({ company, badgeLabel }: { company: Company; badgeLabel: string }) => {
-  const href = companyWebsites[company.key];
-  const logo = companyLogos[company.key];
-  const hasVideo = company.mediaType === "video" && companyVideos[company.key];
-  const hasPhoto = company.mediaType === "photo" && companyPhotos[company.key];
-
-  return (
-    <article className="flex h-full flex-col rounded-2xl border border-border bg-background p-6 shadow-sm transition-shadow hover:shadow-md">
-      {/* Logo */}
-      <div className="flex h-16 items-center">
-        {logo ? (
-          <img
-            src={logo}
-            alt={`Logo de ${company.name}, entreprise labellisée WEL`}
-            loading="lazy"
-            className={`object-contain ${logoSizes[company.key] ?? "max-h-12 max-w-[150px]"}`}
-          />
-        ) : (
-          <span className="text-lg font-bold text-wel-blue">{company.name}</span>
-        )}
-      </div>
-
-      {/* Identity */}
-      <h2 className="mt-3 text-lg font-semibold leading-tight text-foreground">
-        {href ? (
-          <a
-            href={href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline-offset-4 decoration-primary/60 hover:underline"
-          >
-            {company.name}
-          </a>
-        ) : (
-          company.name
-        )}
-      </h2>
-
-      <div className="mt-2 flex flex-wrap items-center gap-2">
-        <span className="rounded-full bg-wel-blue-light px-2.5 py-1 text-xs font-semibold uppercase tracking-wide text-wel-navy">
-          {company.sector}
+    <div style={{ position: "relative" }}>
+      <img src={poster} alt={alt} loading="lazy" style={{ ...frame, objectPosition: pos }} />
+      <button type="button" className="w2-play" aria-label={playLabel} onClick={() => setPlaying(true)}>
+        <span>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true">
+            <path d="M8 5v14l11-7z" />
+          </svg>
         </span>
-        {company.labelDate && (
-          <span className="text-xs text-muted-foreground">
-            Labellisée depuis {company.labelDate}
-          </span>
-        )}
-      </div>
-
-      {/* Testimonial slot */}
-      <div className="mt-4 flex-1">
-        {hasVideo && <VideoTestimonial company={company} />}
-        {hasPhoto && <PhotoTestimonial company={company} />}
-        {company.quote ? (
-          <Quote company={company} />
-        ) : (
-          !hasVideo &&
-          !hasPhoto && (
-            <p className="text-sm leading-relaxed text-muted-foreground">{company.text}</p>
-          )
-        )}
-        {!company.quote && (hasVideo || hasPhoto) && (
-          <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{company.text}</p>
-        )}
-      </div>
-
-      {/* Label badge */}
-      <div className="mt-6 flex items-center gap-2 border-t border-border pt-4">
-        <img
-          src={certifiedBadge.url}
-          alt={badgeLabel}
-          loading="lazy"
-          className="h-10 w-auto object-contain"
-        />
-        <span className="text-xs font-medium text-muted-foreground">{badgeLabel}</span>
-      </div>
-    </article>
+      </button>
+    </div>
   );
 };
 
 const EntreprisesLabellisees = () => {
   const { t } = useTranslation();
-  const companies = t("labeled.companies", { returnObjects: true }) as Company[];
-  const badgeLabel = t("labeled.badge");
+  const k = (key: string) => `v2.labeled.${key}`;
+  const html = (key: string) => ({ __html: t(k(key)) });
+  const arr = <T,>(key: string) => t(k(key), { returnObjects: true }) as T[];
+
+  const videos = arr<{ aria: string; play?: string; q: string; name: string; role: string }>("videos.items");
+  const words = arr<{ q: string; name: string; role: string }>("words.items");
+  const photos = arr<{ alt: string; k: string; q: string; name: string; role: string }>("photos");
+  const list = arr<{ name: string; sector: string; d: string }>("list.items");
+
+  const quote = (item: { q: string; name: string; role: string }) => (
+    <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+      <p className="it" style={{ margin: 0, fontSize: 17, lineHeight: 1.5, color: "#27276D" }}>{item.q}</p>
+      <span style={{ fontSize: 15, lineHeight: 1.4 }}>
+        <b style={{ color: "#27276D" }}>{item.name}</b> · {item.role}
+      </span>
+    </div>
+  );
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="w2 w2-page p40">
       <Header />
 
-      <main>
-        {/* Hero */}
-        <section className="bg-wel-blue-light/40 py-10 md:py-20">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <p className="text-xs sm:text-sm font-semibold uppercase tracking-widest text-primary mb-4">
-              {t("labeled.eyebrow")}
-            </p>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground leading-tight">
-              {t("labeled.h1Main")}
-              <span className="block mt-1 text-lg sm:text-xl font-medium text-muted-foreground">
-                {t("labeled.h1Sub")}
-              </span>
-            </h1>
-            <p className="mt-5 text-muted-foreground text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-              {t("labeled.intro")}
-            </p>
+      <section className="w2-sec" style={{ padding: "48px 24px 24px", display: "flex", flexDirection: "column", gap: 20, alignItems: "center", textAlign: "center" }}>
+        <div className="st">{t(k("st"))}</div>
+        <h1 className="h1p" style={{ fontSize: 60, maxWidth: 900 }} dangerouslySetInnerHTML={html("h1")} />
+        <p className="lead" style={{ maxWidth: 760 }}>{t(k("lead"))}</p>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 36, alignItems: "center", justifyContent: "center", marginTop: 20 }}>
+          {LOGOS.map((logo) => (
+            <img key={logo.src} src={`/v2/${logo.src}`} alt={logo.name} style={{ height: 40, width: "auto", maxWidth: 150, objectFit: "contain", opacity: 0.9 }} />
+          ))}
+          <b style={{ fontSize: 18, letterSpacing: ".08em", color: "#363232" }}>EXPONANTES</b>
+        </div>
+      </section>
+
+      <section className="w2-sec" style={sec}>
+        <div style={headC}>
+          <div className="st">{t(k("videos.st"))}</div>
+          <h2 className="h2p a" style={h2s} dangerouslySetInnerHTML={html("videos.h2")} />
+        </div>
+        {[0, 2].map((start) => (
+          <div key={start} className="g2" style={{ gap: 24, alignItems: "start" }}>
+            {videos.slice(start, start + 2).map((item, j) => {
+              const v = VIDEOS[start + j];
+              return (
+                <figure key={item.aria} style={{ margin: 0, display: "flex", flexDirection: "column", gap: 14, minWidth: 0 }}>
+                  {v.click ? (
+                    <ClickToPlay video={v.video} poster={v.poster} pos={v.pos} alt={item.aria} playLabel={item.play ?? item.aria} />
+                  ) : (
+                    <video src={v.video} poster={v.poster} controls playsInline preload="none" aria-label={item.aria} style={{ ...frame, background: "#27276D" }} />
+                  )}
+                  {quote(item)}
+                </figure>
+              );
+            })}
           </div>
-        </section>
+        ))}
+      </section>
 
-        {/* Companies grid */}
-        <section className="py-10 md:py-20">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {companies.map((company) => (
-                <CompanyCard key={company.key} company={company} badgeLabel={badgeLabel} />
-              ))}
-            </div>
+      <section className="w2-sec" style={sec}>
+        <div style={headC}>
+          <div className="st">{t(k("words.st"))}</div>
+          <h2 className="h2p a" style={h2s} dangerouslySetInnerHTML={html("words.h2")} />
+        </div>
+        <div className="g3" style={{ gap: 20 }}>
+          {words.map((item, i) => (
+            <figure key={i} className="wcard" style={{ margin: 0, padding: 28, gap: 16, borderRadius: 24, display: "flex", flexDirection: "column" }}>
+              <p className="it" style={{ margin: 0, fontSize: 18, lineHeight: 1.5, color: "#27276D" }}>{item.q}</p>
+              <figcaption style={{ display: "flex", alignItems: "center", gap: 14, marginTop: "auto" }}>
+                <img src={`/v2/${WORD_PHOTOS[i].src}`} alt="" loading="lazy" style={{ width: 56, height: 56, borderRadius: "50%", objectFit: "cover", objectPosition: WORD_PHOTOS[i].pos, flex: "none" }} />
+                <span style={{ fontSize: 14.5, lineHeight: 1.4 }}>
+                  <b style={{ color: "#27276D" }}>{item.name}</b>
+                  <br />
+                  {item.role}
+                </span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
 
-            <p className="mt-10 md:mt-20 text-center text-base sm:text-lg font-medium text-foreground">
-              {t("labeled.transition")}
-            </p>
+      <section className="w2-sec" style={sec}>
+        <div className="g2" style={{ gap: 24, alignItems: "stretch" }}>
+          {photos.map((item, i) => (
+            <figure key={i} className="mcard" style={{ margin: 0, padding: 0, overflow: "hidden", gap: 0 }}>
+              <img src={`/v2/${BIG_PHOTOS[i].src}`} alt={item.alt} loading="lazy" style={{ width: "100%", aspectRatio: "4 / 3", objectFit: "cover", objectPosition: BIG_PHOTOS[i].pos, display: "block" }} />
+              <figcaption style={{ padding: 26, display: "flex", flexDirection: "column", gap: 12 }}>
+                <span style={{ fontSize: 13, letterSpacing: ".12em", color: "#4141B5", fontWeight: 700 }}>{item.k}</span>
+                {quote(item)}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
+      <section className="w2-sec" style={sec}>
+        <div style={headC}>
+          <div className="st">{t(k("list.st"))}</div>
+          <h2 className="h2p a" style={h2s} dangerouslySetInnerHTML={html("list.h2")} />
+        </div>
+        <div className="g3" style={{ gap: 20 }}>
+          {list.map((item, i) => (
+            <article key={i} className="mcard" style={{ padding: 24, gap: 12 }}>
+              {LIST_LOGOS[i] ? (
+                <img src={`/v2/${LIST_LOGOS[i]}`} alt="" loading="lazy" style={{ height: 36, width: "auto", maxWidth: 150, objectFit: "contain", objectPosition: "left", display: "block", alignSelf: "flex-start" }} />
+              ) : (
+                <b aria-hidden="true" style={{ fontSize: 17, letterSpacing: ".08em", color: "#363232", lineHeight: "36px" }}>EXPONANTES</b>
+              )}
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center" }}>
+                <h3 style={{ margin: 0, fontSize: 20, fontWeight: 700, color: "#27276D" }}>{item.name}</h3>
+                <span style={{ fontSize: 13, color: "#6B6666" }}>{item.sector}</span>
+              </div>
+              <p style={{ margin: 0, fontSize: 16, lineHeight: 1.5 }}>{item.d}</p>
+              <span style={{ alignSelf: "flex-start", fontSize: 12, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", padding: "5px 10px", borderRadius: 999, background: "#EAE6FC", color: "#27276D" }}>{t(k("list.badge"))}</span>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="w2-sec" style={{ padding: "64px 24px" }}>
+        <div className="cta48">
+          <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: 10, minWidth: 0 }}>
+            <h2 className="h2p b" style={{ fontSize: 34 }} dangerouslySetInnerHTML={html("cta.h2")} />
+            <p style={{ margin: 0, fontSize: 17 }}>{t(k("cta.p"))}</p>
           </div>
-        </section>
-
-        <CTASection />
-      </main>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+            <Link className="btn b-white-v" to="/contact">{t(k("cta.btn1"))}</Link>
+            <Link className="btn b-ghost" to="/eligibilite">{t(k("cta.btn2"))}</Link>
+          </div>
+        </div>
+      </section>
 
       <Footer />
     </div>

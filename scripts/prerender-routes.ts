@@ -72,9 +72,9 @@ export const routeDefinitions: RouteDefinition[] = [
     path: "/methodologie",
     meta: {
       fr: {
-        title: "Méthodologie du label égalité professionnelle femmes-hommes | WEL",
+        title: "Méthodologie du label égalité femmes-hommes | WEL",
         description:
-          "Découvrez la méthodologie WEL : diagnostic, analyse, labellisation et plan d'action pour progresser sur l'égalité professionnelle.",
+          "4 piliers, 3 étapes et 3 ans d'accompagnement : une méthodologie exigeante, ajustée aux priorités RH, pour l'égalité professionnelle femmes-hommes.",
       },
       en: {
         title: "Label methodology | WEL – Women Equity Label",
@@ -132,9 +132,9 @@ export const routeDefinitions: RouteDefinition[] = [
     path: "/entreprises-labellisees",
     meta: {
       fr: {
-        title: "Entreprises labellisées égalité femmes-hommes | WEL",
+        title: "Entreprises labellisées WEL – égalité femmes-hommes | WEL",
         description:
-          "Découvrez les entreprises labellisées WEL : des organisations qui mesurent, structurent et font progresser l'égalité professionnelle femmes-hommes.",
+          "Valeuriad, Mobiapps, Kanoma, la Cité des Congrès de Nantes, Prolaser, Exponantes : découvrez les entreprises labellisées WEL et leurs témoignages vidéo.",
       },
       en: {
         title: "WEL certified companies – Women Equity Label",

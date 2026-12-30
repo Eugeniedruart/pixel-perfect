@@ -529,3 +529,16 @@
 .w2 .chk{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:16.5px}
 .w2 .chk li{display:flex;gap:10px}
 .w2 .chk li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:#6666D9}
+
+/* ===== WEL v2 – Méthodologie / Entreprises labellisées ===== */
+.w2 .mcard{background:#FFFFFF;border-radius:24px;padding:28px;box-shadow:0 6px 20px rgba(54,50,50,.12);display:flex;flex-direction:column;gap:10px;transition:transform .15s}
+.w2 .mcard:hover{transform:translateY(-3px)}
+.w2 .g2.g2x{grid-template-columns:1.3fr 1fr}
+.w2 .w2-play{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;border-radius:22px;cursor:pointer}
+.w2 .w2-play span{width:72px;height:72px;border-radius:50%;background:rgba(65,65,181,.92);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.w2 .w2-play:focus-visible{outline:3px solid #4141B5;outline-offset:3px}
+@media (max-width:640px){
+.w2 .g2.g2x{grid-template-columns:minmax(0,1fr)}
+.w2 .pad48{padding:28px 22px!important}
+}
+@media (prefers-reduced-motion:reduce){.w2 .mcard{transition:none}}
