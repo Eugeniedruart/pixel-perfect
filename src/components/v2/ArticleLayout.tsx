@@ -78,7 +78,7 @@ const ArticleLayout = ({ slug }: { slug: ArticleSlug }) => {
       </section>
 
       {related.length > 0 && (
-        <section className="w2-sec" style={{ padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 20 }}>
+        <section className="w2-sec sp" style={{ padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 20 }}>
           <div className="st">{t("v2.articles.also")}</div>
           <div className="fgrid">{related.map((s) => <ArticleCard key={s} slug={s} />)}</div>
         </section>

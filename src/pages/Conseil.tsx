@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Carousel from "@/components/v2/Carousel";
 
 const DONE = [
   { src: "15fcac5ca41d72473ea10e031c5ba24f.jpg", color: "#6666D9" },
@@ -47,14 +48,14 @@ const Conseil = () => {
           <div className="st">{t(k("st"))}</div>
           <h1 className="h1p" style={{ fontSize: 56 }} dangerouslySetInnerHTML={html("h1")} />
           <p className="lead">{t(k("lead"))}</p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+          <div className="btns">
             <Link className="btn b-violet" to="/contact">{t(k("btn1"))}</Link>
             <Link className="btn" to="/" style={{ background: "#FFFFFF", color: "#4141B5", border: "1.5px solid #4141B5" }}>{t(k("btn2"))}</Link>
           </div>
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "64px 24px 0", display: "flex", flexDirection: "column", gap: 24 }}>
+      <section className="w2-sec sp" style={{ padding: "64px 24px 0", display: "flex", flexDirection: "column", gap: 24 }}>
         <div className="st">{t(k("situations.st"))}</div>
         <h2 className="h2p a" style={{ fontSize: 50, lineHeight: 1.12 }} dangerouslySetInnerHTML={html("situations.h2")} />
         <div className="g2" style={{ gap: 14 }}>
@@ -68,10 +69,10 @@ const Conseil = () => {
         <p style={{ margin: 0, fontSize: 17 }}>{t(k("situations.note"))}</p>
       </section>
 
-      <section id="missions" className="w2-sec" style={{ padding: "72px 24px 0", display: "flex", flexWrap: "wrap", gap: 56, alignItems: "center" }}>
+      <section id="missions" className="w2-sec sp" style={{ padding: "72px 24px 0", display: "flex", flexWrap: "wrap", gap: 56, alignItems: "center" }}>
         <figure style={{ flex: "1 1 420px", margin: 0, position: "relative", minWidth: 0 }}>
-          <img src="/v2/05b07886628005436632f9a305888556.jpg" alt={t(k("missions.imgAlt"))} style={{ width: "100%", height: 600, objectFit: "cover", borderRadius: 24, display: "block" }} />
-          <figcaption className="cb" style={{ position: "absolute", right: -20, bottom: 28, background: "#FFFFFF", borderRadius: 18, padding: "20px 22px", boxShadow: "0 10px 28px rgba(39,39,109,.2)", maxWidth: 330, display: "flex", flexDirection: "column", gap: 10 }}>
+          <img className="mis-img" src="/v2/05b07886628005436632f9a305888556.jpg" alt={t(k("missions.imgAlt"))} style={{ width: "100%", height: 600, objectFit: "cover", borderRadius: 24, display: "block" }} />
+          <figcaption className="cb mis-cap" style={{ position: "absolute", right: -20, bottom: 28, background: "#FFFFFF", borderRadius: 18, padding: "20px 22px", boxShadow: "0 10px 28px rgba(39,39,109,.2)", maxWidth: 330, display: "flex", flexDirection: "column", gap: 10 }}>
             <span role="img" aria-label={t(k("missions.starsAria"))} style={{ color: "#F2B705", fontSize: 18, letterSpacing: 3 }}>★★★★★</span>
             <span className="it" style={{ fontSize: 16, color: "#27276D", lineHeight: 1.45 }}>{t(k("missions.quote"))}</span>
             <span style={{ fontSize: 14 }} dangerouslySetInnerHTML={html("missions.author")} />
@@ -96,8 +97,8 @@ const Conseil = () => {
         </div>
       </section>
 
-      <section style={{ margin: "80px 0 0", background: "#EAE6FC" }}>
-        <div className="w2-sec" style={{ padding: "64px 24px", display: "flex", flexDirection: "column", gap: 36 }}>
+      <section className="spm" style={{ margin: "80px 0 0", background: "#EAE6FC" }}>
+        <div className="w2-sec spi" style={{ padding: "64px 24px", display: "flex", flexDirection: "column", gap: 36 }}>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 24, justifyContent: "space-between", alignItems: "flex-end" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
               <div className="st">{t(k("method.st"))}</div>
@@ -105,20 +106,21 @@ const Conseil = () => {
             </div>
             <p style={{ margin: 0, maxWidth: 420, fontSize: 16.5, lineHeight: 1.5 }}>{t(k("method.p"))}</p>
           </div>
-          <div className="g4" style={{ position: "relative", gap: 32 }}>
-            <div style={{ position: "absolute", top: 28, left: 28, right: "12%", height: 2, background: "#27276D", opacity: 0.35 }} />
+          <ol className="w2-tl">
             {steps.map((step, i) => (
-              <div key={i} style={{ position: "relative", zIndex: 1, display: "flex", flexDirection: "column", gap: 12 }}>
-                <span className="cb" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 56, height: 56, borderRadius: "50%", background: i === 0 ? "#27276D" : "#FFFFFF", color: i === 0 ? "#FFFFFF" : "#27276D", border: "2px solid #27276D", fontSize: 22, fontWeight: 700 }}>{i + 1}</span>
-                <h3 style={{ margin: 0, fontSize: 21, fontWeight: 600, color: "#27276D" }}>{step.t}</h3>
-                <p style={{ margin: 0, fontSize: 16, lineHeight: 1.5 }}>{step.d}</p>
-              </div>
+              <li key={i} className={i === 0 ? "on" : undefined}>
+                <span className="num">{i + 1}</span>
+                <div className="tx">
+                  <h3>{step.t}</h3>
+                  <p>{step.d}</p>
+                </div>
+              </li>
             ))}
-          </div>
+          </ol>
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "80px 24px 0", display: "flex", flexWrap: "wrap", gap: 56, alignItems: "center" }}>
+      <section className="w2-sec sp" style={{ padding: "80px 24px 0", display: "flex", flexWrap: "wrap", gap: 56, alignItems: "center" }}>
         <div style={{ flex: "1 1 500px", display: "flex", flexDirection: "column", gap: 22, minWidth: 0 }}>
           <div className="st">{t(k("deliver.st"))}</div>
           <h2 className="h2p b" style={{ fontSize: 38, lineHeight: 1.15 }} dangerouslySetInnerHTML={html("deliver.h2")} />
@@ -192,10 +194,10 @@ const Conseil = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 22 }}>
+      <section className="w2-sec sp" style={{ padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 22 }}>
         <div className="st">{t(k("done.st"))}</div>
         <h2 className="h2p b" style={{ fontSize: 38, lineHeight: 1.15 }} dangerouslySetInnerHTML={html("done.h2")} />
-        <div className="g4 m1" style={{ gap: 20 }}>
+        <Carousel className="g4 m1" style={{ gap: 20 }}>
           {done.map((item, i) => (
             <article key={i} className="wcard" style={{ borderRadius: 24, overflow: "hidden", display: "flex", flexDirection: "column" }}>
               <div style={{ position: "relative", height: 190 }}>
@@ -208,11 +210,11 @@ const Conseil = () => {
               </div>
             </article>
           ))}
-        </div>
+        </Carousel>
       </section>
 
-      <section id="externalise" style={{ margin: "72px 0 0", background: "#27276D", color: "#FFFFFF" }}>
-        <div className="w2-sec" style={{ padding: "64px 24px", display: "flex", flexDirection: "column", gap: 28 }}>
+      <section id="externalise" className="spm" style={{ margin: "72px 0 0", background: "#27276D", color: "#FFFFFF" }}>
+        <div className="w2-sec spi" style={{ padding: "64px 24px", display: "flex", flexDirection: "column", gap: 28 }}>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 40, alignItems: "flex-start" }}>
             <div style={{ flex: "1 1 460px", display: "flex", flexDirection: "column", gap: 16, minWidth: 0 }}>
               <div style={{ fontSize: 14, letterSpacing: ".15em", textTransform: "uppercase", color: "#CFC8F5", fontWeight: 700 }}>{t(k("ext.kicker"))}</div>
@@ -243,7 +245,7 @@ const Conseil = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "64px 24px 0", display: "flex", flexWrap: "wrap", gap: 24, alignItems: "stretch" }}>
+      <section className="w2-sec sp" style={{ padding: "64px 24px 0", display: "flex", flexWrap: "wrap", gap: 24, alignItems: "stretch" }}>
         <figure className="wcard cb" style={{ flex: "2 1 560px", margin: 0, borderRadius: 24, padding: 36, display: "flex", flexDirection: "column", gap: 16, justifyContent: "center" }}>
           <div role="img" aria-label={t(k("quote.starsAria"))} style={{ color: "#F2B705", fontSize: 22, letterSpacing: 4 }}>★★★★★</div>
           <blockquote className="it" style={{ margin: 0, fontSize: 24, lineHeight: 1.45, color: "#27276D" }}>{t(k("quote.q"))}</blockquote>
@@ -259,13 +261,13 @@ const Conseil = () => {
         </aside>
       </section>
 
-      <section className="w2-sec" style={{ padding: "64px 24px" }}>
+      <section className="w2-sec sp spb" style={{ padding: "64px 24px" }}>
         <div className="cta48">
           <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: 10, minWidth: 0 }}>
             <h2 className="h2p b" style={{ fontSize: 34 }} dangerouslySetInnerHTML={html("cta.h2")} />
             <p style={{ margin: 0, fontSize: 17 }}>{t(k("cta.p"))}</p>
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+          <div className="btns">
             <Link className="btn b-white-v" to="/contact">{t(k("cta.btn1"))}</Link>
             <Link className="btn b-ghost" to="/">{t(k("cta.btn2"))}</Link>
           </div>

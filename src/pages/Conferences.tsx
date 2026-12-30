@@ -50,7 +50,7 @@ const Conferences = () => {
           <div className="st">{t(k("st"))}</div>
           <h1 className="h1p" style={{ fontSize: 56 }} dangerouslySetInnerHTML={html("h1")} />
           <p className="lead" style={{ maxWidth: 640 }}>{t(k("lead"))}</p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+          <div className="btns">
             <Link className="btn b-violet" to="/contact">{t(k("btn1"))}</Link>
             <Link className="btn" to="/contact" style={{ background: "#FFFFFF", color: "#4141B5", border: "1.5px solid #4141B5" }}>{t(k("btn2"))}</Link>
           </div>
@@ -74,7 +74,7 @@ const Conferences = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 24 }}>
+      <section className="w2-sec sp" style={{ padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 24 }}>
         <div className="st">{t(k("ex.st"))}</div>
         <h2 className="h2p a" style={{ fontSize: 44, lineHeight: 1.1 }} dangerouslySetInnerHTML={html("ex.h2")} />
         <div style={{ display: "flex", flexWrap: "wrap", gap: 24, alignItems: "stretch" }}>
@@ -92,7 +92,7 @@ const Conferences = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 20 }}>
+      <section className="w2-sec sp" style={{ padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 20 }}>
         <div className="st">{t(k("themes.st"))}</div>
         <h2 className="h2p a" style={{ fontSize: 44, lineHeight: 1.1 }} dangerouslySetInnerHTML={html("themes.h2")} />
         <p style={{ margin: 0, fontSize: 18, maxWidth: 760 }}>{t(k("themes.p"))}</p>
@@ -109,7 +109,7 @@ const Conferences = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "72px 24px 0", display: "flex", flexWrap: "wrap", gap: 24, alignItems: "stretch" }}>
+      <section className="w2-sec sp" style={{ padding: "72px 24px 0", display: "flex", flexWrap: "wrap", gap: 24, alignItems: "stretch" }}>
         <div className="wcard cb" style={{ flex: "1 1 520px", borderRadius: 24, padding: 32, display: "flex", flexDirection: "column", gap: 14, minWidth: 0 }}>
           <h2 className="h2p" style={{ fontSize: 28 }}>{t(k("part.h2"))}</h2>
           <ul className="ul" style={{ gap: 8, fontSize: 16.5 }}>
@@ -130,14 +130,14 @@ const Conferences = () => {
 
       <TestedSection padding="72px 24px 0" />
 
-      <section className="w2-sec" style={{ padding: "72px 24px" }}>
+      <section className="w2-sec sp spb" style={{ padding: "72px 24px" }}>
         <div className="cta48">
           <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: 10, minWidth: 0 }}>
             <h2 className="h2p b" style={{ fontSize: 34 }} dangerouslySetInnerHTML={html("cta.h2")} />
             <p style={{ margin: 0, fontSize: 17 }}>{t(k("cta.p"))}</p>
             <p style={{ margin: 0, fontSize: 14, color: "#EAE6FC" }}>{t("v2.shared.budget")}</p>
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+          <div className="btns">
             <Link className="btn b-white-v" to="/contact">{t(k("cta.btn1"))}</Link>
             <Link className="btn b-ghost" to="/formations">{t(k("cta.btn2"))}</Link>
           </div>

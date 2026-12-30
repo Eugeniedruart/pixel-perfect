@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import Carousel from "@/components/v2/Carousel";
 
 export type CardText = { tag: string; title: string; desc: string; dur: string; aud: string; place?: string };
 
@@ -39,9 +40,9 @@ export const TestedSection = ({ padding }: { padding: string }) => {
   const { t } = useTranslation();
   const items = t("v2.shared.testimonials", { returnObjects: true }) as { q: string; name: string; role: string }[];
   return (
-    <section className="w2-sec" style={{ padding, display: "flex", flexDirection: "column", gap: 20 }}>
+    <section className="w2-sec sp" style={{ padding, display: "flex", flexDirection: "column", gap: 20 }}>
       <div className="st">{t("v2.shared.tested")}</div>
-      <div className="fgrid">
+      <Carousel className="fgrid">
         {items.map((item) => (
           <figure key={item.name} className="wcard" style={{ margin: 0, borderRadius: 24, padding: 24, display: "flex", flexDirection: "column", gap: 12 }}>
             <div role="img" aria-label={t("v2.shared.starsAria")} style={{ color: "#F2B705", fontSize: 20, letterSpacing: 3, lineHeight: 1 }}>★★★★★</div>
@@ -54,7 +55,7 @@ export const TestedSection = ({ padding }: { padding: string }) => {
             </figcaption>
           </figure>
         ))}
-      </div>
+      </Carousel>
     </section>
   );
 };

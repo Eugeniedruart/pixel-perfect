@@ -61,7 +61,7 @@ const FormationLayout = ({ slug }: { slug: string }) => {
           <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
             {page.formats.map((f, i) => <span key={i} style={chip}><b>{f.b}</b> · {f.d}</span>)}
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+          <div className="btns">
             <Link className="btn b-violet" to="/contact">{page.ask ?? c("ask")}</Link>
             <Link className="btn" to="/contact" style={outline}>{c("book")}</Link>
           </div>
@@ -121,7 +121,7 @@ const FormationLayout = ({ slug }: { slug: string }) => {
         </aside>
       </section>
 
-      <section className="w2-sec" style={{ padding: "64px 24px 0", display: "flex", flexDirection: "column", gap: 20 }}>
+      <section className="w2-sec sp" style={{ padding: "64px 24px 0", display: "flex", flexDirection: "column", gap: 20 }}>
         <h2 className="h2p b" style={{ fontSize: 32 }}>{c("related")}</h2>
         <div className="g3" style={{ gap: 20 }}>
           {related.map((s) => (
@@ -137,7 +137,7 @@ const FormationLayout = ({ slug }: { slug: string }) => {
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "64px 24px" }}>
+      <section className="w2-sec sp spb" style={{ padding: "64px 24px" }}>
         <div style={{ background: "#27276D", borderRadius: 24, padding: "44px 40px", color: "#FFFFFF", display: "flex", flexWrap: "wrap", gap: 24, alignItems: "center", justifyContent: "space-between" }}>
           <div style={{ flex: "1 1 480px", minWidth: 0, display: "flex", flexDirection: "column", gap: 8 }}>
             <h2 className="h2p b" style={{ fontSize: 30 }}>{page.questionH2 ?? c("questionH2")}</h2>

@@ -60,7 +60,7 @@ const Benchmark = () => {
         </div>
       </section>
 
-      <section id="sectoriel" className="w2-sec" style={{ padding: "64px 24px 0" }}>
+      <section id="sectoriel" className="w2-sec sp" style={{ padding: "64px 24px 0" }}>
         <div className="wcard box48" style={{ borderRadius: 32, padding: 48, display: "flex", flexDirection: "column", gap: 20 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
             <span className="numc" style={{ width: 48, height: 48, background: "#EAE6FC", color: "#27276D", fontSize: 24 }}>1</span>
@@ -81,8 +81,8 @@ const Benchmark = () => {
         </div>
       </section>
 
-      <section id="reseau" style={{ margin: "80px 0 0", background: "#27276D", color: "#FFFFFF" }}>
-        <div className="w2-sec" style={{ padding: "72px 24px", display: "flex", flexDirection: "column", gap: 32 }}>
+      <section id="reseau" className="spm" style={{ margin: "80px 0 0", background: "#27276D", color: "#FFFFFF" }}>
+        <div className="w2-sec spi" style={{ padding: "72px 24px", display: "flex", flexDirection: "column", gap: 32 }}>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 40, alignItems: "center" }}>
             <div style={{ flex: "1 1 400px", display: "flex", flexDirection: "column", gap: 16 }}>
               <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
@@ -119,7 +119,7 @@ const Benchmark = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 20 }}>
+      <section className="w2-sec sp" style={{ padding: "72px 24px 0", display: "flex", flexDirection: "column", gap: 20 }}>
         <div className="st">{t(k("table.st"))}</div>
         <h2 className="h2p b" style={{ fontSize: 36 }} dangerouslySetInnerHTML={html("table.h2")} />
         <div className="wcard" style={{ borderRadius: 24, overflow: "hidden" }}>
@@ -144,7 +144,7 @@ const Benchmark = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "64px 24px 0", display: "flex", flexWrap: "wrap", gap: 24, alignItems: "stretch" }}>
+      <section className="w2-sec sp" style={{ padding: "64px 24px 0", display: "flex", flexWrap: "wrap", gap: 24, alignItems: "stretch" }}>
         <div style={{ flex: "2 1 560px", display: "flex", flexDirection: "column", gap: 20, minWidth: 0 }}>
           <div className="st">{t(k("pillars.st"))}</div>
           <h2 className="h2p b" style={{ fontSize: 36 }} dangerouslySetInnerHTML={html("pillars.h2")} />
@@ -177,13 +177,13 @@ const Benchmark = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "64px 24px" }}>
+      <section className="w2-sec sp spb" style={{ padding: "64px 24px" }}>
         <div className="cta48">
           <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: 10, minWidth: 0 }}>
             <h2 className="h2p b" style={{ fontSize: 34 }} dangerouslySetInnerHTML={html("cta.h2")} />
             <p style={{ margin: 0, fontSize: 17 }}>{t(k("cta.p"))}</p>
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+          <div className="btns">
             <Link className="btn b-white-v" to="/contact">{t(k("cta.btn1"))}</Link>
             <Link className="btn b-ghost" to="/">{t(k("cta.btn2"))}</Link>
           </div>

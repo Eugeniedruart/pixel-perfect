@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Carousel from "@/components/v2/Carousel";
 import kanomaVideo from "@/assets/testimonials/kanoma-video.mp4.asset.json";
 
 const LOGOS = [
@@ -104,7 +105,7 @@ const EntreprisesLabellisees = () => {
         <div className="st">{t(k("st"))}</div>
         <h1 className="h1p" style={{ fontSize: 60, maxWidth: 900 }} dangerouslySetInnerHTML={html("h1")} />
         <p className="lead" style={{ maxWidth: 760 }}>{t(k("lead"))}</p>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 36, alignItems: "center", justifyContent: "center", marginTop: 20 }}>
+        <div className="logo-row" style={{ display: "flex", flexWrap: "wrap", gap: 36, alignItems: "center", justifyContent: "center", marginTop: 20 }}>
           {LOGOS.map((logo) => (
             <img key={logo.src} src={`/v2/${logo.src}`} alt={logo.name} style={{ height: 40, width: "auto", maxWidth: 150, objectFit: "contain", opacity: 0.9 }} />
           ))}
@@ -112,7 +113,7 @@ const EntreprisesLabellisees = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={sec}>
+      <section className="w2-sec sp" style={sec}>
         <div style={headC}>
           <div className="st">{t(k("videos.st"))}</div>
           <h2 className="h2p a" style={h2s} dangerouslySetInnerHTML={html("videos.h2")} />
@@ -136,12 +137,12 @@ const EntreprisesLabellisees = () => {
         ))}
       </section>
 
-      <section className="w2-sec" style={sec}>
+      <section className="w2-sec sp" style={sec}>
         <div style={headC}>
           <div className="st">{t(k("words.st"))}</div>
           <h2 className="h2p a" style={h2s} dangerouslySetInnerHTML={html("words.h2")} />
         </div>
-        <div className="g3" style={{ gap: 20 }}>
+        <Carousel className="g3" style={{ gap: 20 }}>
           {words.map((item, i) => (
             <figure key={i} className="wcard" style={{ margin: 0, padding: 28, gap: 16, borderRadius: 24, display: "flex", flexDirection: "column" }}>
               <p className="it" style={{ margin: 0, fontSize: 18, lineHeight: 1.5, color: "#27276D" }}>{item.q}</p>
@@ -155,11 +156,11 @@ const EntreprisesLabellisees = () => {
               </figcaption>
             </figure>
           ))}
-        </div>
+        </Carousel>
       </section>
 
-      <section className="w2-sec" style={sec}>
-        <div className="g2" style={{ gap: 24, alignItems: "stretch" }}>
+      <section className="w2-sec sp" style={sec}>
+        <Carousel className="g2" style={{ gap: 24, alignItems: "stretch" }}>
           {photos.map((item, i) => (
             <figure key={i} className="mcard" style={{ margin: 0, padding: 0, overflow: "hidden", gap: 0 }}>
               <img src={`/v2/${BIG_PHOTOS[i].src}`} alt={item.alt} loading="lazy" style={{ width: "100%", aspectRatio: "4 / 3", objectFit: "cover", objectPosition: BIG_PHOTOS[i].pos, display: "block" }} />
@@ -169,10 +170,10 @@ const EntreprisesLabellisees = () => {
               </figcaption>
             </figure>
           ))}
-        </div>
+        </Carousel>
       </section>
 
-      <section className="w2-sec" style={sec}>
+      <section className="w2-sec sp" style={sec}>
         <div style={headC}>
           <div className="st">{t(k("list.st"))}</div>
           <h2 className="h2p a" style={h2s} dangerouslySetInnerHTML={html("list.h2")} />
@@ -196,13 +197,13 @@ const EntreprisesLabellisees = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "64px 24px" }}>
+      <section className="w2-sec sp spb" style={{ padding: "64px 24px" }}>
         <div className="cta48">
           <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: 10, minWidth: 0 }}>
             <h2 className="h2p b" style={{ fontSize: 34 }} dangerouslySetInnerHTML={html("cta.h2")} />
             <p style={{ margin: 0, fontSize: 17 }}>{t(k("cta.p"))}</p>
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+          <div className="btns">
             <Link className="btn b-white-v" to="/contact">{t(k("cta.btn1"))}</Link>
             <Link className="btn b-ghost" to="/eligibilite">{t(k("cta.btn2"))}</Link>
           </div>

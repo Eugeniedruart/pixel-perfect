@@ -2,8 +2,11 @@ import type { CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Header from "@/components/Header";
+import { HeartHandshake, ShieldCheck, SlidersHorizontal } from "lucide-react";
 import Footer from "@/components/Footer";
+import Carousel from "@/components/v2/Carousel";
 
+const FACT_ICONS = [ShieldCheck, SlidersHorizontal, HeartHandshake];
 const PILLAR_COLORS = ["#5F5FD3", "#1A9E8F", "#D99A00", "#D9578A"];
 const QUOTE_PHOTOS = ["35d82c472928f2c8f3ceca38c156af9f.jpg", "stephane-maisonneuve.jpg"];
 const STEP_STYLES = [
@@ -49,38 +52,44 @@ const Methodologie = () => {
         <div className="st">{t(k("st"))}</div>
         <h1 className="h1p" style={{ fontSize: 60, maxWidth: 900 }} dangerouslySetInnerHTML={html("h1")} />
         <p className="lead" style={{ maxWidth: 760 }}>{t(k("lead"))}</p>
-        <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "18px 0", marginTop: 14 }}>
-          {facts.map((fact, i) => (
-            <div key={i} style={{ display: "flex", flexDirection: "column", gap: 4, padding: "0 28px", borderLeft: "2px solid #EAE6FC" }}>
-              <span style={{ fontSize: 19, fontWeight: 700, lineHeight: 1.3, color: "#27276D" }}>{fact.t}</span>
-              <span style={{ fontSize: 15, color: "#5A5555" }}>{fact.d}</span>
-            </div>
-          ))}
+        <div className="w2-facts">
+          {facts.map((fact, i) => {
+            const Icon = FACT_ICONS[i];
+            return (
+              <div key={i} className="w2-fact">
+                <span className="ic"><Icon size={22} strokeWidth={1.6} aria-hidden="true" /></span>
+                <span className="tx">
+                  <b>{fact.t}</b>
+                  <span>{fact.d}</span>
+                </span>
+              </div>
+            );
+          })}
         </div>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 12, justifyContent: "center", marginTop: 10 }}>
+        <div className="btns" style={{ justifyContent: "center", marginTop: 10 }}>
           <Link className="btn b-violet" to="/eligibilite">{t(k("btn1"))}</Link>
           <Link className="btn" to="/contact" style={{ background: "#FFFFFF", color: "#4141B5", border: "1.5px solid #4141B5" }}>{t(k("btn2"))}</Link>
         </div>
       </section>
 
-      <section className="w2-sec" style={sec}>
+      <section className="w2-sec sp" style={sec}>
         <div style={headC}>
           <div className="st">{t(k("pillars.st"))}</div>
           <h2 className="h2p a" style={h2s} dangerouslySetInnerHTML={html("pillars.h2")} />
           <p style={sub18}>{t(k("pillars.p"))}</p>
         </div>
-        <div className="g4 m1" style={{ gap: 32 }}>
+        <div className="w2-pils">
           {pillars.map((pillar, i) => (
-            <div key={i} style={{ display: "flex", flexDirection: "column", gap: 10, padding: "6px 0 6px 22px", borderLeft: `3px solid ${PILLAR_COLORS[i]}` }}>
-              <span className="it" style={{ fontSize: 30, lineHeight: 1, color: PILLAR_COLORS[i] }}>{i + 1}</span>
-              <b style={{ fontSize: 20, lineHeight: 1.25, color: "#27276D" }}>{pillar.t}</b>
-              <span style={{ fontSize: 16, lineHeight: 1.5 }}>{pillar.d}</span>
+            <div key={i} className="w2-pil" style={{ "--c": PILLAR_COLORS[i] } as CSSProperties}>
+              <span className="it n">{i + 1}</span>
+              <b>{pillar.t}</b>
+              <span className="d">{pillar.d}</span>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="w2-sec" style={sec}>
+      <section className="w2-sec sp" style={sec}>
         <div style={headC}>
           <div className="st">{t(k("steps.st"))}</div>
           <h2 className="h2p a" style={h2s} dangerouslySetInnerHTML={html("steps.h2")} />
@@ -104,12 +113,12 @@ const Methodologie = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={sec}>
+      <section className="w2-sec sp" style={sec}>
         <div style={headC}>
           <div className="st">{t(k("quotes.st"))}</div>
           <h2 className="h2p a" style={h2s} dangerouslySetInnerHTML={html("quotes.h2")} />
         </div>
-        <div className="g2" style={{ gap: 24 }}>
+        <Carousel className="g2" style={{ gap: 24 }}>
           {quotes.map((quote, i) => (
             <figure key={i} className="wcard" style={{ margin: 0, padding: 28, gap: 16, borderRadius: 24, display: "flex", flexDirection: "column" }}>
               <p className="it lead" style={{ color: "#27276D" }}>{quote.q}</p>
@@ -123,10 +132,10 @@ const Methodologie = () => {
               </figcaption>
             </figure>
           ))}
-        </div>
+        </Carousel>
       </section>
 
-      <section className="w2-sec" style={sec}>
+      <section className="w2-sec sp" style={sec}>
         <div className="pad48" style={{ background: "#FFF6ED", borderRadius: 32, padding: 48, display: "flex", flexWrap: "wrap", gap: 40, alignItems: "center" }}>
           <div style={{ flex: "1 1 360px", display: "flex", flexDirection: "column", gap: 18, minWidth: 0 }}>
             <div style={{ display: "flex", flexDirection: "column", gap: 14, alignItems: "flex-start", textAlign: "left" }}>
@@ -141,7 +150,7 @@ const Methodologie = () => {
               controls
               playsInline
               preload="metadata"
-              poster="/v2/20148cfff33f3322c1db41c8ebd99421.jpg"
+              poster="/v2/espace-client-poster.jpg"
               aria-label={t(k("space.videoAria"))}
               style={{ width: "100%", aspectRatio: "16 / 9", borderRadius: 24, boxShadow: "0 16px 40px rgba(39,39,109,.16)", background: "#FFFFFF", display: "block" }}
             >
@@ -152,7 +161,7 @@ const Methodologie = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={sec}>
+      <section className="w2-sec sp" style={sec}>
         <div className="g2" style={{ gap: 24 }}>
           <div className="mcard pad48" style={{ padding: 36, gap: 16 }}>
             <div className="st">{t(k("legal.st"))}</div>
@@ -167,7 +176,7 @@ const Methodologie = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={sec}>
+      <section className="w2-sec sp" style={sec}>
         <div className="g2 g2x" style={{ gap: 24, alignItems: "stretch" }}>
           <figure className="mcard pad48" style={{ margin: 0, padding: 36, gap: 18, flexDirection: "row", alignItems: "center", flexWrap: "wrap" }}>
             <img src="/v2/eff59aa59a0828646e0f21113c0a70b6.jpg" alt={t(k("xavier.alt"))} loading="lazy" style={{ width: 96, height: 96, borderRadius: "50%", objectFit: "cover", flex: "none" }} />
@@ -185,13 +194,13 @@ const Methodologie = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={{ padding: "64px 24px" }}>
+      <section className="w2-sec sp spb" style={{ padding: "64px 24px" }}>
         <div className="cta48">
           <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: 10, minWidth: 0 }}>
             <h2 className="h2p b" style={{ fontSize: 34 }} dangerouslySetInnerHTML={html("cta.h2")} />
             <p style={{ margin: 0, fontSize: 17 }}>{t(k("cta.p"))}</p>
           </div>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
+          <div className="btns">
             <Link className="btn b-white-v" to="/eligibilite">{t(k("cta.btn1"))}</Link>
             <Link className="btn b-ghost" to="/contact">{t(k("cta.btn2"))}</Link>
           </div>

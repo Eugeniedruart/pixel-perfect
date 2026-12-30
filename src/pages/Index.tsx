@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Carousel from "@/components/v2/Carousel";
 
 const img = (name: string) => `/v2/${name}`;
 
@@ -89,28 +90,24 @@ const Index = () => {
   const offers = list<Offer>("v2.home.offers.items");
   const faqs = list<{ q: string; a: string }>("v2.home.faq.items");
 
-  const testimonialGroup = (hidden: boolean) => (
-    <div className="grp" aria-hidden={hidden || undefined}>
-      {testimonials.map((item, i) => (
-        <figure className="w2-tm" key={i}>
-          <img
-            src={img(TESTIMONIAL_IMAGES[i].src)}
-            alt={item.alt}
-            loading="lazy"
-            style={{ objectPosition: TESTIMONIAL_IMAGES[i].pos }}
-          />
-          <figcaption>
-            <span className="it q">{item.q}</span>
-            <span className="who">
-              <b>{item.name}</b>
-              <br />
-              {item.role}
-            </span>
-          </figcaption>
-        </figure>
-      ))}
-    </div>
-  );
+  const testimonialCards = testimonials.map((item, i) => (
+    <figure className="w2-tm" key={i}>
+      <img
+        src={img(TESTIMONIAL_IMAGES[i].src)}
+        alt={item.alt}
+        loading="lazy"
+        style={{ objectPosition: TESTIMONIAL_IMAGES[i].pos }}
+      />
+      <figcaption>
+        <span className="it q">{item.q}</span>
+        <span className="who">
+          <b>{item.name}</b>
+          <br />
+          {item.role}
+        </span>
+      </figcaption>
+    </figure>
+  ));
 
   return (
     <div className="w2 w2-page">
@@ -164,7 +161,7 @@ const Index = () => {
         <div className="w2-cw w2-why-top">
           <div className="st">{t("v2.home.why.st")}</div>
           <h2 className="w2-h2" dangerouslySetInnerHTML={html("v2.home.why.h2")} />
-          <p style={{ margin: 0, fontSize: 17, color: "#5A5555" }}>{t("v2.home.why.intro")}</p>
+          <p className="intro">{t("v2.home.why.intro")}</p>
           <div className="w2-stats">
             {stats.map((stat, i) => (
               <div className="w2-stat" key={i}>
@@ -173,24 +170,20 @@ const Index = () => {
               </div>
             ))}
           </div>
-          <p style={{ margin: "-6px 0 0", fontSize: 13.5, color: "#7A7474" }}>{t("v2.home.why.note")}</p>
+          <p className="note">{t("v2.home.why.note")}</p>
         </div>
-        <div className="w2-cw" style={{ marginTop: 24, marginBottom: -20 }}>
-          <h2 className="w2-h2 s" dangerouslySetInnerHTML={html("v2.home.why.passedH2")} />
-        </div>
-        <div className="wel-mq">
-          <div className="track">
-            {testimonialGroup(false)}
-            {testimonialGroup(true)}
+        <div className="w2-cw w2-passed">
+          <Carousel always head={<h2 className="w2-h2 s" dangerouslySetInnerHTML={html("v2.home.why.passedH2")} />}>
+            {testimonialCards}
+          </Carousel>
+          <div style={{ textAlign: "center" }}>
+            <Link
+              to="/entreprises-labellisees"
+              style={{ fontWeight: 700, fontSize: 16, color: "#4141B5", textDecoration: "underline", textUnderlineOffset: 4 }}
+            >
+              {t("v2.home.why.seeLabeled")}
+            </Link>
           </div>
-        </div>
-        <div style={{ textAlign: "center" }}>
-          <Link
-            to="/entreprises-labellisees"
-            style={{ fontWeight: 700, fontSize: 16, color: "#4141B5", textDecoration: "underline", textUnderlineOffset: 4 }}
-          >
-            {t("v2.home.why.seeLabeled")}
-          </Link>
         </div>
       </section>
 
@@ -302,7 +295,7 @@ const Index = () => {
                 </div>
               ))}
             </div>
-            <div>
+            <div className="btns" style={{ justifyContent: "center" }}>
               <Link className="btn b-violet" to="/contact">{t("v2.home.label.cta")}</Link>
             </div>
           </div>
@@ -315,7 +308,7 @@ const Index = () => {
             <div className="st">{t("v2.home.offers.st")}</div>
             <h2 className="w2-h2" dangerouslySetInnerHTML={html("v2.home.offers.h2")} />
           </div>
-          <div className="w2-offers">
+          <Carousel className="w2-offers">
             {offers.map((offer, i) => (
               <article className={`w2-offer${OFFERS[i].star ? " star" : ""}`} key={i}>
                 <img src={img(OFFERS[i].src)} alt={offer.alt} loading="lazy" />
@@ -331,7 +324,7 @@ const Index = () => {
                 </div>
               </article>
             ))}
-          </div>
+          </Carousel>
         </div>
       </section>
 

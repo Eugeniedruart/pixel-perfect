@@ -1340,6 +1340,8 @@
       }
     },
     "shared": {
+      "prev": "Précédent",
+      "next": "Suivant",
       "tested": "Ils ont testé",
       "starsAria": "5 étoiles sur 5",
       "testimonials": [

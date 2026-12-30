@@ -1343,6 +1343,8 @@
       }
     },
     "shared": {
+      "prev": "Föregående",
+      "next": "Nästa",
       "tested": "De har testat",
       "starsAria": "5 stjärnor av 5",
       "testimonials": [

@@ -99,7 +99,7 @@ const Ressources = () => {
         </div>
       </section>
 
-      <section id="articles" className="w2-sec" style={{ ...secCol, padding: "72px 24px 0" }}>
+      <section id="articles" className="w2-sec sp" style={{ ...secCol, padding: "72px 24px 0" }}>
         <div className="st">{t(k("articles.st"))}</div>
         <h2 className="h2p a" style={h2Big} dangerouslySetInnerHTML={html("articles.h2")} />
         <div className="fgrid">
@@ -113,7 +113,7 @@ const Ressources = () => {
         </div>
       </section>
 
-      <section className="w2-sec" style={{ ...secCol, padding: "72px 24px 0" }}>
+      <section className="w2-sec sp" style={{ ...secCol, padding: "72px 24px 0" }}>
         <div className="st">{t(k("tools.st"))}</div>
         <h2 className="h2p a" style={h2Big} dangerouslySetInnerHTML={html("tools.h2")} />
         <div className="two" style={{ gap: 20 }}>
